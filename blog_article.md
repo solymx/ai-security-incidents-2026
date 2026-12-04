@@ -81,7 +81,7 @@
 
 **月均比較**：各類 1–8 月月均相對 9–11 月月均（12 月不納入）；柱頂為倍率。
 
-這張圖目的是想知道「哪一類成長最快」。
+底下這張圖目的是想知道「哪一類成長最快」。
 
 ![各類別月均：1–8 月相對 9–11 月](images/category-period-avg.png)
 
@@ -102,16 +102,33 @@ xychart-beta
 ### 2.4 階段時間軸（〔分析〕分期）
 
 ```mermaid
-timeline
-    title AI 攻擊演變的四個階段（〔分析〕分期，依本資料庫計數）
-    section 階段一 內容與身分偽造
-        1～4月 : 深偽與語音複製詐騙、AI 生成影音認知作戰 : 首批 AI 代理（OpenClaw）安全警示
-    section 階段二 AI 作為攻擊工具
-        5～8月 : 首例 AI 發掘零時差 : AI 生成惡意程式與勒索軟體 : Five Eyes 聯合聲明 : 台灣政府遭 AI 代理攻擊
-    section 階段三 代理式自主入侵與 ARTEX 浪潮
-        9～11月 : 多代理框架（Cairn、Strix、Hermes）出現 : 10 月韓日台連環個資外洩 : ARTEX 成為焦點 : FBI 與各國 CERT 專題警示
-    section 階段四 官方制度化回應
-        11月底～12月 : CISA、NCSC、BSI、ASD 公告 : 政府機關成為受害者 : 前沿模型攻擊能力評估 : 工具自身漏洞被揭露
+flowchart LR
+    subgraph P1["階段一　內容與身分偽造<br/>1～4 月"]
+        direction TB
+        A1["深偽與語音複製詐騙"] ~~~ A2["AI 生成影音認知作戰"] ~~~ A3["首批 AI 代理<br/>（OpenClaw）安全警示"]
+    end
+    subgraph P2["階段二　AI 作為攻擊工具<br/>5～8 月"]
+        direction TB
+        B1["首例 AI 發掘零時差"] ~~~ B2["AI 生成惡意程式與勒索軟體"] ~~~ B3["Five Eyes 聯合聲明"] ~~~ B4["台灣政府遭 AI 代理攻擊"]
+    end
+    subgraph P3["階段三　代理式自主入侵與 ARTEX 浪潮<br/>9～11 月"]
+        direction TB
+        C1["多代理框架出現<br/>Cairn、Strix、Hermes"] ~~~ C2["10 月韓日台連環個資外洩"] ~~~ C3["ARTEX 成為焦點"] ~~~ C4["FBI 與各國 CERT 專題警示"]
+    end
+    subgraph P4["階段四　官方制度化回應<br/>11 月底～12 月"]
+        direction TB
+        D1["CISA、NCSC、BSI、ASD 公告"] ~~~ D2["政府機關成為受害者"] ~~~ D3["前沿模型攻擊能力評估"] ~~~ D4["工具自身漏洞被揭露"]
+    end
+
+    P1 --> P2 --> P3 --> P4
+
+    classDef ev fill:#F1EFE8,stroke:#D3D1C7,color:#2C2C2A
+    class A1,A2,A3,B1,B2,B3,B4,C1,C2,C3,C4,D1,D2,D3,D4 ev
+
+    style P1 fill:#FAECE7,stroke:#D85A30,color:#4A1B0C
+    style P2 fill:#F5C4B3,stroke:#D85A30,color:#4A1B0C
+    style P3 fill:#F0997B,stroke:#993C1D,color:#4A1B0C
+    style P4 fill:#E1F5EE,stroke:#0F6E56,color:#04342C
 ```
 
 ### 2.5 每月國家分布
