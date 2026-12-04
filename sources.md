@@ -2,7 +2,7 @@
 
 [← 回到總覽](README.md)
 
-所有連結均於 2026-11-21／22（台北時間）以 curl 自動檢查。標記說明：✅ 可正常開啟（HTTP 200）；⚠️ 自本研究環境無法連線（逾時／阻擋境外連線），但連結出自官方網站或搜尋結果，請自行點開確認。 第五版（2026-12-04）新增之連結於 2026-12-04（台北時間）以相同方式檢查。
+所有連結均於 2026-11-21／22（台北時間）以 curl 自動檢查。標記說明：✅ 可正常開啟（HTTP 200）；⚠️ 自本研究環境無法連線（逾時／阻擋境外連線），但連結出自官方網站或搜尋結果，請自行點開確認。 第五版（2026-12-04）新增之連結於 2026-12-04（台北時間）以相同方式檢查。 第六版（2026-12-04）新增之連結亦於同日以相同方式檢查。
 
 ## 台灣
 
@@ -350,6 +350,9 @@
   - ⚠️ <https://help.doordash.com/en-us/consumers/article/november-2026-security-incident>
   - ✅ <https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175>
   - ✅ <https://www.ctvnews.ca/business/article/doordash-says-customer-data-exposed-in-ai-assisted-cyber-breach/>
+- **US-26** Perplexity公布擊退自主AI攻擊者：LLM代理以拋棄式帳號與代理池對其基礎設施做SSRF、物件儲存與API探測（11/2高峰約13分鐘4.8萬請求），未成功入侵
+  - ✅ <https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker>
+  - ✅ <https://www.csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html>
 
 ## 加拿大
 
@@ -632,4 +635,8 @@
   - ✅ <https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9fqx-7xv3-gj58>
   - ✅ <https://github.com/BaaRai/ARTEX/releases/tag/v0.7.1>
   - ✅ <https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html>
+- **GL-52** Microsoft：CyberStrikeAI關聯的ISP入侵——首道指令後約7分鐘即查詢訂戶紀錄、13分鐘內於3台同儕伺服器上傳PHP webshell；另有7起手法相似的入侵
+  - ⚠️ <https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/>
+  - ✅ <https://www.cybersecuritydive.com/news/cyberattacks-ai-linux-critical-infrastructure-microsoft/876150/>
+  - ✅ <https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087>
 

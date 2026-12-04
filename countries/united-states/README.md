@@ -2,9 +2,9 @@
 
 [← 回到總覽](../../README.md)
 
-🆕＝2026-11-21第二版新增（9–11月深度擴充）；🧨＝2026-11-22第三版新增（ARTEX專題，見[artex.md](../../artex.md)）；🧠＝2026-11-24第四版新增（AI模型專題，見[models.md](../../models.md)）；📈＝2026-12-04第五版新增（逐月趨勢；含補漏）；🔄＝第二／三版補充細節；`ARTEX`等標籤＝涉及之AI攻擊框架（`ARTEX?`＝同波疑似、未證實）。
+🆕＝2026-11-21第二版新增（9–11月深度擴充）；🧨＝2026-11-22第三版新增（ARTEX專題，見[artex.md](../../artex.md)）；🧠＝2026-11-24第四版新增（AI模型專題，見[models.md](../../models.md)）；📈＝2026-12-04第五版新增（逐月趨勢；含補漏）；🔎＝2026-12-04第六版新增（VT補件）；🔄＝第二／三版補充細節；`ARTEX`等標籤＝涉及之AI攻擊框架（`ARTEX?`＝同波疑似、未證實）。
 
-本國為主要受害方／發布國之事件：**25 件**；本國為歸因來源之跨國事件：**2 件**；本國受波及之跨國事件：**2 件**。資料期間 2026-01-01 至 2026-12-03，依日期排序。
+本國為主要受害方／發布國之事件：**26 件**；本國為歸因來源之跨國事件：**2 件**；本國受波及之跨國事件：**2 件**。資料期間 2026-01-01 至 2026-12-03，依日期排序。
 
 ## 事件列表
 
@@ -49,6 +49,7 @@
 - **US-23**：FBI官方頁面PDF由AHA轉載；CyberScoop報導稱CIA、財政部與College Board事件「皆與ARTEX使用有關」，但官方並未逐案證實，本資料庫不採此說
 - **US-24**：CISA頁面載明發布日2026-11-30；英屬曼島CSC於12/03發布內容近似之公告，未另列
 - **US-25**：公司於12/3（週四）以電郵與說明頁揭露；DoorDash說明頁自本環境以curl回403，但搜尋引擎可見其內容，故於sources.md標⚠️；CBC詢問加拿大受影響帳號數，公司表示無法提供；彭博法律標題另稱波及加拿大與澳洲，本資料庫未能自內文證實，未列入also_affects
+- **US-26**：時間軸（Perplexity，UTC）：10/24–28低量偵察、11/2高速SSRF與API掃描並由其代理平台Perplexity Computer示警、11/4發現攻擊者伺服器並通知另兩家公司、11/6–8探測停止；Perplexity部落格日期12/2。另兩家公司遭入侵之說明源自攻擊者代理工作區的紀錄，BleepingComputer引述Perplexity提醒該等紀錄可能誤判或誇大（該文以curl回403，僅作參考未列為來源）。未公布所用框架與模型。由VirusTotal補件流程（vt-enrichment.md）發現後，以Perplexity一手公告查證
 
 ## 交叉引用：涉及美國的跨國／他國事件
 
@@ -71,5 +72,6 @@
 | US-22 | 2026-11-27 | 📈 `ARTEX?` College Board（SAT／AP主辦單位）遭未授權存取：帳號建立與CSS Profile助學金申請系統受影響，機構稱「有ARTEX特徵」 | AI代理自動化入侵 | 攻擊者存取新帳號建立與CSS Profile申請系統，取得部分使用者基本帳號資訊並在部分案例發起密碼重設；College Board初步評估涉及「近期曾用於入侵全球其他大型機構的精密AI工具」，發言人向NPR稱事件「有ARTEX協助的特徵」 | College Board使用者（學生與專業人員）子集；CSS Profile申請者 | 姓名與Email等基本資料外洩、部分帳號被停用並強制重設；新帳號與CSS Profile一度停用；稱無證據顯示成績與考題資料庫遭存取 | 未歸因 | 🟢高 | [newsroom.collegeboard.org](https://newsroom.collegeboard.org/securityupdate)<br>[npr.org](https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts) |
 | US-23 | 2026-11-30 | 📈 `ARTEX/CyberStrikeAI/Cairn` FBI啟動為期90天的「Countershift」全國網路防禦與韌性行動，因應ARTEX類AI滲透框架使攻擊提速 | 政府警示/評估報告 | FBI網路處助理處長稱使用ARTEX的攻擊者可在不到3小時內從鎖定目標走到取得特權；行動列出六項威脅轉變與對應防禦（機器速度防禦、保護機器身分與受信任軟體、限制AI工具權限並保留人工核准、查證人員身分、中斷時維持營運等） | —（防禦倡議） | 行動自11/30起至2027年3月初 | —（防禦行動） | 🟢高 | [aha.org](https://www.aha.org/system/files/media/file/2026/12/fbi-countershift-national-cyber-defence%20and%20resillience-campaign-12-2-2026.pdf)<br>[infosecurity-magazine.com](https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/)<br>[cyberscoop.com](https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/) |
 | US-24 | 2026-11-30 | 📈 `ARTEX/Cairn/PentAGI/HexStrike/CyberStrikeAI` CISA警示〈防禦代理式攻擊框架的惡意使用〉：已在聯邦文職機關、州地方政府與關鍵基礎設施觀察並處理多起AOF事件 | 政府警示/評估報告 | CISA稱威脅行為者使用ARTEX、Cairn、PentAGI、HexStrike、Cyber Strike AI等LLM驅動框架，以更快速度與更大規模入侵；AOF不改變TTP或所針對的漏洞；建議縮減暴露面、補丁管理、抗釣魚MFA、最小權限、網路分段、集中日誌並偵測高頻突發活動與關閉資安工具的行為 | 美國聯邦文職行政機關（FCEB）、州／地方／部落／領地政府、關鍵基礎設施 | CISA稱截至2026年11月已處理「多起」事件（未公布數量） | 未歸因 | 🟢高 | [cisa.gov](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks) |
+| US-26 | 2026-12-02 | 🔎 Perplexity公布擊退自主AI攻擊者：LLM代理以拋棄式帳號與代理池對其基礎設施做SSRF、物件儲存與API探測（11/2高峰約13分鐘4.8萬請求），未成功入侵 | AI代理自動化入侵 | 攻擊者以自主LLM代理輪替拋棄式帳號與代理，測試伺服器端URL抓取的SSRF（含DNS rebinding指向雲端中繼資料位址）、掃描物件儲存與API路徑、嘗試提權，目標為竊取雲端與AI服務憑證（尤其Amazon Bedrock對前沿模型的存取）；Perplexity調查其暴露的伺服器，發現活躍的campaign工作區，並顯示另有兩家公司遭入侵 | Perplexity；另兩家未具名公司（依攻擊者伺服器上的工作區） | Perplexity稱出站URL驗證與授權檢查阻擋所有探測，兩週內攻擊者未存取內部服務、客戶資料或平台密鑰；另兩家公司已被通知 | 未歸因 | 🟢高 | [perplexity.ai](https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker)<br>[csoonline.com](https://www.csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html) |
 | US-25 | 2026-12-03 | 📈 DoorDash通知用戶：未授權者以「AI工具」存取使用者聯絡資料（10/22～11/25） | AI代理自動化入侵 | DoorDash稱11月發現未授權者使用AI工具取得使用者資料，已切斷存取、修補系統並向警方通報；未公布所用框架或入侵途徑 | DoorDash使用者（受影響人數與國家分布未公布） | 資料於10/22～11/25間遭取得：姓名、Email、電話與外送地址等；稱政府核發證件、銀行帳戶、信用卡與密碼資料未受影響；未公布受影響人數 | 未歸因 | 🟢高 | [help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)<br>[cbc.ca](https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175)<br>[ctvnews.ca](https://www.ctvnews.ca/business/article/doordash-says-customer-data-exposed-in-ai-assisted-cyber-breach/) |
 

@@ -4856,5 +4856,52 @@
     "added": "v5",
     "framework": [],
     "models": []
+  },
+  {
+    "id": "GL-52",
+    "date": "2026-12-01",
+    "country": "全球",
+    "source_country": "未歸因",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "AI代理自動化入侵",
+    "title": "Microsoft：CyberStrikeAI關聯的ISP入侵——首道指令後約7分鐘即查詢訂戶紀錄、13分鐘內於3台同儕伺服器上傳PHP webshell；另有7起手法相似的入侵",
+    "technique": "經自製PHP應用檢視首台Linux伺服器、取得資料庫存取資料並查詢訂戶紀錄，再於同儕伺服器上傳PHP webshell、佈署原生執行檔，直連失敗後改設內部中繼；操作在失敗後反覆更換帳號、服務名稱、解析器、埠與路由。Microsoft將入侵基礎設施連到一個攻擊者控制的CyberStrikeAI控制台，評估AI「輔助」了部分操作，但證據不足以證明完全自主或持續的端到端C2；另觀察到7起共用任務ID命名與shell指令樣式的入侵，Microsoft評估由AI攻擊工具驅動，但無法連到已知AI控制台",
+    "victims": "未具名網際網路服務業者（ISP）；另7起入侵之受害者未公布",
+    "impact": "ISP訂戶資料庫遭查詢與取用；Microsoft未公布ISP名稱、受影響訂戶數與是否中斷營運",
+    "credibility": "高",
+    "sources": [
+      "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+      "https://www.cybersecuritydive.com/news/cyberattacks-ai-linux-critical-infrastructure-microsoft/876150/",
+      "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087"
+    ],
+    "note": "Microsoft部落格日期12/1；受害ISP所在國未公布，故主檔置於「全球」。Microsoft稱「過去一個月內」操作者把同一基礎設施上的CyberStrikeAI控制台換成改版ARTEX（改名「Hounded」），但明言ARTEX已被多個無關行為者使用，此變更本身不足以將本案連到先前通報的ARTEX活動，故framework僅標CyberStrikeAI；The Register稱CyberStrikeAI開源版已於11月底由其擁有者下架。由VirusTotal補件流程（vt-enrichment.md）發現後，以Microsoft一手來源查證；Microsoft頁面以curl回HTTP 000，內容以WebFetch閱讀，於sources.md標⚠️",
+    "added": "v6",
+    "framework": [
+      "CyberStrikeAI"
+    ],
+    "models": []
+  },
+  {
+    "id": "US-26",
+    "date": "2026-12-02",
+    "country": "美國",
+    "source_country": "未歸因",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "AI代理自動化入侵",
+    "title": "Perplexity公布擊退自主AI攻擊者：LLM代理以拋棄式帳號與代理池對其基礎設施做SSRF、物件儲存與API探測（11/2高峰約13分鐘4.8萬請求），未成功入侵",
+    "technique": "攻擊者以自主LLM代理輪替拋棄式帳號與代理，測試伺服器端URL抓取的SSRF（含DNS rebinding指向雲端中繼資料位址）、掃描物件儲存與API路徑、嘗試提權，目標為竊取雲端與AI服務憑證（尤其Amazon Bedrock對前沿模型的存取）；Perplexity調查其暴露的伺服器，發現活躍的campaign工作區，並顯示另有兩家公司遭入侵",
+    "victims": "Perplexity；另兩家未具名公司（依攻擊者伺服器上的工作區）",
+    "impact": "Perplexity稱出站URL驗證與授權檢查阻擋所有探測，兩週內攻擊者未存取內部服務、客戶資料或平台密鑰；另兩家公司已被通知",
+    "credibility": "高",
+    "sources": [
+      "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "https://www.csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html"
+    ],
+    "note": "時間軸（Perplexity，UTC）：10/24–28低量偵察、11/2高速SSRF與API掃描並由其代理平台Perplexity Computer示警、11/4發現攻擊者伺服器並通知另兩家公司、11/6–8探測停止；Perplexity部落格日期12/2。另兩家公司遭入侵之說明源自攻擊者代理工作區的紀錄，BleepingComputer引述Perplexity提醒該等紀錄可能誤判或誇大（該文以curl回403，僅作參考未列為來源）。未公布所用框架與模型。由VirusTotal補件流程（vt-enrichment.md）發現後，以Perplexity一手公告查證",
+    "added": "v6",
+    "framework": [],
+    "models": []
   }
 ]

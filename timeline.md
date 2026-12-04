@@ -231,13 +231,15 @@
 - **2026-11-30**｜[美國](countries/united-states/README.md)｜US-23｜📈 FBI啟動為期90天的「Countershift」全國網路防禦與韌性行動，因應ARTEX類AI滲透框架使攻擊提速（政府警示/評估報告；可信度高）
 - **2026-11-30**｜[美國](countries/united-states/README.md)｜US-24｜📈 CISA警示〈防禦代理式攻擊框架的惡意使用〉：已在聯邦文職機關、州地方政府與關鍵基礎設施觀察並處理多起AOF事件（政府警示/評估報告；可信度高）
 
-## 2026-12（11 件）
+## 2026-12（13 件）
 
 - **2026-12-01**｜[全球](countries/global/README.md)｜GL-51｜📈 ARTEX自身RCE漏洞：被掃描網站可藉嵌入提示注入使ARTEX代理執行指令（GHSA-9fqx-7xv3-gj58，≤0.7.0；0.7.1加入沙箱），多家團隊獨立重現（針對AI系統/平台的攻擊；可信度高）
 - **2026-12-01**｜[日本](countries/japan/README.md)｜JP-19｜📈 日本警察廳開設「法人專用諮詢・通報窗口：網路被害110」，12/1起運作，承接11/6網路安全緊急對策套案（政府警示/評估報告；可信度高）
 - **2026-12-01**｜[英國](countries/united-kingdom/README.md)｜UK-07｜📈 英國NCSC＋AISI：「GPT Astra」前沿模型在無預設入侵路徑的受防護網路模擬中自主完成複雜攻擊鏈，AI攻擊能力出現「重大躍升」（政府警示/評估報告；可信度高）
+- **2026-12-01**｜[全球](countries/global/README.md)｜GL-52｜🔎 Microsoft：CyberStrikeAI關聯的ISP入侵——首道指令後約7分鐘即查詢訂戶紀錄、13分鐘內於3台同儕伺服器上傳PHP webshell；另有7起手法相似的入侵（AI代理自動化入侵；可信度高）
 - **2026-12-02**｜[日本](countries/japan/README.md)｜JP-20｜📈 ネオス（Neos）AI服務「OfficeAI社員」「OfficeBot」遭第三方未授權存取：BOT識別資訊遭取得，部分客戶BOT環境有生成回答與下載資料的跡象（針對AI系統/平台的攻擊；可信度高）
 - **2026-12-02**｜[日本](countries/japan/README.md)｜JP-21｜📈 ラクスル（Raksul）公告：委外Fireworks AI遭未授權存取，致「Notion AI」聊天紀錄部分外洩；另有KARTE事件波及約511萬筆會員資料（AI供應鏈攻擊；可信度中）
+- **2026-12-02**｜[美國](countries/united-states/README.md)｜US-26｜🔎 Perplexity公布擊退自主AI攻擊者：LLM代理以拋棄式帳號與代理池對其基礎設施做SSRF、物件儲存與API探測（11/2高峰約13分鐘4.8萬請求），未成功入侵（AI代理自動化入侵；可信度高）
 - **2026-12-03**｜[澳洲](countries/australia/README.md)｜AU-04｜📈 澳洲ASD／ACSC指引〈AI輔助攻擊性安全工具的近期經驗〉：國家級與財務動機行為者以AI工具加速並擴大對澳洲目標的入侵（政府警示/評估報告；可信度高）
 - **2026-12-03**｜[韓國](countries/south-korea/README.md)｜KR-15｜📈 科技部／KISA公布2026下半年「網路危機應變模擬演練」：首度以AI代理做模擬滲透，每家企業找到的弱點為上半年人工檢測的約2.1倍（政府警示/評估報告；可信度中）
 - **2026-12-03**｜[韓國](countries/south-korea/README.md)｜KR-16｜📈 李在明總統於首席秘書官會議指示：AI遭濫用之駭客行為已威脅國家安全，加速研議「網路安全沙皇」與跨政府應對體系（政府警示/評估報告；可信度高）

@@ -225,6 +225,8 @@
 
 ## 六、公開 IOC（已去武化）
 
+> 🔎 第六版補充：VirusTotal 上對應 ARTEX 的 collection／IoC（含 GTIG、Storm-0940、Storm-3358、Vapor Panda、UNC7155、UNC7224、Crafty Falcon 等）、旗標與使用限制見 [`vt-enrichment.md`](vt-enrichment.md) 與 [`data/vt-iocs.csv`](data/vt-iocs.csv)（IoC 已去武化；GameHook 雜湊疑為被側載的合法程式，勿單靠雜湊封鎖；VT 標註 ARTEX 首次活動 2024-12-30 為未確認，與本專題的 2026-07 不一致，以本專題為準）。
+
 > ⚠️ 以下 IOC 皆摘自官方或廠商公開報告，可能已失效或被重新分配（雲端／代理 IP 尤其如此），**僅供查核自身日誌**，請勿直接據以封鎖或指控。UA 與 IP 容易更換，宜結合行為偵測。
 
 ### FBI FLASH-20261113-001（[US-16](countries/united-states/README.md)，[PDF](https://www.ic3.gov/CSA/2026/261113.pdf)、[CSV](https://www.ic3.gov/CSA/2026/261113.csv)）

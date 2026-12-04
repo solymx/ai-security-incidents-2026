@@ -1,5 +1,7 @@
 # 2026 年全球 AI 相關資安事件資料庫（ai-security-incidents-2026）
 
+> 🔎 **VirusTotal 佐證與 IoC（2026-12-04 新增）**：以 VT 的威脅行為者／活動／報導 collection 作為第三方佐證，並提供去武化 IoC 清單 → **[`vt-enrichment.md`](vt-enrichment.md)**、[`data/vt-iocs.csv`](data/vt-iocs.csv)（使用前請先讀其中「使用限制」）
+>
 > 📈 **逐月趨勢專題（2026-12-04 新增）**：2026 年 1～12 月逐月事件數（依類別、依國家，由腳本計算）、每月重點事件、AI 攻擊趨勢演變分析（階段、模型與框架、目標與國家、各國政府回應）與限制 → **[`monthly-trends.md`](monthly-trends.md)**
 >
 > 🧨 **ARTEX 專題（2026-11-22 新增）**：AI 自主滲透框架 ARTEX 的來源、能力、操作者歸因、44 件相關事件（台灣優先）、時間軸、受害產業統計、去武化 IOC、偵測與緩解建議、與 Cairn／CyberStrikeAI／PentAGI／Strix／OpenClaw／Hermes 比較 → **[`artex.md`](artex.md)**
@@ -8,14 +10,15 @@
 
 整理 **2026-01-01 至 2026-12-04** 間公開報導的 AI 相關資安事件與重大政府示警，**依國家分類**，以東亞（台灣優先）為重點。全部內容以繁體中文撰寫，標題與摘要為翻譯整理，**保留原始來源連結**。
 
-- 收錄事件總數：**205 件**（可信度 高 144 件、中 57 件、低 4 件）
+- 收錄事件總數：**207 件**（可信度 高 146 件、中 57 件、低 4 件）
 - 完整資料：[`data/events.csv`](data/events.csv)（UTF-8 with BOM，可直接以 Excel 開啟）、[`data/events.json`](data/events.json)
 - 依時間瀏覽：[`timeline.md`](timeline.md)｜所有來源連結與檢查結果：[`sources.md`](sources.md)
 - 資料截止：2026-12-04（台北時間；最新事件日 2026-12-03）｜**第五版**（2026-12-04）：新增逐月趨勢專題 [`monthly-trends.md`](monthly-trends.md)，並補入 11/24～12/03 的最新事件 23 件，以及先前漏收、已查證的 11 月事件 3 件（📈，共 26 件；CN-15、JP-18、GL-49）。
+- **第六版**（2026-12-04）：新增 [`vt-enrichment.md`](vt-enrichment.md)（VirusTotal 佐證）與 [`data/vt-iocs.csv`](data/vt-iocs.csv)（2,755 筆去武化 IoC）；並由 VT 候選 collection 中，以一手來源（Microsoft、Perplexity）查證後新增 2 件（🔎：GL-52、US-26），其餘候選仍未收錄。
 - **第四版**（2026-11-24）：AI 模型專題，新增 6 件（🧠），資料新增 `models` 欄位（僅有來源者填寫，21 件），詳見 [`models.md`](models.md)
 - **第三版**（2026-11-22）：ARTEX 專題，新增 24 件（🧨），資料新增 `framework` 欄位標記涉及之 AI 攻擊框架（確認涉及 ARTEX 者 44 件、疑似 8 件），詳見 [`artex.md`](artex.md)
 - **第二版**：9–11 月深度擴充，新增 65 件（🆕），並補強多筆既有事件（🔄），詳見 [`sep-nov-2026.md`](sep-nov-2026.md)
-- 9–11 月事件共 **150 件**，占全部 73%
+- 9–11 月事件共 **150 件**，占全部 72%
 
 ## 國家索引
 
@@ -33,7 +36,7 @@
 | 8 | **越南** | 東南亞 | 0 | 0 | 1 | 0 | [countries/vietnam](countries/vietnam/README.md) |
 | 9 | **泰國** | 東南亞 | 1 | 0 | 0 | 1 | [countries/thailand](countries/thailand/README.md) |
 | 10 | **印度** | 南亞 | 5 | 0 | 1 | 3 | [countries/india](countries/india/README.md) |
-| 11 | **美國** | 北美 | 25 | 2 | 2 | 5 | [countries/united-states](countries/united-states/README.md) |
+| 11 | **美國** | 北美 | 26 | 2 | 2 | 5 | [countries/united-states](countries/united-states/README.md) |
 | 12 | **加拿大** | 北美 | 3 | 0 | 1 | 0 | [countries/canada](countries/canada/README.md) |
 | 13 | **英國** | 歐洲 | 7 | 0 | 0 | 1 | [countries/united-kingdom](countries/united-kingdom/README.md) |
 | 14 | **法國** | 歐洲 | 2 | 0 | 0 | 0 | [countries/france](countries/france/README.md) |
@@ -53,7 +56,7 @@
 | 28 | **巴西** | 拉丁美洲 | 2 | 0 | 0 | 2 | [countries/brazil](countries/brazil/README.md) |
 | 29 | **墨西哥** | 拉丁美洲 | 1 | 0 | 0 | 1 | [countries/mexico](countries/mexico/README.md) |
 | 30 | **南非** | 非洲 | 2 | 0 | 0 | 1 | [countries/south-africa](countries/south-africa/README.md) |
-| 31 | **全球** | 全球／跨國 | 51 | 0 | 0 | 23 | [countries/global](countries/global/README.md) |
+| 31 | **全球** | 全球／跨國 | 52 | 0 | 0 | 23 | [countries/global](countries/global/README.md) |
 | 32 | **北韓** | 東亞 | 0 | 7 | 0 | 0 | [countries/north-korea](countries/north-korea/README.md) |
 | 33 | **伊朗** | 中東 | 0 | 5 | 0 | 0 | [countries/iran](countries/iran/README.md) |
 | 34 | **巴基斯坦** | 南亞 | 0 | 1 | 0 | 0 | [countries/pakistan](countries/pakistan/README.md) |
@@ -69,7 +72,7 @@
 
 | 類別 | 件數 |
 |---|---|
-| AI代理自動化入侵 | 71 |
+| AI代理自動化入侵 | 73 |
 | 政府警示/評估報告 | 47 |
 | AI輔助攻擊/惡意程式 | 24 |
 | 針對AI系統/平台的攻擊 | 23 |
@@ -92,7 +95,7 @@
 | 2026-09 | 27 | ███████████████████████████ |
 | 2026-10 | 52 | ████████████████████████████████████████████████████ |
 | 2026-11 | 71 | ███████████████████████████████████████████████████████████████████████ |
-| 2026-12 | 11 | ███████████ |
+| 2026-12 | 13 | █████████████ |
 
 > 2026-12 僅統計至 2026-12-04（約前 4 天），不可與整月比較；各月詳細分析見 [`monthly-trends.md`](monthly-trends.md)。
 
@@ -130,6 +133,12 @@
 | 🟢 高 | 政府機關、CERT、執法單位或資安／AI 廠商**第一手**發布（新聞稿、通報、威脅報告、受害企業自行公告）。 |
 | 🟡 中 | 具公信力的媒體引述消息來源或轉述官方說法，但未取得第一手文件；或第一手文件存在、但「AI 參與」僅為推估。 |
 | 🔴 低 | 單一未經證實的報導或當事人自述（本資料集僅少數收錄，並於附註說明）。 |
+
+## VirusTotal 佐證與 IoC（第六版）
+
+- [`vt-enrichment.md`](vt-enrichment.md)：事件 × VirusTotal collection／IoC 對照、VT 上的 AI 攻擊行為者與工具集合、未收錄的候選 collection、各事件 VT 覆蓋狀態與（推論性的）演進分析。查詢時間 2026-12-04 09:40–09:58（UTC+8）。
+- [`data/vt-iocs.csv`](data/vt-iocs.csv)：2,755 筆**去武化** IoC（`[.]`、`hxxp`）。`scope=repo` 為本資料庫事件文件中的 IoC（92 筆，附 `event_ids`）；`scope=vt_pivot` 為 VT collection 樞紐擴充（2,663 筆，`event_ids_inferred` 是依標題／關鍵字推論的對應）。欄位含來源 collection（`vt_collections`）、`vt_link`、`vt_query_time`、`flags`／`flag_note`。被移除的 166 筆（VT 0 偵測的網域／URL）列於 [`data/vt-iocs-excluded.csv`](data/vt-iocs-excluded.csv)。
+- **使用注意**：①請**勿整批封鎖**，先比對自家日誌與時間範圍；②`suspected_legit_sideload`（GL-26 的 GameHook 雜湊 `49fe70419f…`，VT 1/74 且有數位簽章）是疑似被側載利用的合法程式，**不是惡意樣本**；③CRAFTY FALCON、UAT-9921、UAT-10147（及一個 Crowdsourced 集合）成員完全相同，只算一個來源（`shared_117_list`）；④GTIG 的 ARTEX collection 標註首次活動 2024-12-30（未確認）與本 repo 的 2026-07-26 衝突，視為未確認，repo 日期不變；⑤事件 ↔ collection 對應與 §8 演進皆為推論，且 9–11 月占事件約 72%，存在取樣偏誤；⑥第五版新增的 26 件事件尚未查 VT；⑦VT 的 collection 與留言為第三方內容，VT 並未背書。
 
 ## 方法與限制
 

@@ -2,9 +2,9 @@
 
 [← 回到總覽](../../README.md)
 
-🆕＝2026-11-21第二版新增（9–11月深度擴充）；🧨＝2026-11-22第三版新增（ARTEX專題，見[artex.md](../../artex.md)）；🧠＝2026-11-24第四版新增（AI模型專題，見[models.md](../../models.md)）；📈＝2026-12-04第五版新增（逐月趨勢；含補漏）；🔄＝第二／三版補充細節；`ARTEX`等標籤＝涉及之AI攻擊框架（`ARTEX?`＝同波疑似、未證實）。
+🆕＝2026-11-21第二版新增（9–11月深度擴充）；🧨＝2026-11-22第三版新增（ARTEX專題，見[artex.md](../../artex.md)）；🧠＝2026-11-24第四版新增（AI模型專題，見[models.md](../../models.md)）；📈＝2026-12-04第五版新增（逐月趨勢；含補漏）；🔎＝2026-12-04第六版新增（VT補件）；🔄＝第二／三版補充細節；`ARTEX`等標籤＝涉及之AI攻擊框架（`ARTEX?`＝同波疑似、未證實）。
 
-本國為主要受害方／發布國之事件：**51 件**；本國為歸因來源之跨國事件：**0 件**；本國受波及之跨國事件：**0 件**。資料期間 2026-01-01 至 2026-12-03，依日期排序。
+本國為主要受害方／發布國之事件：**52 件**；本國為歸因來源之跨國事件：**0 件**；本國受波及之跨國事件：**0 件**。資料期間 2026-01-01 至 2026-12-03，依日期排序。
 
 ## 事件列表
 
@@ -61,6 +61,7 @@
 | GL-49 | 2026-11-20 | 📈 `Cairn` Amazon：中國關聯行動者操作的Cairn AI代理自行發現MONAI Label零時差漏洞（約11分鐘由API探索走到任意寫檔，後續取得root反向殼層），目標為東亞（中國大陸以外）大學 | AI代理自動化入侵 | Amazon於9/10發現一台未設認證而公開的Cairn實例，揭露9/8起約48小時的行動：操作者給定IP清單與「取得shell」目標，多個AI代理自行規劃與調整；對一所大學的Redis發動約16小時、148次連續動作，另對GPU伺服器以約80個蒐集來的真實帳號試約3萬組憑證；代理在MONAI Label（≤0.8.5）上傳端點發現路徑穿越零時差，約11分鐘由API探索走到任意寫檔，後續場次寫入Python啟動檔並觸發訓練端點，取得root反向殼層 | 東亞（中國大陸以外）多所大學；具體國家與校名未公布 | 至少一所大學伺服器遭取得root反向殼層；MONAI Label已於11/22發布0.8.6修補（依iThome週報） | 中國（Amazon中度信心：簡體中文提示詞、中國標準時間、鎖定戰略價值大學） | 🟢高 | [aws.amazon.com](https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/)<br>[github.com](https://github.com/project-monai/monailabel/security/advisories/GHSA-qc22-rmgc-vg94)<br>[ithome.com.tw](https://www.ithome.com.tw/news/180857) |
 | GL-50 | 2026-11-30 | 📈 路透獨家：AI驅動攻擊激增，事故應變公司開始拒收受害客戶；10月事件量較去年同期或其他月份成長約30%～100% | 政府警示/評估報告 | 路透訪問16家事故應變、科技與保險公司：多數稱10月入侵事件大增，並歸因於可讓AI模型近乎全自主執行長期複雜操作的免費代理工具；Cisco稱10月事件量為2026年平均的兩倍以上，Kroll、LevelBlue、Booz Allen分別增加72%、60%、27% | 全球企業與機構（以應變公司客戶為樣本） | 部分應變公司因量能不足拒收客戶；Rapid7、Sophos、Huntress則稱嚴重事件數持平或事件數與去年相當 | —（產業調查） | 🟡中 | [reuters.com](https://www.reuters.com/5f374b32b07b/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/) |
 | GL-51 | 2026-12-01 | 📈 `ARTEX` ARTEX自身RCE漏洞：被掃描網站可藉嵌入提示注入使ARTEX代理執行指令（GHSA-9fqx-7xv3-gj58，≤0.7.0；0.7.1加入沙箱），多家團隊獨立重現 | 針對AI系統/平台的攻擊 | GitHub安全公告（CVSS 8.2）：目標網站只需提供含指令的頁面，代理經WebFetch讀取後交給Bash執行；預設Docker部署中可讀取各次任務的逐字稿（含他客戶憑證）並寫入共用家目錄造成持久化。The Hacker News彙整：NebuSec以ArtexPot誘捕服務在36次執行中33次達成程式碼執行；Baldur Security以GLM-5.3單次紀錄取得反向殼層；Café Security Research以原始碼審查指出缺少沙箱 | 操作ARTEX的攻擊者與滲透測試者（含攻擊者自身的營運資料） | 防禦方可反向取得攻擊者基礎設施與營運資料的可能性；ArtexPot公開誘捕點曾記錄5次反向殼層連線（3次來自未識別框架、2次來自ARTEX）；尚未證實可逃出容器至主機 | —（針對工具本身） | 🟢高 | [github.com](https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9fqx-7xv3-gj58)<br>[github.com](https://github.com/BaaRai/ARTEX/releases/tag/v0.7.1)<br>[thehackernews.com](https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html) |
+| GL-52 | 2026-12-01 | 🔎 `CyberStrikeAI` Microsoft：CyberStrikeAI關聯的ISP入侵——首道指令後約7分鐘即查詢訂戶紀錄、13分鐘內於3台同儕伺服器上傳PHP webshell；另有7起手法相似的入侵 | AI代理自動化入侵 | 經自製PHP應用檢視首台Linux伺服器、取得資料庫存取資料並查詢訂戶紀錄，再於同儕伺服器上傳PHP webshell、佈署原生執行檔，直連失敗後改設內部中繼；操作在失敗後反覆更換帳號、服務名稱、解析器、埠與路由。Microsoft將入侵基礎設施連到一個攻擊者控制的CyberStrikeAI控制台，評估AI「輔助」了部分操作，但證據不足以證明完全自主或持續的端到端C2；另觀察到7起共用任務ID命名與shell指令樣式的入侵，Microsoft評估由AI攻擊工具驅動，但無法連到已知AI控制台 | 未具名網際網路服務業者（ISP）；另7起入侵之受害者未公布 | ISP訂戶資料庫遭查詢與取用；Microsoft未公布ISP名稱、受影響訂戶數與是否中斷營運 | 未歸因 | 🟢高 | [microsoft.com](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/)<br>[cybersecuritydive.com](https://www.cybersecuritydive.com/news/cyberattacks-ai-linux-critical-infrastructure-microsoft/876150/)<br>[theregister.com](https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087) |
 
 ## 事件補充說明
 
@@ -87,4 +88,5 @@
 - **GL-49**：Amazon部落格發布於2026-11-20；受害大學所在國未公開，故主檔置於「全球」，不臆測台灣是否在內
 - **GL-50**：媒體對16家公司的非隨機調查，各家統計口徑不同，且Rapid7等明確提醒「嚴重事件」並未同步增加；僅能視為趨勢參考，不可當作全球統計
 - **GL-51**：公告與0.7.1發布日為2026-12-01；測試模型（gpt-4.1、GLM-5.3）為實驗室設定，不代表實戰攻擊者用的模型；NebuSec自述未載明其捕獲行為的法律依據；Dark Reading報導自本環境無法開啟（HTTP 403）；ARTEX官方倉庫名為BaaRai/ARTEX
+- **GL-52**：Microsoft部落格日期12/1；受害ISP所在國未公布，故主檔置於「全球」。Microsoft稱「過去一個月內」操作者把同一基礎設施上的CyberStrikeAI控制台換成改版ARTEX（改名「Hounded」），但明言ARTEX已被多個無關行為者使用，此變更本身不足以將本案連到先前通報的ARTEX活動，故framework僅標CyberStrikeAI；The Register稱CyberStrikeAI開源版已於11月底由其擁有者下架。由VirusTotal補件流程（vt-enrichment.md）發現後，以Microsoft一手來源查證；Microsoft頁面以curl回HTTP 000，內容以WebFetch閱讀，於sources.md標⚠️
 
