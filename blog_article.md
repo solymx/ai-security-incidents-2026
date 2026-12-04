@@ -427,7 +427,7 @@ flowchart LR
 
 ## 五、限制
 
-1. **蒐集偏誤（最重要）**：9–11 月是依指示「多挖一點」的深度蒐集期，1–8 月蒐集較淺。1–8 月 44 件、月均 5.5 件，9–11 月 150 件、月均 50.0 件，兩者的差距**不能**直接解讀為攻擊量的真實倍數。〔分析〕但 FBI、NCSC、瑞士 NCSC、Reuters 等獨立來源也都描述 9–11 月事件量激增（[US-24](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)、[UK-05](https://www.ncsc.gov.uk/sites/default/files/2026-12/Familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks.pdf)、[CH-01](https://www.bacs.admin.ch/en/26-ki-agenten-1-en)、[GL-50](https://www.reuters.com/5f374b32b07b/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/)），因此「9–11 月確有明顯浪潮」的方向判斷有獨立支持；惟 Reuters 的調查亦提醒各家統計不一，Rapid7 稱嚴重事件並未同步增加（[GL-50](https://www.reuters.com/5f374b32b07b/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/)）。
+1. **蒐集偏誤（最重要）**：9–11 月開始收集，且深度挖掘，1–8 月蒐集比較少。1–8 月 44 件、月均 5.5 件，9–11 月 150 件、月均 50.0 件，兩者的差距**不能**直接解讀為攻擊量的真實倍數。〔分析〕但 FBI、NCSC、瑞士 NCSC、Reuters 等獨立來源也都描述 9–11 月事件量激增（[US-24](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)、[UK-05](https://www.ncsc.gov.uk/sites/default/files/2026-12/Familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks.pdf)、[CH-01](https://www.bacs.admin.ch/en/26-ki-agenten-1-en)、[GL-50](https://www.reuters.com/5f374b32b07b/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/)），因此「9–11 月確有明顯浪潮」的方向判斷有獨立支持；惟 Reuters 的調查亦提醒各家統計不一，Rapid7 稱嚴重事件並未同步增加（[GL-50](https://www.reuters.com/5f374b32b07b/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/)）。
 2. **12 月為部分月份**：僅統計至 2026-12-03，13 件不能與整月比較，也不能據此外推全月。
 3. **公開揭露日 ≠ 事件發生日**：本資料庫以「公開揭露日」分月。許多事件發生早於揭露，例如資安署稱 AI 代理攻擊政府自 7 月起、11/11 才公開（[TW-14](https://moda.gov.tw/ACS/press/news/press/21422)）、FBI 稱 ARTEX 自 8 月起被惡意使用（[US-16](https://www.ic3.gov/CSA/2026/261113.pdf)）、91APP 事件發生於 10/3–10/14 而公告於 10/22（[TW-12](https://www.cna.com.tw/news/afe/202610220434.aspx)）。部分事件僅知月份（如 2026-02 的警察廳報告）。因此月計數反映的是「被看見的時間」，不是「發生的時間」。
 4. **媒體與廠商報告的聚集效應**：單一報告可產生多件事件（例如 OpenAI 2/25 報告、FBI 11/13 FLASH 後的廠商跟進），使當月計數上升；同一攻擊活動被多家廠商重複報導時，資料庫僅在主要事件下併列來源，但仍可能有概念上的重複。
@@ -435,17 +435,3 @@ flowchart LR
 6. **語言與地區覆蓋**：以中、英、日、韓來源為主；歐洲、非洲、拉丁美洲覆蓋較薄；中國作為受害方的具體個案極少公開（見 README 的限制）。
 7. **刻意排除**：沒有公開證據顯示涉及 AI 的外洩不收錄。本版另外查到但未收錄的例子：美國空軍 Cloud One（路透 11/27 報導僅以 AI 作為背景脈絡，未指出本案使用 AI）、美國財政部 FinCEN（官方未證實與 ARTEX 有關）、FBI NCIC 事件（未見與 AI 的連結）。
 
-## 六、如何重現
-
-```bash
-python3 scripts/build_monthly_trends.py
-# 讀取 data/events.csv，重新產生本檔，並呼叫 scripts/plot_category_trends.py 產生：
-#   images/monthly-trend.png（堆疊長條：總量與組成）
-#   images/category-trend-small-multiples.png（小倍數圖，共用縱軸）
-#   images/category-trend-small-multiples-free-yaxis.png（小倍數圖，獨立縱軸）
-#   images/category-month-heatmap.png
-#   images/category-period-avg.png
-# PNG 需 matplotlib 與 CJK 字型（如 Noto Sans CJK）；沒有時仍會產出 markdown
-```
-
-若更新 `data/events.csv`，重新執行即可讓所有件數與表格同步；敘述段落中的事件連結取自資料欄位，ID 必須存在於資料中。
