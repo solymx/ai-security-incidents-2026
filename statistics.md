@@ -78,7 +78,38 @@ xychart-beta
     bar [5, 9, 6, 5, 2, 6, 6, 5, 27, 52, 71, 13]
 ```
 
-更完整的逐月敘述、階段分析與限制見 [`monthly-trends.md`](monthly-trends.md)。
+### 3.1 各類別隨時間的變化
+
+堆疊長條適於看各月**總量與類別組成**（見 3.2），但不適於看**單一類別**自己怎麼變。以下圖表回答：哪一類成長最快、哪一類相對穩定、哪一類是近期才明顯增加。更完整的逐月敘述與階段分析見 [`monthly-trends.md`](monthly-trends.md)。
+
+〔分析〕以下皆以公開揭露日計算，並以 **9–11 月月均 ÷ 1–8 月月均** 的倍率比較各類變化（12 月為部分月份，不納入）。
+
+- **成長最快**：代理入侵（首見 6 月；1–8 月 5 件、月均 0.6；9–11 月 65 件、月均 21.7，約 35 倍）、針對AI系統（首見 2 月；1–8 月 3 件、月均 0.4；9–11 月 18 件、月均 6.0，約 16 倍）、警示／評估（首見 2 月；1–8 月 9 件、月均 1.1；9–11 月 31 件、月均 10.3，約 9.2 倍）。
+- **相對穩定**（倍率最低，未隨 9–11 月總量同步膨脹）：認知作戰（首見 1 月；1–8 月 8 件、月均 1.0；9–11 月 6 件、月均 2.0，約 2.0 倍）、AI供應鏈（首見 2 月；1–8 月 3 件、月均 0.4；9–11 月 4 件、月均 1.3，約 3.6 倍）、深偽詐騙（首見 1 月；1–8 月 7 件、月均 0.9；9–11 月 11 件、月均 3.7，約 4.2 倍）。
+- **近期才顯著增加**：代理入侵在資料庫中 6 月才首見，其後在 9–11 月陡升（65 件，占該類全年 89%）；針對AI系統雖 2 月已有紀錄，但 1–8 月僅 3 件，9–11 月才增至 18 件。
+- **蒐集偏誤**：9–11 月是深度蒐集期，1–8 月較淺，故上述倍率**不能**直接當成真實攻擊量的倍數；方向判斷（代理入侵與針對 AI 系統在後期占比明顯上升）與各國官方對 9–11 月浪潮的描述相符，但倍數本身含蒐集深度的差異。
+
+**小倍數圖（共用縱軸）**：每個類別一張小圖、七張共用同一縱軸，可直接比較各類高低與起伏。圖上標首見月與 1–8 月／9–11 月合計。空心點為 12 月（部分月份）。
+
+![各類別每月事件數（小倍數圖，共用縱軸）](images/category-trend-small-multiples.png)
+
+**小倍數圖（獨立縱軸）**：各圖縱軸尺度不同，只適於看該類自身起伏，**不能**用線的高低比較不同類的件數。
+
+![各類別每月事件數（小倍數圖，獨立縱軸）](images/category-trend-small-multiples-free-yaxis.png)
+
+**熱圖**：類別 × 月份，格內為件數，便於看出何時開始出現、何時變密。
+
+![類別 × 月份熱圖](images/category-month-heatmap.png)
+
+**月均比較**：各類 1–8 月月均相對 9–11 月月均（12 月不納入）；柱頂為倍率。這張圖最直接回答「哪一類成長最快」。倍率含蒐集偏誤，解釋見上方〔分析〕。
+
+![各類別月均：1–8 月相對 9–11 月](images/category-period-avg.png)
+
+### 3.2 總量與組成
+
+堆疊長條只用來看各月合計與類別占比；單一類別的走勢見 3.1。
+
+![每月事件總量與類別組成（堆疊長條）](images/monthly-trend.png)
 
 ## 4. 依國家／地區
 
@@ -480,6 +511,13 @@ ARTEX 專題（能力、歸因、IOC、偵測建議）見 [`artex.md`](artex.md)
 ```bash
 python3 scripts/build_statistics.py
 # 讀取 data/events.csv、data/vt-iocs.csv，產生本檔並更新 README 短表
-# PNG（images/stats-category.png、stats-country.png）需 matplotlib 與 CJK 字型（如 Noto Sans CJK）；沒有時仍會產出 markdown
+# 亦呼叫 scripts/plot_category_trends.py，產生：
+#   images/monthly-trend.png（堆疊長條：總量與組成）
+#   images/category-trend-small-multiples.png（小倍數圖，共用縱軸）
+#   images/category-trend-small-multiples-free-yaxis.png（小倍數圖，獨立縱軸）
+#   images/category-month-heatmap.png
+#   images/category-period-avg.png
+#   以及 images/stats-category.png、stats-country.png
+# PNG 需 matplotlib 與 CJK 字型（如 Noto Sans CJK）；沒有時仍會產出 markdown
 ```
 

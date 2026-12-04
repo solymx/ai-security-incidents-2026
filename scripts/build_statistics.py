@@ -392,6 +392,16 @@ try:
 except Exception as e:
     print('PNG skipped:', e, file=sys.stderr)
 
+sys.path.insert(0, os.path.join(ROOT, 'scripts'))
+import plot_category_trends as ptrend
+motion = ptrend.compute_motion(cat_m)
+try:
+    paths, _ = ptrend.render_all(cat_m, MAXD, N, 'images')
+    for k in ('stacked', 'small', 'small_free', 'heatmap', 'period'):
+        pngs.append(paths[k])
+except Exception as e:
+    print('category-trend PNG skipped:', e, file=sys.stderr)
+
 # ===================================================================== markdown
 o = []
 w = o.append
@@ -476,8 +486,37 @@ w(f'    y-axis "件數" 0 --> {((max(cnt_m.values()) // 10) + 1) * 10}')
 w('    bar [' + ', '.join(str(cnt_m[m]) for m in MONTHS) + ']')
 w('```')
 w('')
-w('更完整的逐月敘述、階段分析與限制見 [`monthly-trends.md`](monthly-trends.md)。')
+w('### 3.1 各類別隨時間的變化')
 w('')
+w('堆疊長條適於看各月**總量與類別組成**（見 3.2），但不適於看**單一類別**自己怎麼變。以下圖表回答：哪一類成長最快、哪一類相對穩定、哪一類是近期才明顯增加。更完整的逐月敘述與階段分析見 [`monthly-trends.md`](monthly-trends.md)。')
+w('')
+if motion:
+    w(ptrend.analysis_markdown(motion))
+    w('')
+if 'images/category-trend-small-multiples.png' in pngs:
+    w('**小倍數圖（共用縱軸）**：每個類別一張小圖、七張共用同一縱軸，可直接比較各類高低與起伏。圖上標首見月與 1–8 月／9–11 月合計。空心點為 12 月（部分月份）。')
+    w('')
+    w('![各類別每月事件數（小倍數圖，共用縱軸）](images/category-trend-small-multiples.png)')
+    w('')
+    w('**小倍數圖（獨立縱軸）**：各圖縱軸尺度不同，只適於看該類自身起伏，**不能**用線的高低比較不同類的件數。')
+    w('')
+    w('![各類別每月事件數（小倍數圖，獨立縱軸）](images/category-trend-small-multiples-free-yaxis.png)')
+    w('')
+    w('**熱圖**：類別 × 月份，格內為件數，便於看出何時開始出現、何時變密。')
+    w('')
+    w('![類別 × 月份熱圖](images/category-month-heatmap.png)')
+    w('')
+    w('**月均比較**：各類 1–8 月月均相對 9–11 月月均（12 月不納入）；柱頂為倍率。這張圖最直接回答「哪一類成長最快」。倍率含蒐集偏誤，解釋見上方〔分析〕。')
+    w('')
+    w('![各類別月均：1–8 月相對 9–11 月](images/category-period-avg.png)')
+    w('')
+w('### 3.2 總量與組成')
+w('')
+w('堆疊長條只用來看各月合計與類別占比；單一類別的走勢見 3.1。')
+w('')
+if 'images/monthly-trend.png' in pngs:
+    w('![每月事件總量與類別組成（堆疊長條）](images/monthly-trend.png)')
+    w('')
 
 # ---- 4 國家
 w('## 4. 依國家／地區')
@@ -826,7 +865,14 @@ w('')
 w('```bash')
 w('python3 scripts/build_statistics.py')
 w('# 讀取 data/events.csv、data/vt-iocs.csv，產生本檔並更新 README 短表')
-w('# PNG（images/stats-category.png、stats-country.png）需 matplotlib 與 CJK 字型（如 Noto Sans CJK）；沒有時仍會產出 markdown')
+w('# 亦呼叫 scripts/plot_category_trends.py，產生：')
+w('#   images/monthly-trend.png（堆疊長條：總量與組成）')
+w('#   images/category-trend-small-multiples.png（小倍數圖，共用縱軸）')
+w('#   images/category-trend-small-multiples-free-yaxis.png（小倍數圖，獨立縱軸）')
+w('#   images/category-month-heatmap.png')
+w('#   images/category-period-avg.png')
+w('#   以及 images/stats-category.png、stats-country.png')
+w('# PNG 需 matplotlib 與 CJK 字型（如 Noto Sans CJK）；沒有時仍會產出 markdown')
 w('```')
 w('')
 
@@ -866,7 +912,7 @@ def patch_readme():
            '```']
     note = (f'> \\* 2026-12 僅統計至 {MAXD}（資料截止 {CUTOFF}），不可與整月比較。'
             f'長條圖以 mermaid 另列，避免擠壓月份與件數欄。'
-            f'各月詳細分析見 [`monthly-trends.md`](monthly-trends.md)；完整統計見 [`statistics.md`](statistics.md)。')
+            f'各類別走勢（哪一類成長最快／相對穩定／近期才增加）見 [`monthly-trends.md`](monthly-trends.md) 第 2.2 節與 [`statistics.md`](statistics.md) 第 3.1 節。')
     new = '### 依月份（公開揭露日）\n\n' + '\n'.join(mon_tbl) + '\n\n' + '\n'.join(mer) + '\n\n' + note + '\n\n'
     a0 = t.index('### 依月份（公開揭露日）')
     a1 = t.index('### 被歸因為攻擊來源')

@@ -1,5 +1,10 @@
 # -*- coding: utf-8 -*-
-"""由 data/events.csv 產生 monthly-trends.md 與 images/monthly-trend.png。
+"""由 data/events.csv 產生 monthly-trends.md，並呼叫 scripts/plot_category_trends.py 產生圖表：
+images/monthly-trend.png（堆疊長條：總量與組成）、
+images/category-trend-small-multiples.png（小倍數圖，共用縱軸）、
+images/category-trend-small-multiples-free-yaxis.png（小倍數圖，獨立縱軸）、
+images/category-month-heatmap.png、
+images/category-period-avg.png。
 所有「件數」皆由本腳本從資料計算，文中敘述引用的數字也來自同一份計算，因此與 README、timeline 一致。
 用法：python3 scripts/build_monthly_trends.py   （PNG 需要 matplotlib 與 CJK 字型，缺少時自動略過）
 """
@@ -41,27 +46,13 @@ EAST=['台灣','中國','日本','韓國']
 def share(ms,cs):
     t=sum(cnt[m] for m in ms); s=sum(ctym[m][c] for m in ms for c in cs); return s,t
 # ------------------------------------------------------------------ 圖
+sys.path.insert(0, os.path.join(ROOT, 'scripts'))
+import plot_category_trends as ptrend
+motion = ptrend.compute_motion(catm)
 png=False
 try:
-    import matplotlib; matplotlib.use('Agg')
-    import matplotlib.pyplot as plt
-    from matplotlib import font_manager as fm
-    cand=[f for f in fm.findSystemFonts() if re.search(r'NotoSansCJK|NotoSansTC|Noto Sans CJK|wqy|PingFang|JhengHei',f,re.I)]
-    if cand:
-        fp=fm.FontProperties(fname=cand[0]); plt.rcParams['font.family']=fp.get_name() if hasattr(fp,'get_name') else 'sans-serif'
-        fm.fontManager.addfont(cand[0]); plt.rcParams['font.sans-serif']=[fm.FontProperties(fname=cand[0]).get_name()]; plt.rcParams['font.family']='sans-serif'
-        fig,ax=plt.subplots(figsize=(11,5.6),dpi=140)
-        bottom=[0]*12
-        cols=['#c0392b','#2980b9','#e67e22','#8e44ad','#16a085','#7f8c8d','#f1c40f']
-        for c,col in zip(CATS,cols):
-            vals=[catm[m][c] for m in MONTHS]
-            ax.bar(MLAB,vals,bottom=bottom,label=CSH[c],color=col,edgecolor='white',linewidth=.5)
-            bottom=[b+v for b,v in zip(bottom,vals)]
-        for i,b in enumerate(bottom): ax.text(i,b+1,str(b),ha='center',fontsize=9)
-        ax.set_title('2026 年每月 AI 資安事件數（依公開揭露日；12 月僅統計至 %s）'%maxd,fontsize=13)
-        ax.set_ylim(0,max(bottom)+8); ax.set_ylabel('件數'); ax.legend(ncol=4,fontsize=8,loc='upper left'); ax.spines[['top','right']].set_visible(False)
-        fig.text(0.01,0.01,'資料：data/events.csv（共 %d 件）。9–11 月為深度蒐集期，月間比較含蒐集偏誤。'%N,fontsize=7,color='#555')
-        fig.tight_layout(); os.makedirs('images',exist_ok=True); fig.savefig('images/monthly-trend.png'); png=True
+    ptrend.render_all(catm, maxd, N, 'images')
+    png=True
 except Exception as e:
     print('PNG skipped:',e,file=sys.stderr)
 # ------------------------------------------------------------------ 文
@@ -98,7 +89,32 @@ w('')
 MONTHLY_ONLY=sum(1 for r in rows if len(r['date'])==7)
 w(f'> \\* 12 月僅統計至 {maxd}（資料截止 2026-12-04，最新事件日 {maxd}），不可與整月比較。僅知月份（無日）的事件共 {MONTHLY_ONLY} 件，依其月份計入。')
 w('')
-w('### 2.2 圖表')
+w('### 2.2 各類別隨時間的變化')
+w('')
+w('堆疊長條圖適於看各月**總量與類別組成**（見 2.3），但不適於看**單一類別**自己怎麼變。以下用小倍數圖、熱圖與月均比較圖，分別回答：哪一類成長最快、哪一類相對穩定、哪一類是近期才明顯增加。')
+w('')
+w(ptrend.analysis_markdown(motion))
+w('')
+if png:
+    w('**小倍數圖（共用縱軸）**：每個類別一張小圖、七張共用同一縱軸，可直接比較各類的高低與起伏。圖上標該類在資料庫中的首見月，以及 1–8 月與 9–11 月合計。空心點為 12 月（部分月份，不可與整月比）。')
+    w('')
+    w('![各類別每月事件數（小倍數圖，共用縱軸）](images/category-trend-small-multiples.png)')
+    w('')
+    w('**小倍數圖（獨立縱軸）**：各圖縱軸尺度不同，只適於看低件數類別（如供應鏈、認知作戰、深偽詐騙）自身的起伏，**不能**用線的高低比較不同類的件數。要比較各類高低，請看上一張共用縱軸圖。')
+    w('')
+    w('![各類別每月事件數（小倍數圖，獨立縱軸）](images/category-trend-small-multiples-free-yaxis.png)')
+    w('')
+    w('**熱圖**：類別 × 月份，格內直接寫件數，便於一眼看出何時開始出現、何時變密。')
+    w('')
+    w('![類別 × 月份熱圖](images/category-month-heatmap.png)')
+    w('')
+    w('**月均比較**：各類 1–8 月月均相對 9–11 月月均（12 月不納入）；柱頂為倍率。這張圖最直接回答「哪一類成長最快」。倍率含蒐集偏誤，解釋見上方〔分析〕。')
+    w('')
+    w('![各類別月均：1–8 月相對 9–11 月](images/category-period-avg.png)')
+    w('')
+w('### 2.3 總量與組成')
+w('')
+w('以下兩張圖只用來看各月**合計**與**類別占比**；單一類別的走勢見 2.2。')
 w('')
 w('```mermaid')
 w('xychart-beta')
@@ -109,8 +125,10 @@ w('    bar ['+', '.join(str(cnt[m]) for m in MONTHS)+']')
 w('```')
 w('')
 if png:
-    w('![每月事件數（依類別堆疊）](images/monthly-trend.png)')
+    w('![每月事件總量與類別組成（堆疊長條）](images/monthly-trend.png)')
     w('')
+w('### 2.4 階段時間軸（〔分析〕分期）')
+w('')
 w('```mermaid')
 w('timeline')
 w('    title AI 攻擊演變的四個階段（〔分析〕分期，依本資料庫計數）')
@@ -124,7 +142,7 @@ w('    section 階段四 官方制度化回應')
 w('        11月底～12月 : CISA、NCSC、BSI、ASD 公告 : 政府機關成為受害者 : 前沿模型攻擊能力評估 : 工具自身漏洞被揭露')
 w('```')
 w('')
-w('### 2.3 每月國家分布')
+w('### 2.5 每月國家分布')
 w('')
 w('「國家」＝事件主檔所屬國家／發布國；跨國或遍及多國者歸「全球」。數字為件數。')
 w('')
@@ -290,7 +308,14 @@ w('')
 w('## 六、如何重現')
 w('')
 w('```bash')
-w('python3 scripts/build_monthly_trends.py   # 讀取 data/events.csv，重新產生本檔與 images/monthly-trend.png')
+w('python3 scripts/build_monthly_trends.py')
+w('# 讀取 data/events.csv，重新產生本檔，並呼叫 scripts/plot_category_trends.py 產生：')
+w('#   images/monthly-trend.png（堆疊長條：總量與組成）')
+w('#   images/category-trend-small-multiples.png（小倍數圖，共用縱軸）')
+w('#   images/category-trend-small-multiples-free-yaxis.png（小倍數圖，獨立縱軸）')
+w('#   images/category-month-heatmap.png')
+w('#   images/category-period-avg.png')
+w('# PNG 需 matplotlib 與 CJK 字型（如 Noto Sans CJK）；沒有時仍會產出 markdown')
 w('```')
 w('')
 w('若更新 `data/events.csv`，重新執行即可讓所有件數與表格同步；敘述段落中的事件連結取自資料欄位，ID 必須存在於資料中。')

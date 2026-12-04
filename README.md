@@ -4,7 +4,7 @@
 >
 > 🔎 **VirusTotal 佐證與 IoC（2026-12-04 新增）**：以 VT 的威脅行為者／活動／報導 collection 作為第三方佐證，並提供去武化 IoC 清單 → **[`vt-enrichment.md`](vt-enrichment.md)**、[`data/vt-iocs.csv`](data/vt-iocs.csv)（使用前請先讀其中「使用限制」）
 >
-> 📈 **逐月趨勢專題（2026-12-04 新增）**：2026 年 1～12 月逐月事件數（依類別、依國家，由腳本計算）、每月重點事件、AI 攻擊趨勢演變分析（階段、模型與框架、目標與國家、各國政府回應）與限制 → **[`monthly-trends.md`](monthly-trends.md)**
+> 📈 **逐月趨勢專題**：2026 年 1～12 月逐月事件數、各類別走勢（小倍數圖、熱圖、月均比較；回答哪一類成長最快／相對穩定／近期才增加）、堆疊組成圖、每月重點事件與趨勢演變分析 → **[`monthly-trends.md`](monthly-trends.md)**
 >
 > 🧨 **ARTEX 專題（2026-11-22 新增）**：AI 自主滲透框架 ARTEX 的來源、能力、操作者歸因、44 件相關事件（台灣優先）、時間軸、受害產業統計、去武化 IOC、偵測與緩解建議、與 Cairn／CyberStrikeAI／PentAGI／Strix／OpenClaw／Hermes 比較 → **[`artex.md`](artex.md)**
 >
@@ -109,7 +109,7 @@ xychart-beta
     bar [5, 9, 6, 5, 2, 6, 6, 5, 27, 52, 71, 13]
 ```
 
-> \* 2026-12 僅統計至 2026-12-03（資料截止 2026-12-04），不可與整月比較。長條圖以 mermaid 另列，避免擠壓月份與件數欄。各月詳細分析見 [`monthly-trends.md`](monthly-trends.md)；完整統計見 [`statistics.md`](statistics.md)。
+> \* 2026-12 僅統計至 2026-12-03（資料截止 2026-12-04），不可與整月比較。長條圖以 mermaid 另列，避免擠壓月份與件數欄。各類別走勢（哪一類成長最快／相對穩定／近期才增加）見 [`monthly-trends.md`](monthly-trends.md) 第 2.2 節與 [`statistics.md`](statistics.md) 第 3.1 節。
 
 ### 被歸因為攻擊來源（含疑似）
 
