@@ -312,3 +312,20 @@
 
 ---
 資料產生時間：2026-11-22（台北時間）。連結檢查結果見 [`sources.md`](sources.md)。
+
+## 第五版補充（2026-12-04）：11/24～12/03 的 ARTEX 相關新事件
+
+本專題主體（`artex.md` 上方各表與統計）仍以 2026-11-24 資料為準，未重新產生；以下僅列第五版新增、框架欄含 ARTEX 者。`ARTEX?`＝疑似、機構「初步評估」或匿名消息，未經官方證實。
+
+| ID | 日期 | 國家 | 事件 | 框架標記 | 可信度 | 來源 |
+|---|---|---|---|---|---|---|
+| UK-05 | 2026-11-24 | 英國 | 英國NCSC部落格〈熟悉的弱點、更快的利用〉：自9月起AI輔助攻擊明顯上升，ARTEX「幾乎成為此類活動的代名詞」 | `ARTEX` | 🟢高 | [ncsc.gov.uk](https://www.ncsc.gov.uk/sites/default/files/2026-12/Familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks.pdf) |
+| US-21 | 2026-11-24 | 美國 | CIA與ODNI（NGA亦傳受波及）用於分析公開資訊的非機密系統遭入侵，知情人士稱疑用ARTEX協助；國防部網路防禦司令部（DCDC）亦傳遭低衝擊入侵 | `ARTEX?` | 🟡中 | [nextgov.com](https://www.nextgov.com/cybersecurity/2026/11/cia-odni-unclassified-intelligence-system-hacked/417438/)<br>[fortune.com](https://fortune.com/2026/11/28/cyberattacks-air-force-cloud-one-cia-director-national-intelligence-dni-nga-black-october-hackers/) |
+| DE-05 | 2026-11-26 | 德國 | 德國BSI新聞稿〈攻擊型代理式AI加劇威脅情勢〉：ARTEX、Cairn、PentAGI可用開放權重模型將攻擊大幅自動化 | `ARTEX;Cairn;PentAGI` | 🟢高 | [bsi.bund.de](https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261126_agentische-KI.html) |
+| US-22 | 2026-11-27 | 美國 | College Board（SAT／AP主辦單位）遭未授權存取：帳號建立與CSS Profile助學金申請系統受影響，機構稱「有ARTEX特徵」 | `ARTEX?` | 🟢高 | [newsroom.collegeboard.org](https://newsroom.collegeboard.org/securityupdate)<br>[npr.org](https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts) |
+| US-23 | 2026-11-30 | 美國 | FBI啟動為期90天的「Countershift」全國網路防禦與韌性行動，因應ARTEX類AI滲透框架使攻擊提速 | `ARTEX;CyberStrikeAI;Cairn` | 🟢高 | [aha.org](https://www.aha.org/system/files/media/file/2026/12/fbi-countershift-national-cyber-defence%20and%20resillience-campaign-12-2-2026.pdf)<br>[infosecurity-magazine.com](https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/)<br>[cyberscoop.com](https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/) |
+| US-24 | 2026-11-30 | 美國 | CISA警示〈防禦代理式攻擊框架的惡意使用〉：已在聯邦文職機關、州地方政府與關鍵基礎設施觀察並處理多起AOF事件 | `ARTEX;Cairn;PentAGI;HexStrike;CyberStrikeAI` | 🟢高 | [cisa.gov](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks) |
+| GL-51 | 2026-12-01 | 全球 | ARTEX自身RCE漏洞：被掃描網站可藉嵌入提示注入使ARTEX代理執行指令（GHSA-9fqx-7xv3-gj58，≤0.7.0；0.7.1加入沙箱），多家團隊獨立重現 | `ARTEX` | 🟢高 | [github.com](https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9fqx-7xv3-gj58)<br>[github.com](https://github.com/BaaRai/ARTEX/releases/tag/v0.7.1)<br>[thehackernews.com](https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html) |
+| AU-04 | 2026-12-03 | 澳洲 | 澳洲ASD／ACSC指引〈AI輔助攻擊性安全工具的近期經驗〉：國家級與財務動機行為者以AI工具加速並擴大對澳洲目標的入侵 | `ARTEX` | 🟢高 | [cyber.gov.au](https://www.cyber.gov.au/advisory/recent-experiences-of-ai-enabled-offensive-security-tools) |
+
+> 以上共 8 件。另請注意 GL-51：ARTEX 自身存在遭目標網站提示注入而 RCE 的漏洞（0.7.1 修補），對防禦方的意義是「攻擊者的操作環境也可能被反向取得資料」，但各團隊皆為實驗室測試，並未證實任何實戰反制案例。

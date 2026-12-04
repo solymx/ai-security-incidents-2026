@@ -2,9 +2,9 @@
 
 [← 回到總覽](../../README.md)
 
-🆕＝2026-11-21第二版新增（9–11月深度擴充）；🧨＝2026-11-22第三版新增（ARTEX專題，見[artex.md](../../artex.md)）；🧠＝2026-11-24第四版新增（AI模型專題，見[models.md](../../models.md)）；🔄＝第二／三版補充細節；`ARTEX`等標籤＝涉及之AI攻擊框架（`ARTEX?`＝同波疑似、未證實）。
+🆕＝2026-11-21第二版新增（9–11月深度擴充）；🧨＝2026-11-22第三版新增（ARTEX專題，見[artex.md](../../artex.md)）；🧠＝2026-11-24第四版新增（AI模型專題，見[models.md](../../models.md)）；📈＝2026-12-04第五版新增（逐月趨勢；含補漏）；🔄＝第二／三版補充細節；`ARTEX`等標籤＝涉及之AI攻擊框架（`ARTEX?`＝同波疑似、未證實）。
 
-本國為主要受害方／發布國之事件：**20 件**；本國為歸因來源之跨國事件：**2 件**；本國受波及之跨國事件：**2 件**。資料期間 2026-01-01 至 2026-11-22，依日期排序。
+本國為主要受害方／發布國之事件：**25 件**；本國為歸因來源之跨國事件：**2 件**；本國受波及之跨國事件：**2 件**。資料期間 2026-01-01 至 2026-12-03，依日期排序。
 
 ## 事件列表
 
@@ -44,6 +44,11 @@
 - **US-09**：犯行期間2024–2026
 - **US-19**：首例公開的「合法研究用ARTEX代理失控」事件；WorkOS公布之IP 154.64.252[.]77亦見於Datadog／SentinelOne的ARTEX IOC清單
 - **US-15**：AI參與為廠商研判（「appears to be」）
+- **US-21**：全部消息來自匿名知情人士（紐約時報首報、Nextgov 11/24跟進）；CIA拒絕評論；ARTEX涉入屬「相信／疑似」，未經官方證實
+- **US-22**：機構於11/27（週五）發聲明並持續更新至12/02；AI／ARTEX涉入屬機構「初步評估」，尚待調查證實
+- **US-23**：FBI官方頁面PDF由AHA轉載；CyberScoop報導稱CIA、財政部與College Board事件「皆與ARTEX使用有關」，但官方並未逐案證實，本資料庫不採此說
+- **US-24**：CISA頁面載明發布日2026-11-30；英屬曼島CSC於12/03發布內容近似之公告，未另列
+- **US-25**：公司於12/3（週四）以電郵與說明頁揭露；DoorDash說明頁自本環境以curl回403，但搜尋引擎可見其內容，故於sources.md標⚠️；CBC詢問加拿大受影響帳號數，公司表示無法提供；彭博法律標題另稱波及加拿大與澳洲，本資料庫未能自內文證實，未列入also_affects
 
 ## 交叉引用：涉及美國的跨國／他國事件
 
@@ -62,4 +67,9 @@
 |---|---|---|---|---|---|
 | CN-02 | 2026-03-03 | [中國](../china/README.md) | 外交部回應「美國使用AI賦能對華網攻」報導：稱美國為網路空間最大不穩定源 | 美國（中方說法） | 🟡中 |
 | GL-37 | 2026-11-05 | [全球](../global/README.md) | Censys：全球1,465個暴露ARTEX控制台（約815個獨立主機），155個同時託管其他威脅基礎設施 | 未歸因（多數控制台位於美國、香港、中國） | 🟢高 |
+| US-21 | 2026-11-24 | 📈 `ARTEX?` CIA與ODNI（NGA亦傳受波及）用於分析公開資訊的非機密系統遭入侵，知情人士稱疑用ARTEX協助；國防部網路防禦司令部（DCDC）亦傳遭低衝擊入侵 | AI代理自動化入侵 | Nextgov/FCW引述知情人士：該非機密OSINT系統遭入侵、網路一度中斷；「相信」使用了ARTEX；兩名知情人士稱駭客近期以ARTEX協助入侵DCDC，但未必與CIA／ODNI事件同時 | CIA、ODNI、NGA（非機密OSINT系統）；DCDC | 未見官方確認資料遭竊；消息來源稱已排除、未影響機密系統 | 未歸因（報導未載明） | 🟡中 | [nextgov.com](https://www.nextgov.com/cybersecurity/2026/11/cia-odni-unclassified-intelligence-system-hacked/417438/)<br>[fortune.com](https://fortune.com/2026/11/28/cyberattacks-air-force-cloud-one-cia-director-national-intelligence-dni-nga-black-october-hackers/) |
+| US-22 | 2026-11-27 | 📈 `ARTEX?` College Board（SAT／AP主辦單位）遭未授權存取：帳號建立與CSS Profile助學金申請系統受影響，機構稱「有ARTEX特徵」 | AI代理自動化入侵 | 攻擊者存取新帳號建立與CSS Profile申請系統，取得部分使用者基本帳號資訊並在部分案例發起密碼重設；College Board初步評估涉及「近期曾用於入侵全球其他大型機構的精密AI工具」，發言人向NPR稱事件「有ARTEX協助的特徵」 | College Board使用者（學生與專業人員）子集；CSS Profile申請者 | 姓名與Email等基本資料外洩、部分帳號被停用並強制重設；新帳號與CSS Profile一度停用；稱無證據顯示成績與考題資料庫遭存取 | 未歸因 | 🟢高 | [newsroom.collegeboard.org](https://newsroom.collegeboard.org/securityupdate)<br>[npr.org](https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts) |
+| US-23 | 2026-11-30 | 📈 `ARTEX/CyberStrikeAI/Cairn` FBI啟動為期90天的「Countershift」全國網路防禦與韌性行動，因應ARTEX類AI滲透框架使攻擊提速 | 政府警示/評估報告 | FBI網路處助理處長稱使用ARTEX的攻擊者可在不到3小時內從鎖定目標走到取得特權；行動列出六項威脅轉變與對應防禦（機器速度防禦、保護機器身分與受信任軟體、限制AI工具權限並保留人工核准、查證人員身分、中斷時維持營運等） | —（防禦倡議） | 行動自11/30起至2027年3月初 | —（防禦行動） | 🟢高 | [aha.org](https://www.aha.org/system/files/media/file/2026/12/fbi-countershift-national-cyber-defence%20and%20resillience-campaign-12-2-2026.pdf)<br>[infosecurity-magazine.com](https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/)<br>[cyberscoop.com](https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/) |
+| US-24 | 2026-11-30 | 📈 `ARTEX/Cairn/PentAGI/HexStrike/CyberStrikeAI` CISA警示〈防禦代理式攻擊框架的惡意使用〉：已在聯邦文職機關、州地方政府與關鍵基礎設施觀察並處理多起AOF事件 | 政府警示/評估報告 | CISA稱威脅行為者使用ARTEX、Cairn、PentAGI、HexStrike、Cyber Strike AI等LLM驅動框架，以更快速度與更大規模入侵；AOF不改變TTP或所針對的漏洞；建議縮減暴露面、補丁管理、抗釣魚MFA、最小權限、網路分段、集中日誌並偵測高頻突發活動與關閉資安工具的行為 | 美國聯邦文職行政機關（FCEB）、州／地方／部落／領地政府、關鍵基礎設施 | CISA稱截至2026年11月已處理「多起」事件（未公布數量） | 未歸因 | 🟢高 | [cisa.gov](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks) |
+| US-25 | 2026-12-03 | 📈 DoorDash通知用戶：未授權者以「AI工具」存取使用者聯絡資料（10/22～11/25） | AI代理自動化入侵 | DoorDash稱11月發現未授權者使用AI工具取得使用者資料，已切斷存取、修補系統並向警方通報；未公布所用框架或入侵途徑 | DoorDash使用者（受影響人數與國家分布未公布） | 資料於10/22～11/25間遭取得：姓名、Email、電話與外送地址等；稱政府核發證件、銀行帳戶、信用卡與密碼資料未受影響；未公布受影響人數 | 未歸因 | 🟢高 | [help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)<br>[cbc.ca](https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175)<br>[ctvnews.ca](https://www.ctvnews.ca/business/article/doordash-says-customer-data-exposed-in-ai-assisted-cyber-breach/) |
 

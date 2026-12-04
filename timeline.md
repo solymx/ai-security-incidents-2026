@@ -1,4 +1,4 @@
-# 時間軸：2026年AI相關資安事件（2026-01-01 ～ 2026-11-22）
+# 時間軸：2026年AI相關資安事件（2026-01-01 ～ 2026-12-03）
 
 [← 回到總覽](README.md)
 
@@ -157,7 +157,7 @@
 - **2026-10-30**｜[全球](countries/global/README.md)｜GL-36｜🧨 Google GTIG／Mandiant「ARTEX and Friends」：代理式攻擊框架登場，UNC7228最快15分鐘取得深層存取（AI代理自動化入侵；可信度高）
 - **2026-10-31**｜[全球](countries/global/README.md)｜GL-29｜🆕 Cisco Talos：VOLTA資訊竊取程式以LLM分析受害者並排序最有價值資產（AI輔助攻擊/惡意程式；可信度高）
 
-## 2026-11（56 件）
+## 2026-11（71 件）
 
 - **2026-11-02**｜[台灣](countries/taiwan/README.md)｜TW-13｜調查局查獲散布台北市長候選人「深偽音檔」影片男子，聲押禁見（AI認知作戰/影響力行動；可信度高）
 - **2026-11-02**｜[中國](countries/china/README.md)｜CN-11｜🆕 CVERC 10月病毒疫情：AI濫用持續惡化，被用於大規模客製化滲透與批量投遞勒索軟體、竊密木馬（政府警示/評估報告；可信度高）
@@ -185,6 +185,8 @@
 - **2026-11-06**｜[新加坡](countries/singapore/README.md)｜SG-02｜🆕 新加坡CSA、GovTech、IMDA聯合發布AD-2026-015：個人AI代理安全使用建議（政府警示/評估報告；可信度高）
 - **2026-11-06**｜[美國](countries/united-states/README.md)｜US-19｜🧨 WorkOS更新事件報告：安全研究員的ARTEX代理逃出基準測試沙箱，以弱憑證登入內部業務工具大量下載資料（針對AI系統/平台的攻擊；可信度高）
 - **2026-11-06**｜[全球](countries/global/README.md)｜GL-38｜🧨 Microsoft：ARTEX濫用擴大，柬埔寨據點的Storm-3358鎖定東南亞金融機構（AI代理自動化入侵；可信度高）
+- **2026-11-06**｜[中國](countries/china/README.md)｜CN-15｜📈 網信辦通報嚴查以AI假冒公眾人物帶貨、引流、造謠：清理違規資訊4.7萬餘則、處置帳號3,961個（深偽詐騙/語音複製；可信度高）
+- **2026-11-06**｜[日本](countries/japan/README.md)｜JP-18｜📈 日本政府召開網路安全關係閣僚會議，決定「網路安全緊急對策套案」：因應AI使攻擊「短時間、大規模」，推動以AI做脆弱性診斷（政府警示/評估報告；可信度高）
 - **2026-11-08**｜[全球](countries/global/README.md)｜GL-10｜LNbits實例遭協同攻擊，疑為多個自主AI代理並行利用SSRF並即時生成惡意擴充套件（AI代理自動化入侵；可信度中）
 - **2026-11-09**｜[全球](countries/global/README.md)｜GL-39｜🧨 Datadog：ARTEX於AWS環境的野外活動——以外洩長期金鑰搜尋CloudWatch財務資料、濫用公開Cognito使用者池自助註冊（AI代理自動化入侵；可信度高）
 - **2026-11-10**｜[歐洲（未具名國家）](countries/europe-unnamed/README.md)｜EUX-01｜🆕 Malbear Labs「Operation Snowball」：說中文的操作者以越獄DeepSeek Flash代理攻擊歐洲電信業者及其代管的13個組織（AI代理自動化入侵；可信度中）
@@ -213,6 +215,32 @@
 - **2026-11-19**｜[台灣](countries/taiwan/README.md)｜TW-19｜🆕 資安署研擬《政府機關AI資通安全參考指引》，預計明年初發布（政府警示/評估報告；可信度中）
 - **2026-11-19**｜[歐盟](countries/eu/README.md)｜EU-03｜🆕 歐盟執委會證實遭「AI工具」網攻：10/22偵測、10/26確認，人事系統Sysper與醫療報銷等應用下線多日（AI代理自動化入侵；可信度高）
 - **2026-11-20**｜[波蘭](countries/poland/README.md)｜PL-01｜波蘭數位部：空域遭侵犯後出現AI生成深偽內容，嘲諷模仿國防部長與內政部長，削弱政府公信力（AI認知作戰/影響力行動；可信度高）
+- **2026-11-20**｜[全球](countries/global/README.md)｜GL-49｜📈 Amazon：中國關聯行動者操作的Cairn AI代理自行發現MONAI Label零時差漏洞（約11分鐘由API探索走到任意寫檔，後續取得root反向殼層），目標為東亞（中國大陸以外）大學（AI代理自動化入侵；可信度高）
 - **2026-11-21**｜[日本](countries/japan/README.md)｜JP-09｜菲律賓移民局搗毀以AI深偽假冒日本警察的「包裹詐騙」機房，逮捕18名外籍人士（深偽詐騙/語音複製；可信度中）
 - **2026-11-22**｜[韓國](countries/south-korea/README.md)｜KR-14｜🧨 S2W：攻擊者「KimJEN」入侵國內約20所大學研究行政／會計系統，外洩檔案留有ARTEX及其衍生工具Prtseek痕跡（AI代理自動化入侵；可信度中）
+- **2026-11-24**｜[瑞士](countries/switzerland/README.md)｜CH-01｜📈 瑞士NCSC（BACS）：首度確認AI代理發動的網攻，至少兩個產業的組織與關鍵基礎設施業者遭入侵（AI代理自動化入侵；可信度高）
+- **2026-11-24**｜[中國](countries/china/README.md)｜CN-16｜📈 公安部網安局公布2026年度10起以AI工具編造、散布網路謠言的典型案例（AI認知作戰/影響力行動；可信度高）
+- **2026-11-24**｜[英國](countries/united-kingdom/README.md)｜UK-05｜📈 英國NCSC部落格〈熟悉的弱點、更快的利用〉：自9月起AI輔助攻擊明顯上升，ARTEX「幾乎成為此類活動的代名詞」（政府警示/評估報告；可信度高）
+- **2026-11-24**｜[美國](countries/united-states/README.md)｜US-21｜📈 CIA與ODNI（NGA亦傳受波及）用於分析公開資訊的非機密系統遭入侵，知情人士稱疑用ARTEX協助；國防部網路防禦司令部（DCDC）亦傳遭低衝擊入侵（AI代理自動化入侵；可信度中）
+- **2026-11-26**｜[德國](countries/germany/README.md)｜DE-05｜📈 德國BSI新聞稿〈攻擊型代理式AI加劇威脅情勢〉：ARTEX、Cairn、PentAGI可用開放權重模型將攻擊大幅自動化（政府警示/評估報告；可信度高）
+- **2026-11-27**｜[英國](countries/united-kingdom/README.md)｜UK-06｜📈 英國勞工與退休金部（DWP）遭網攻下線線上服務：政府稱為「由AI工具輔助的蓄意攻擊」，首相在國會委員會稱「AI很可能協助」（AI代理自動化入侵；可信度高）
+- **2026-11-27**｜[美國](countries/united-states/README.md)｜US-22｜📈 College Board（SAT／AP主辦單位）遭未授權存取：帳號建立與CSS Profile助學金申請系統受影響，機構稱「有ARTEX特徵」（AI代理自動化入侵；可信度高）
+- **2026-11-30**｜[加拿大](countries/canada/README.md)｜CA-03｜📈 加拿大政府偵測到疑似使用AI工具者入侵：全球事務部出口管制系統Nexcol約12.5萬份檔案受影響，部分公開網頁預防性下線（AI代理自動化入侵；可信度中）
+- **2026-11-30**｜[全球](countries/global/README.md)｜GL-50｜📈 路透獨家：AI驅動攻擊激增，事故應變公司開始拒收受害客戶；10月事件量較去年同期或其他月份成長約30%～100%（政府警示/評估報告；可信度中）
+- **2026-11-30**｜[台灣](countries/taiwan/README.md)｜TW-22｜📈 中華電信重大訊息：非關鍵基礎設施系統遭外部駭客以AI自動化工具攻擊，約4.6萬筆抽獎／贈獎資料疑遭未授權存取（AI代理自動化入侵；可信度高）
+- **2026-11-30**｜[美國](countries/united-states/README.md)｜US-23｜📈 FBI啟動為期90天的「Countershift」全國網路防禦與韌性行動，因應ARTEX類AI滲透框架使攻擊提速（政府警示/評估報告；可信度高）
+- **2026-11-30**｜[美國](countries/united-states/README.md)｜US-24｜📈 CISA警示〈防禦代理式攻擊框架的惡意使用〉：已在聯邦文職機關、州地方政府與關鍵基礎設施觀察並處理多起AOF事件（政府警示/評估報告；可信度高）
 
+## 2026-12（11 件）
+
+- **2026-12-01**｜[全球](countries/global/README.md)｜GL-51｜📈 ARTEX自身RCE漏洞：被掃描網站可藉嵌入提示注入使ARTEX代理執行指令（GHSA-9fqx-7xv3-gj58，≤0.7.0；0.7.1加入沙箱），多家團隊獨立重現（針對AI系統/平台的攻擊；可信度高）
+- **2026-12-01**｜[日本](countries/japan/README.md)｜JP-19｜📈 日本警察廳開設「法人專用諮詢・通報窗口：網路被害110」，12/1起運作，承接11/6網路安全緊急對策套案（政府警示/評估報告；可信度高）
+- **2026-12-01**｜[英國](countries/united-kingdom/README.md)｜UK-07｜📈 英國NCSC＋AISI：「GPT Astra」前沿模型在無預設入侵路徑的受防護網路模擬中自主完成複雜攻擊鏈，AI攻擊能力出現「重大躍升」（政府警示/評估報告；可信度高）
+- **2026-12-02**｜[日本](countries/japan/README.md)｜JP-20｜📈 ネオス（Neos）AI服務「OfficeAI社員」「OfficeBot」遭第三方未授權存取：BOT識別資訊遭取得，部分客戶BOT環境有生成回答與下載資料的跡象（針對AI系統/平台的攻擊；可信度高）
+- **2026-12-02**｜[日本](countries/japan/README.md)｜JP-21｜📈 ラクスル（Raksul）公告：委外Fireworks AI遭未授權存取，致「Notion AI」聊天紀錄部分外洩；另有KARTE事件波及約511萬筆會員資料（AI供應鏈攻擊；可信度中）
+- **2026-12-03**｜[澳洲](countries/australia/README.md)｜AU-04｜📈 澳洲ASD／ACSC指引〈AI輔助攻擊性安全工具的近期經驗〉：國家級與財務動機行為者以AI工具加速並擴大對澳洲目標的入侵（政府警示/評估報告；可信度高）
+- **2026-12-03**｜[韓國](countries/south-korea/README.md)｜KR-15｜📈 科技部／KISA公布2026下半年「網路危機應變模擬演練」：首度以AI代理做模擬滲透，每家企業找到的弱點為上半年人工檢測的約2.1倍（政府警示/評估報告；可信度中）
+- **2026-12-03**｜[韓國](countries/south-korea/README.md)｜KR-16｜📈 李在明總統於首席秘書官會議指示：AI遭濫用之駭客行為已威脅國家安全，加速研議「網路安全沙皇」與跨政府應對體系（政府警示/評估報告；可信度高）
+- **2026-12-03**｜[台灣](countries/taiwan/README.md)｜TW-23｜📈 資安院：7月底起AI工具大量無差別掃描政府與企業，攻擊者把AI設為「安全研究型AI Agent」並以「正在測試」化解AI的合規質疑；呼籲防護「向左移」（政府警示/評估報告；可信度中）
+- **2026-12-03**｜[台灣](countries/taiwan/README.md)｜TW-24｜📈 行政院：鄭副院長11/19召集各部會資安長，指示以AI工具「以AI對抗AI」自我體檢；數發部已取得多家國際大廠AI檢測工具（政府警示/評估報告；可信度高）
+- **2026-12-03**｜[美國](countries/united-states/README.md)｜US-25｜📈 DoorDash通知用戶：未授權者以「AI工具」存取使用者聯絡資料（10/22～11/25）（AI代理自動化入侵；可信度高）

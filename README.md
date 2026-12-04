@@ -1,18 +1,21 @@
 # 2026 年全球 AI 相關資安事件資料庫（ai-security-incidents-2026）
 
+> 📈 **逐月趨勢專題（2026-12-04 新增）**：2026 年 1～12 月逐月事件數（依類別、依國家，由腳本計算）、每月重點事件、AI 攻擊趨勢演變分析（階段、模型與框架、目標與國家、各國政府回應）與限制 → **[`monthly-trends.md`](monthly-trends.md)**
+>
 > 🧨 **ARTEX 專題（2026-11-22 新增）**：AI 自主滲透框架 ARTEX 的來源、能力、操作者歸因、44 件相關事件（台灣優先）、時間軸、受害產業統計、去武化 IOC、偵測與緩解建議、與 Cairn／CyberStrikeAI／PentAGI／Strix／OpenClaw／Hermes 比較 → **[`artex.md`](artex.md)**
 >
 > 🧠 **AI 模型專題（2026-11-24 新增）**：ARTEX、Cairn、Strix、Hermes、OpenClaw、CyberStrikeAI、PentAGI、HexStrike 等框架背後到底接哪些 AI 模型？官方支援 vs 實戰觀測、逐句附出處、模型使用排行（DeepSeek 居首）、查證「ARTEX＋GLM 5.2」說法 → **[`models.md`](models.md)**
 
-整理 **2026-01-01 至 2026-11-24** 間公開報導的 AI 相關資安事件與重大政府示警，**依國家分類**，以東亞（台灣優先）為重點。全部內容以繁體中文撰寫，標題與摘要為翻譯整理，**保留原始來源連結**。
+整理 **2026-01-01 至 2026-12-04** 間公開報導的 AI 相關資安事件與重大政府示警，**依國家分類**，以東亞（台灣優先）為重點。全部內容以繁體中文撰寫，標題與摘要為翻譯整理，**保留原始來源連結**。
 
-- 收錄事件總數：**179 件**（可信度 高 124 件、中 51 件、低 4 件）
+- 收錄事件總數：**205 件**（可信度 高 144 件、中 57 件、低 4 件）
 - 完整資料：[`data/events.csv`](data/events.csv)（UTF-8 with BOM，可直接以 Excel 開啟）、[`data/events.json`](data/events.json)
 - 依時間瀏覽：[`timeline.md`](timeline.md)｜所有來源連結與檢查結果：[`sources.md`](sources.md)
-- 資料截止：2026-11-24（台北時間）｜**第四版**：AI 模型專題，新增 6 件（🧠），資料新增 `models` 欄位（僅有來源者填寫，21 件），詳見 [`models.md`](models.md)
+- 資料截止：2026-12-04（台北時間；最新事件日 2026-12-03）｜**第五版**（2026-12-04）：新增逐月趨勢專題 [`monthly-trends.md`](monthly-trends.md)，並補入 11/24～12/03 的最新事件 23 件，以及先前漏收、已查證的 11 月事件 3 件（📈，共 26 件；CN-15、JP-18、GL-49）。
+- **第四版**（2026-11-24）：AI 模型專題，新增 6 件（🧠），資料新增 `models` 欄位（僅有來源者填寫，21 件），詳見 [`models.md`](models.md)
 - **第三版**（2026-11-22）：ARTEX 專題，新增 24 件（🧨），資料新增 `framework` 欄位標記涉及之 AI 攻擊框架（確認涉及 ARTEX 者 44 件、疑似 8 件），詳見 [`artex.md`](artex.md)
 - **第二版**：9–11 月深度擴充，新增 65 件（🆕），並補強多筆既有事件（🔄），詳見 [`sep-nov-2026.md`](sep-nov-2026.md)
-- 9–11 月事件共 **135 件**，占全部 75%
+- 9–11 月事件共 **150 件**，占全部 73%
 
 ## 國家索引
 
@@ -20,42 +23,43 @@
 
 | # | 國家／地區 | 區域 | 受害／發布 | 歸因來源 | 受波及 | 9–11月新增 | 檔案 |
 |---|---|---|---|---|---|---|---|
-| 1 | **台灣** | 東亞 | 21 | 3 | 2 | 4 | [countries/taiwan](countries/taiwan/README.md) |
-| 2 | **中國** | 東亞 | 14 | 39 | 0 | 4 | [countries/china](countries/china/README.md) |
-| 3 | **日本** | 東亞 | 17 | 0 | 1 | 7 | [countries/japan](countries/japan/README.md) |
-| 4 | **韓國** | 東亞 | 14 | 0 | 4 | 3 | [countries/south-korea](countries/south-korea/README.md) |
+| 1 | **台灣** | 東亞 | 24 | 3 | 2 | 4 | [countries/taiwan](countries/taiwan/README.md) |
+| 2 | **中國** | 東亞 | 16 | 40 | 0 | 4 | [countries/china](countries/china/README.md) |
+| 3 | **日本** | 東亞 | 21 | 0 | 1 | 7 | [countries/japan](countries/japan/README.md) |
+| 4 | **韓國** | 東亞 | 16 | 0 | 4 | 3 | [countries/south-korea](countries/south-korea/README.md) |
 | 5 | **香港** | 東亞 | 2 | 0 | 0 | 0 | [countries/hong-kong](countries/hong-kong/README.md) |
 | 6 | **新加坡** | 東南亞 | 2 | 0 | 0 | 1 | [countries/singapore](countries/singapore/README.md) |
 | 7 | **印尼** | 東南亞 | 1 | 0 | 1 | 0 | [countries/indonesia](countries/indonesia/README.md) |
 | 8 | **越南** | 東南亞 | 0 | 0 | 1 | 0 | [countries/vietnam](countries/vietnam/README.md) |
 | 9 | **泰國** | 東南亞 | 1 | 0 | 0 | 1 | [countries/thailand](countries/thailand/README.md) |
 | 10 | **印度** | 南亞 | 5 | 0 | 1 | 3 | [countries/india](countries/india/README.md) |
-| 11 | **美國** | 北美 | 20 | 2 | 2 | 5 | [countries/united-states](countries/united-states/README.md) |
-| 12 | **加拿大** | 北美 | 2 | 0 | 1 | 0 | [countries/canada](countries/canada/README.md) |
-| 13 | **英國** | 歐洲 | 4 | 0 | 0 | 1 | [countries/united-kingdom](countries/united-kingdom/README.md) |
+| 11 | **美國** | 北美 | 25 | 2 | 2 | 5 | [countries/united-states](countries/united-states/README.md) |
+| 12 | **加拿大** | 北美 | 3 | 0 | 1 | 0 | [countries/canada](countries/canada/README.md) |
+| 13 | **英國** | 歐洲 | 7 | 0 | 0 | 1 | [countries/united-kingdom](countries/united-kingdom/README.md) |
 | 14 | **法國** | 歐洲 | 2 | 0 | 0 | 0 | [countries/france](countries/france/README.md) |
-| 15 | **德國** | 歐洲 | 4 | 0 | 0 | 1 | [countries/germany](countries/germany/README.md) |
-| 16 | **義大利** | 歐洲 | 1 | 0 | 0 | 1 | [countries/italy](countries/italy/README.md) |
-| 17 | **荷蘭** | 歐洲 | 1 | 0 | 0 | 1 | [countries/netherlands](countries/netherlands/README.md) |
-| 18 | **波蘭** | 歐洲 | 1 | 0 | 0 | 0 | [countries/poland](countries/poland/README.md) |
-| 19 | **烏克蘭** | 歐洲 | 1 | 0 | 0 | 0 | [countries/ukraine](countries/ukraine/README.md) |
-| 20 | **俄羅斯** | 歐洲 | 2 | 10 | 0 | 0 | [countries/russia](countries/russia/README.md) |
-| 21 | **歐盟** | 歐洲 | 3 | 0 | 0 | 2 | [countries/eu](countries/eu/README.md) |
-| 22 | **歐洲（未具名國家）** | 歐洲 | 1 | 0 | 0 | 1 | [countries/europe-unnamed](countries/europe-unnamed/README.md) |
-| 23 | **以色列** | 中東 | 1 | 0 | 0 | 0 | [countries/israel](countries/israel/README.md) |
-| 24 | **阿聯** | 中東 | 1 | 0 | 0 | 1 | [countries/uae](countries/uae/README.md) |
-| 25 | **澳洲** | 大洋洲 | 3 | 0 | 0 | 1 | [countries/australia](countries/australia/README.md) |
-| 26 | **拉丁美洲** | 拉丁美洲 | 2 | 0 | 0 | 0 | [countries/latin-america](countries/latin-america/README.md) |
-| 27 | **巴西** | 拉丁美洲 | 2 | 0 | 0 | 2 | [countries/brazil](countries/brazil/README.md) |
-| 28 | **墨西哥** | 拉丁美洲 | 1 | 0 | 0 | 1 | [countries/mexico](countries/mexico/README.md) |
-| 29 | **南非** | 非洲 | 2 | 0 | 0 | 1 | [countries/south-africa](countries/south-africa/README.md) |
-| 30 | **全球** | 全球／跨國 | 48 | 0 | 0 | 23 | [countries/global](countries/global/README.md) |
-| 31 | **北韓** | 東亞 | 0 | 7 | 0 | 0 | [countries/north-korea](countries/north-korea/README.md) |
-| 32 | **伊朗** | 中東 | 0 | 5 | 0 | 0 | [countries/iran](countries/iran/README.md) |
-| 33 | **巴基斯坦** | 南亞 | 0 | 1 | 0 | 0 | [countries/pakistan](countries/pakistan/README.md) |
-| 34 | **柬埔寨** | 東南亞 | 0 | 4 | 0 | 0 | [countries/cambodia](countries/cambodia/README.md) |
-| 35 | **菲律賓** | 東南亞 | 0 | 1 | 1 | 0 | [countries/philippines](countries/philippines/README.md) |
-| 36 | **馬來西亞** | 東南亞 | 0 | 1 | 1 | 0 | [countries/malaysia](countries/malaysia/README.md) |
+| 15 | **德國** | 歐洲 | 5 | 0 | 0 | 1 | [countries/germany](countries/germany/README.md) |
+| 16 | **瑞士** | 歐洲 | 1 | 0 | 0 | 0 | [countries/switzerland](countries/switzerland/README.md) |
+| 17 | **義大利** | 歐洲 | 1 | 0 | 0 | 1 | [countries/italy](countries/italy/README.md) |
+| 18 | **荷蘭** | 歐洲 | 1 | 0 | 0 | 1 | [countries/netherlands](countries/netherlands/README.md) |
+| 19 | **波蘭** | 歐洲 | 1 | 0 | 0 | 0 | [countries/poland](countries/poland/README.md) |
+| 20 | **烏克蘭** | 歐洲 | 1 | 0 | 0 | 0 | [countries/ukraine](countries/ukraine/README.md) |
+| 21 | **俄羅斯** | 歐洲 | 2 | 10 | 0 | 0 | [countries/russia](countries/russia/README.md) |
+| 22 | **歐盟** | 歐洲 | 3 | 0 | 0 | 2 | [countries/eu](countries/eu/README.md) |
+| 23 | **歐洲（未具名國家）** | 歐洲 | 1 | 0 | 0 | 1 | [countries/europe-unnamed](countries/europe-unnamed/README.md) |
+| 24 | **以色列** | 中東 | 1 | 0 | 0 | 0 | [countries/israel](countries/israel/README.md) |
+| 25 | **阿聯** | 中東 | 1 | 0 | 0 | 1 | [countries/uae](countries/uae/README.md) |
+| 26 | **澳洲** | 大洋洲 | 4 | 0 | 0 | 1 | [countries/australia](countries/australia/README.md) |
+| 27 | **拉丁美洲** | 拉丁美洲 | 2 | 0 | 0 | 0 | [countries/latin-america](countries/latin-america/README.md) |
+| 28 | **巴西** | 拉丁美洲 | 2 | 0 | 0 | 2 | [countries/brazil](countries/brazil/README.md) |
+| 29 | **墨西哥** | 拉丁美洲 | 1 | 0 | 0 | 1 | [countries/mexico](countries/mexico/README.md) |
+| 30 | **南非** | 非洲 | 2 | 0 | 0 | 1 | [countries/south-africa](countries/south-africa/README.md) |
+| 31 | **全球** | 全球／跨國 | 51 | 0 | 0 | 23 | [countries/global](countries/global/README.md) |
+| 32 | **北韓** | 東亞 | 0 | 7 | 0 | 0 | [countries/north-korea](countries/north-korea/README.md) |
+| 33 | **伊朗** | 中東 | 0 | 5 | 0 | 0 | [countries/iran](countries/iran/README.md) |
+| 34 | **巴基斯坦** | 南亞 | 0 | 1 | 0 | 0 | [countries/pakistan](countries/pakistan/README.md) |
+| 35 | **柬埔寨** | 東南亞 | 0 | 4 | 0 | 0 | [countries/cambodia](countries/cambodia/README.md) |
+| 36 | **菲律賓** | 東南亞 | 0 | 1 | 1 | 0 | [countries/philippines](countries/philippines/README.md) |
+| 37 | **馬來西亞** | 東南亞 | 0 | 1 | 1 | 0 | [countries/malaysia](countries/malaysia/README.md) |
 
 > 「全球」收錄無單一受害國、或受害遍及多國的事件（如 AI 供應鏈投毒、AI 廠商威脅報告）。
 
@@ -65,13 +69,13 @@
 
 | 類別 | 件數 |
 |---|---|
-| AI代理自動化入侵 | 63 |
-| 政府警示/評估報告 | 34 |
+| AI代理自動化入侵 | 71 |
+| 政府警示/評估報告 | 47 |
 | AI輔助攻擊/惡意程式 | 24 |
-| 針對AI系統/平台的攻擊 | 21 |
-| 深偽詐騙/語音複製 | 17 |
-| AI認知作戰/影響力行動 | 13 |
-| AI供應鏈攻擊 | 7 |
+| 針對AI系統/平台的攻擊 | 23 |
+| 深偽詐騙/語音複製 | 18 |
+| AI認知作戰/影響力行動 | 14 |
+| AI供應鏈攻擊 | 8 |
 
 ### 依月份（公開揭露日）
 
@@ -87,13 +91,16 @@
 | 2026-08 | 5 | █████ |
 | 2026-09 | 27 | ███████████████████████████ |
 | 2026-10 | 52 | ████████████████████████████████████████████████████ |
-| 2026-11 | 56 | ████████████████████████████████████████████████████████ |
+| 2026-11 | 71 | ███████████████████████████████████████████████████████████████████████ |
+| 2026-12 | 11 | ███████████ |
+
+> 2026-12 僅統計至 2026-12-04（約前 4 天），不可與整月比較；各月詳細分析見 [`monthly-trends.md`](monthly-trends.md)。
 
 ### 被歸因為攻擊來源（含疑似）
 
 | 來源國 | 事件數 |
 |---|---|
-| [中國](countries/china/README.md) | 39 |
+| [中國](countries/china/README.md) | 40 |
 | [俄羅斯](countries/russia/README.md) | 10 |
 | [北韓](countries/north-korea/README.md) | 7 |
 | [伊朗](countries/iran/README.md) | 5 |
@@ -144,7 +151,7 @@
 - **覆蓋較薄的地區**：德國、法國 9–11 月未找到官方證實的 AI 代理入侵個案；中東僅以色列與阿聯官方說法；非洲僅南非個案與 Kaspersky 非洲教育機構報告；拉丁美洲以深偽詐騙為主（巴西、墨西哥），外交部遭入侵僅見 CrowdStrike 未具名描述；東南亞以示警與詐騙為主；香港 9–11 月無新增；俄羅斯僅有資安廠商報告。
 - **中國來源的資料**：奇安信、微步等廠商分析多刊於微信公眾號，自研究環境無法以 curl 驗證（sources.md 標 ⚠️），本資料另附 360 AI 安全專題週報彙整頁。
 - **單一廠商研究**：Vulone、Malbear Labs 等研究點名之受害者多未經受害方證實（如 Every8D 營運商否認），一律標為中可信度。
-- **時間分布**：1–8 月事件較少，9–11 月因代理式 AI 攻擊浪潮與選舉而明顯集中，可能部分反映媒體關注度而非實際攻擊量。
+- **時間分布**（見 [`monthly-trends.md`](monthly-trends.md)）：1–8 月事件較少，9–11 月因代理式 AI 攻擊浪潮與選舉而明顯集中，可能部分反映媒體關注度而非實際攻擊量。
 - **歸因**：AI 參與程度與歸因多來自單一廠商或受害方推估，各事件均註明歸因強度；請勿將「說中文」「香港 IP」等直接視為國家行為。
 - 少數立法院、澳洲 ASD 的 PDF 連結自研究環境無法連線（見 sources.md ⚠️），請自行確認。
 - 本資料庫僅彙整公開報導，供防禦研究使用，不含攻擊工具、利用程式碼或任何非公開資訊。

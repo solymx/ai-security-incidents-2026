@@ -4255,5 +4255,606 @@
       "ARTEX"
     ],
     "models": []
+  },
+  {
+    "id": "CN-15",
+    "date": "2026-11-06",
+    "country": "中國",
+    "source_country": "國內帳號（中國）",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "深偽詐騙/語音複製",
+    "title": "網信辦通報嚴查以AI假冒公眾人物帶貨、引流、造謠：清理違規資訊4.7萬餘則、處置帳號3,961個",
+    "technique": "帳號以AI仿冒名人肖像、合成名人聲音，或盜用公眾人物及其家屬照片進行商品推廣與導流；另以AI特效捏造公眾人物罹病等謠言、以第一人稱假冒公眾人物誘導追蹤",
+    "victims": "被仿冒的公眾人物、平台使用者",
+    "impact": "累計清理違法違規資訊4.7萬餘則、處置帳號3,961個（網信辦通報）",
+    "credibility": "高",
+    "sources": [
+      "https://www.cac.gov.cn/2026-11/06/c_1795720746219974.htm"
+    ],
+    "note": "官方通報；為平台治理與帳號處置成果，非單一攻擊事件。通報中的帳號名稱已遮蔽",
+    "added": "v5",
+    "framework": [],
+    "models": []
+  },
+  {
+    "id": "JP-18",
+    "date": "2026-11-06",
+    "country": "日本",
+    "source_country": "—（政策回應）",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "政府警示/評估報告",
+    "title": "日本政府召開網路安全關係閣僚會議，決定「網路安全緊急對策套案」：因應AI使攻擊「短時間、大規模」，推動以AI做脆弱性診斷",
+    "technique": "套案指出AI縮短了從發現脆弱性到發動攻擊的時間；措施包含要求地方政府實施AI脆弱性診斷、強化AISI並與英國AISI合作評估高性能AI模型的攻擊能力、強化NICT對「AIエージェントによる攻撃」的重現與分析",
+    "victims": "—（政策文件）",
+    "impact": "—（政策文件；日本警察廳據此於12/1開設法人專用通報窗口，見JP-19）",
+    "credibility": "高",
+    "sources": [
+      "https://www.kantei.go.jp/jp/105/actions/202611/06kaigi_cyber.html",
+      "https://www.soumu.go.jp/main_content/001102126.pdf"
+    ],
+    "note": "首相官邸會議紀錄與總務省公布之套案概要；屬政府政策，非攻擊事件",
+    "added": "v5",
+    "framework": [],
+    "models": []
+  },
+  {
+    "id": "GL-49",
+    "date": "2026-11-20",
+    "country": "全球",
+    "source_country": "中國（Amazon中度信心：簡體中文提示詞、中國標準時間、鎖定戰略價值大學）",
+    "source_country_tags": [
+      "中國"
+    ],
+    "also_affects": [],
+    "category": "AI代理自動化入侵",
+    "title": "Amazon：中國關聯行動者操作的Cairn AI代理自行發現MONAI Label零時差漏洞（約11分鐘由API探索走到任意寫檔，後續取得root反向殼層），目標為東亞（中國大陸以外）大學",
+    "technique": "Amazon於9/10發現一台未設認證而公開的Cairn實例，揭露9/8起約48小時的行動：操作者給定IP清單與「取得shell」目標，多個AI代理自行規劃與調整；對一所大學的Redis發動約16小時、148次連續動作，另對GPU伺服器以約80個蒐集來的真實帳號試約3萬組憑證；代理在MONAI Label（≤0.8.5）上傳端點發現路徑穿越零時差，約11分鐘由API探索走到任意寫檔，後續場次寫入Python啟動檔並觸發訓練端點，取得root反向殼層",
+    "victims": "東亞（中國大陸以外）多所大學；具體國家與校名未公布",
+    "impact": "至少一所大學伺服器遭取得root反向殼層；MONAI Label已於11/22發布0.8.6修補（依iThome週報）",
+    "credibility": "高",
+    "sources": [
+      "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/",
+      "https://github.com/project-monai/monailabel/security/advisories/GHSA-qc22-rmgc-vg94",
+      "https://www.ithome.com.tw/news/180857"
+    ],
+    "note": "Amazon部落格發布於2026-11-20；受害大學所在國未公開，故主檔置於「全球」，不臆測台灣是否在內",
+    "added": "v5",
+    "framework": [
+      "Cairn"
+    ],
+    "models": []
+  },
+  {
+    "id": "CH-01",
+    "date": "2026-11-24",
+    "country": "瑞士",
+    "source_country": "未歸因",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "AI代理自動化入侵",
+    "title": "瑞士NCSC（BACS）：首度確認AI代理發動的網攻，至少兩個產業的組織與關鍵基礎設施業者遭入侵",
+    "technique": "攻擊者使用「代理式攻擊框架」（AOF）：AI代理自行尋找漏洞、選擇攻擊工具、評估結果並規劃下一步；利用預設或易猜密碼與已知漏洞；NCSC稱「ARTEX」「CyberStrikeAI」等可由網際網路存取的AI代理數量自2026年10月起幾乎倍增",
+    "victims": "瑞士至少兩個產業的組織與關鍵基礎設施業者（未具名）",
+    "impact": "NCSC稱已知案例中AI代理皆成功入侵受害者IT系統；預期成功攻擊將增加",
+    "credibility": "高",
+    "sources": [
+      "https://www.bacs.admin.ch/en/26-ki-agenten-1-en"
+    ],
+    "note": "NCSC新聞稿僅點名ARTEX、CyberStrikeAI為「公開可存取的AI代理工具」趨勢，並未指明本次瑞士個案使用哪一款，故框架欄位留空",
+    "added": "v5",
+    "framework": [],
+    "models": []
+  },
+  {
+    "id": "UK-05",
+    "date": "2026-11-24",
+    "country": "英國",
+    "source_country": "未歸因",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "政府警示/評估報告",
+    "title": "英國NCSC部落格〈熟悉的弱點、更快的利用〉：自9月起AI輔助攻擊明顯上升，ARTEX「幾乎成為此類活動的代名詞」",
+    "technique": "NCSC指出多產業組織通報攻擊者使用「代理式攻擊框架」，在數分鐘內從探索走到利用；被利用的弱點並不新（程式碼庫中誤提交的憑證、IaC錯誤設定、預設憑證、API弱點）；結合低成本開放模型或非法API轉售商；框架「吵雜」，以請求暴增、端點與參數多樣、錯誤率上升為偵測特徵",
+    "victims": "英國多產業組織（未具名）",
+    "impact": "部分服務停擺或系統遭入侵，成為後續代理或人工活動的立足點",
+    "credibility": "高",
+    "sources": [
+      "https://www.ncsc.gov.uk/sites/default/files/2026-12/Familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks.pdf"
+    ],
+    "note": "PDF內載明發布日為2026年11月24日；文中另提及Cairn、PentAGI、RedAmon、Xalgorix、Darkmoon。對照UK-02（11/03）與UK-07",
+    "added": "v5",
+    "framework": [
+      "ARTEX"
+    ],
+    "models": []
+  },
+  {
+    "id": "US-21",
+    "date": "2026-11-24",
+    "country": "美國",
+    "source_country": "未歸因（報導未載明）",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "AI代理自動化入侵",
+    "title": "CIA與ODNI（NGA亦傳受波及）用於分析公開資訊的非機密系統遭入侵，知情人士稱疑用ARTEX協助；國防部網路防禦司令部（DCDC）亦傳遭低衝擊入侵",
+    "technique": "Nextgov/FCW引述知情人士：該非機密OSINT系統遭入侵、網路一度中斷；「相信」使用了ARTEX；兩名知情人士稱駭客近期以ARTEX協助入侵DCDC，但未必與CIA／ODNI事件同時",
+    "victims": "CIA、ODNI、NGA（非機密OSINT系統）；DCDC",
+    "impact": "未見官方確認資料遭竊；消息來源稱已排除、未影響機密系統",
+    "credibility": "中",
+    "sources": [
+      "https://www.nextgov.com/cybersecurity/2026/11/cia-odni-unclassified-intelligence-system-hacked/417438/",
+      "https://fortune.com/2026/11/28/cyberattacks-air-force-cloud-one-cia-director-national-intelligence-dni-nga-black-october-hackers/"
+    ],
+    "note": "全部消息來自匿名知情人士（紐約時報首報、Nextgov 11/24跟進）；CIA拒絕評論；ARTEX涉入屬「相信／疑似」，未經官方證實",
+    "added": "v5",
+    "framework": [
+      "ARTEX?"
+    ],
+    "models": []
+  },
+  {
+    "id": "CN-16",
+    "date": "2026-11-24",
+    "country": "中國",
+    "source_country": "國內網民（中國）",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "AI認知作戰/影響力行動",
+    "title": "公安部網安局公布2026年度10起以AI工具編造、散布網路謠言的典型案例",
+    "technique": "以AI生成假影片、假圖與假文案，如「張家界玻璃橋坍塌」「廣州暴雨水浸」「某地查獲走私稀土46億」「毒大米生產線」「諾如病毒疫情」，以及未經授權以AI冒用公眾人物直播帶貨",
+    "victims": "社會大眾、被仿冒的公眾人物與藝人",
+    "impact": "涉案人員已被採取刑事強制措施或行政處罰（新華網）",
+    "credibility": "高",
+    "sources": [
+      "https://www.news.cn/20261124/66f92a47e9c244c2a66dacb72cd84f9f/c.html",
+      "https://www.thepaper.cn/newsDetail_forward_34612085"
+    ],
+    "note": "新華網11/24刊出；澎湃號政務頁面顯示12/02 17:19轉載，兩者內容相同；屬個人造謠案例，非國家級行動",
+    "added": "v5",
+    "framework": [],
+    "models": []
+  },
+  {
+    "id": "DE-05",
+    "date": "2026-11-26",
+    "country": "德國",
+    "source_country": "未歸因",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "政府警示/評估報告",
+    "title": "德國BSI新聞稿〈攻擊型代理式AI加劇威脅情勢〉：ARTEX、Cairn、PentAGI可用開放權重模型將攻擊大幅自動化",
+    "technique": "BSI稱這類框架可搭配自選甚至開放權重的AI模型，不需前沿模型即可相當自主地攻擊目標，成本顯著降低；能依錯誤訊息自行調整，並以機器速度嘗試多種已知手法；BSI依AISI Deutschland的自有觀察「可確認」這些能力",
+    "victims": "—（威脅評估）",
+    "impact": "BSI警告可能出現「大量新攻擊」；建議啟動以速贏項目為主的應急方案",
+    "credibility": "高",
+    "sources": [
+      "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261126_agentische-KI.html"
+    ],
+    "note": "BSI新聞稿日期2026-11-26；屬威脅評估，非單一事件",
+    "added": "v5",
+    "framework": [
+      "ARTEX",
+      "Cairn",
+      "PentAGI"
+    ],
+    "models": []
+  },
+  {
+    "id": "US-22",
+    "date": "2026-11-27",
+    "country": "美國",
+    "source_country": "未歸因",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "AI代理自動化入侵",
+    "title": "College Board（SAT／AP主辦單位）遭未授權存取：帳號建立與CSS Profile助學金申請系統受影響，機構稱「有ARTEX特徵」",
+    "technique": "攻擊者存取新帳號建立與CSS Profile申請系統，取得部分使用者基本帳號資訊並在部分案例發起密碼重設；College Board初步評估涉及「近期曾用於入侵全球其他大型機構的精密AI工具」，發言人向NPR稱事件「有ARTEX協助的特徵」",
+    "victims": "College Board使用者（學生與專業人員）子集；CSS Profile申請者",
+    "impact": "姓名與Email等基本資料外洩、部分帳號被停用並強制重設；新帳號與CSS Profile一度停用；稱無證據顯示成績與考題資料庫遭存取",
+    "credibility": "高",
+    "sources": [
+      "https://newsroom.collegeboard.org/securityupdate",
+      "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
+    ],
+    "note": "機構於11/27（週五）發聲明並持續更新至12/02；AI／ARTEX涉入屬機構「初步評估」，尚待調查證實",
+    "added": "v5",
+    "framework": [
+      "ARTEX?"
+    ],
+    "models": []
+  },
+  {
+    "id": "UK-06",
+    "date": "2026-11-27",
+    "country": "英國",
+    "source_country": "未歸因",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "AI代理自動化入侵",
+    "title": "英國勞工與退休金部（DWP）遭網攻下線線上服務：政府稱為「由AI工具輔助的蓄意攻擊」，首相在國會委員會稱「AI很可能協助」",
+    "technique": "11/26 DWP偵測到可疑活動並預防性下線部分服務；DWP、NCSC與政府網路協調中心後來認定為蓄意攻擊，且「由AI工具促成」；首相Burnham 11/30稱「活動的速度與性質」顯示AI協助，並稱本月通報NCSC的AI輔助攻擊多於過去六個月總和",
+    "victims": "英國DWP（Universal Credit、退休金與福利線上系統）",
+    "impact": "數百萬人一度無法使用線上福利與退休金系統；Universal Credit平台於12/02恢復，其他服務分階段復原；稱無證據顯示個資遭竊、定期給付不受影響",
+    "credibility": "高",
+    "sources": [
+      "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+      "https://www.bbc.co.uk/news/articles/cm0evxd9x850o",
+      "https://www.bbc.co.uk/news/articles/crp3e92v4z43o"
+    ],
+    "note": "GOV.UK頁面首發於11/27、12/03更新；未公布攻擊者、所用框架或模型；BBC引述首相與國會委員會說法（11/30）",
+    "added": "v5",
+    "framework": [],
+    "models": []
+  },
+  {
+    "id": "CA-03",
+    "date": "2026-11-30",
+    "country": "加拿大",
+    "source_country": "未歸因",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "AI代理自動化入侵",
+    "title": "加拿大政府偵測到疑似使用AI工具者入侵：全球事務部出口管制系統Nexcol約12.5萬份檔案受影響，部分公開網頁預防性下線",
+    "technique": "首席資訊官辦公室聲明稱近數週在政府網路偵測到「看似使用AI工具」的惡意行為者之未授權活動；外長辦公室稱11/25察覺、3天後服務恢復",
+    "victims": "加拿大全球事務部出口管制與許可系統（Nexcol）使用者",
+    "impact": "近12.5萬份檔案受影響；約4,600名個人或組織受波及並已通知；部分政府公開網頁為套用修補而預防性下線",
+    "credibility": "中",
+    "sources": [
+      "https://www.reuters.com/5f374b32b07b/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/",
+      "https://www.bbc.com/news/articles/cqpv9dyxm4e3o"
+    ],
+    "note": "政府聲明由路透（11/30）與BBC轉述，未能直接開啟加拿大政府原始聲明，故列中；總理Carney稱此類攻擊將「更普遍」。未公布所用框架",
+    "added": "v5",
+    "framework": [],
+    "models": []
+  },
+  {
+    "id": "US-23",
+    "date": "2026-11-30",
+    "country": "美國",
+    "source_country": "—（防禦行動）",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "政府警示/評估報告",
+    "title": "FBI啟動為期90天的「Countershift」全國網路防禦與韌性行動，因應ARTEX類AI滲透框架使攻擊提速",
+    "technique": "FBI網路處助理處長稱使用ARTEX的攻擊者可在不到3小時內從鎖定目標走到取得特權；行動列出六項威脅轉變與對應防禦（機器速度防禦、保護機器身分與受信任軟體、限制AI工具權限並保留人工核准、查證人員身分、中斷時維持營運等）",
+    "victims": "—（防禦倡議）",
+    "impact": "行動自11/30起至2027年3月初",
+    "credibility": "高",
+    "sources": [
+      "https://www.aha.org/system/files/media/file/2026/12/fbi-countershift-national-cyber-defence%20and%20resillience-campaign-12-2-2026.pdf",
+      "https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/",
+      "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/"
+    ],
+    "note": "FBI官方頁面PDF由AHA轉載；CyberScoop報導稱CIA、財政部與College Board事件「皆與ARTEX使用有關」，但官方並未逐案證實，本資料庫不採此說",
+    "added": "v5",
+    "framework": [
+      "ARTEX",
+      "CyberStrikeAI",
+      "Cairn"
+    ],
+    "models": []
+  },
+  {
+    "id": "US-24",
+    "date": "2026-11-30",
+    "country": "美國",
+    "source_country": "未歸因",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "政府警示/評估報告",
+    "title": "CISA警示〈防禦代理式攻擊框架的惡意使用〉：已在聯邦文職機關、州地方政府與關鍵基礎設施觀察並處理多起AOF事件",
+    "technique": "CISA稱威脅行為者使用ARTEX、Cairn、PentAGI、HexStrike、Cyber Strike AI等LLM驅動框架，以更快速度與更大規模入侵；AOF不改變TTP或所針對的漏洞；建議縮減暴露面、補丁管理、抗釣魚MFA、最小權限、網路分段、集中日誌並偵測高頻突發活動與關閉資安工具的行為",
+    "victims": "美國聯邦文職行政機關（FCEB）、州／地方／部落／領地政府、關鍵基礎設施",
+    "impact": "CISA稱截至2026年11月已處理「多起」事件（未公布數量）",
+    "credibility": "高",
+    "sources": [
+      "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+    ],
+    "note": "CISA頁面載明發布日2026-11-30；英屬曼島CSC於12/03發布內容近似之公告，未另列",
+    "added": "v5",
+    "framework": [
+      "ARTEX",
+      "Cairn",
+      "PentAGI",
+      "HexStrike",
+      "CyberStrikeAI"
+    ],
+    "models": []
+  },
+  {
+    "id": "GL-50",
+    "date": "2026-11-30",
+    "country": "全球",
+    "source_country": "—（產業調查）",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "政府警示/評估報告",
+    "title": "路透獨家：AI驅動攻擊激增，事故應變公司開始拒收受害客戶；10月事件量較去年同期或其他月份成長約30%～100%",
+    "technique": "路透訪問16家事故應變、科技與保險公司：多數稱10月入侵事件大增，並歸因於可讓AI模型近乎全自主執行長期複雜操作的免費代理工具；Cisco稱10月事件量為2026年平均的兩倍以上，Kroll、LevelBlue、Booz Allen分別增加72%、60%、27%",
+    "victims": "全球企業與機構（以應變公司客戶為樣本）",
+    "impact": "部分應變公司因量能不足拒收客戶；Rapid7、Sophos、Huntress則稱嚴重事件數持平或事件數與去年相當",
+    "credibility": "中",
+    "sources": [
+      "https://www.reuters.com/5f374b32b07b/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/"
+    ],
+    "note": "媒體對16家公司的非隨機調查，各家統計口徑不同，且Rapid7等明確提醒「嚴重事件」並未同步增加；僅能視為趨勢參考，不可當作全球統計",
+    "added": "v5",
+    "framework": [],
+    "models": []
+  },
+  {
+    "id": "TW-22",
+    "date": "2026-11-30",
+    "country": "台灣",
+    "source_country": "未歸因",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "AI代理自動化入侵",
+    "title": "中華電信重大訊息：非關鍵基礎設施系統遭外部駭客以AI自動化工具攻擊，約4.6萬筆抽獎／贈獎資料疑遭未授權存取",
+    "technique": "公司主動監測發現非電信關鍵基礎設施系統遭外部駭客利用AI自動化工具攻擊，已阻斷並強化安全，委請第三方鑑識；未指明所用框架",
+    "victims": "中華電信非本年度活動之抽獎與贈獎名單客戶",
+    "impact": "約4.6萬筆資料疑遭未授權存取，可能含姓名、身分證字號、連絡電話；未涉帳密、信用卡與付款資訊；核心電信網路與主要服務未受影響；將以「以AI對抗AI」行動方案加強防護",
+    "credibility": "高",
+    "sources": [
+      "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1130-1730",
+      "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776646_TT05P0D75UQ1V15RDZRR2"
+    ],
+    "note": "公司官網重大訊息（2026-11-30）；SEC 6-K同日提交但自本環境無法開啟（HTTP 403）；公司稱尚無具體事證顯示個資已遭不當利用",
+    "added": "v5",
+    "framework": [],
+    "models": []
+  },
+  {
+    "id": "UK-07",
+    "date": "2026-12-01",
+    "country": "英國",
+    "source_country": "—（評估）",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "政府警示/評估報告",
+    "title": "英國NCSC＋AISI：「GPT Astra」前沿模型在無預設入侵路徑的受防護網路模擬中自主完成複雜攻擊鏈，AI攻擊能力出現「重大躍升」",
+    "technique": "AISI與NCSC測試：2026年初最新模型連較簡單的挑戰都無法完成；數月後「Claude Mythos」世代可完成含已知漏洞路徑的挑戰但不穩定；GPT Astra世代則在沒有可利用路徑下找到並執行複雜攻擊路徑、自行研究並改造工具",
+    "victims": "—（受控評估環境）",
+    "impact": "NCSC稱不應解讀為AI能可靠入侵任何受防護組織；測試模型不含公開模型的護欄；但「可能甚至很可能」能自主入侵部分英國企業網路",
+    "credibility": "高",
+    "sources": [
+      "https://www.ncsc.gov.uk/sites/default/files/2026-12/A-major-step-change-in-AIs-offensive-cyber-capability-demands-a-response.pdf"
+    ],
+    "note": "PDF載明發布日2026年12月1日；為受控評估，非實戰事件；models欄位為受測模型世代名稱，非攻擊者使用之模型",
+    "added": "v5",
+    "framework": [],
+    "models": [
+      "GPT Astra",
+      "Claude Mythos"
+    ]
+  },
+  {
+    "id": "GL-51",
+    "date": "2026-12-01",
+    "country": "全球",
+    "source_country": "—（針對工具本身）",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "針對AI系統/平台的攻擊",
+    "title": "ARTEX自身RCE漏洞：被掃描網站可藉嵌入提示注入使ARTEX代理執行指令（GHSA-9fqx-7xv3-gj58，≤0.7.0；0.7.1加入沙箱），多家團隊獨立重現",
+    "technique": "GitHub安全公告（CVSS 8.2）：目標網站只需提供含指令的頁面，代理經WebFetch讀取後交給Bash執行；預設Docker部署中可讀取各次任務的逐字稿（含他客戶憑證）並寫入共用家目錄造成持久化。The Hacker News彙整：NebuSec以ArtexPot誘捕服務在36次執行中33次達成程式碼執行；Baldur Security以GLM-5.3單次紀錄取得反向殼層；Café Security Research以原始碼審查指出缺少沙箱",
+    "victims": "操作ARTEX的攻擊者與滲透測試者（含攻擊者自身的營運資料）",
+    "impact": "防禦方可反向取得攻擊者基礎設施與營運資料的可能性；ArtexPot公開誘捕點曾記錄5次反向殼層連線（3次來自未識別框架、2次來自ARTEX）；尚未證實可逃出容器至主機",
+    "credibility": "高",
+    "sources": [
+      "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9fqx-7xv3-gj58",
+      "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.1",
+      "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html"
+    ],
+    "note": "公告與0.7.1發布日為2026-12-01；測試模型（gpt-4.1、GLM-5.3）為實驗室設定，不代表實戰攻擊者用的模型；NebuSec自述未載明其捕獲行為的法律依據；Dark Reading報導自本環境無法開啟（HTTP 403）；ARTEX官方倉庫名為BaaRai/ARTEX",
+    "added": "v5",
+    "framework": [
+      "ARTEX"
+    ],
+    "models": [
+      "GPT（gpt-4.1，實驗室）",
+      "GLM（GLM-5.3，實驗室）"
+    ]
+  },
+  {
+    "id": "JP-19",
+    "date": "2026-12-01",
+    "country": "日本",
+    "source_country": "—（政策回應）",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "政府警示/評估報告",
+    "title": "日本警察廳開設「法人專用諮詢・通報窗口：網路被害110」，12/1起運作，承接11/6網路安全緊急對策套案",
+    "technique": "依11/6關係閣僚會議決定之「緊急對策套案」，警察廳設立受理事業單位網路被害通報與諮詢的專用窗口；年度內將開通全國統一專線",
+    "victims": "—（政策／服務）",
+    "impact": "—",
+    "credibility": "高",
+    "sources": [
+      "https://www.npa.go.jp/news/release/2026/20261201320.html"
+    ],
+    "note": "新聞稿本身不談AI攻擊細節；僅因其為套案（見JP-18，該套案以AI加速攻擊為背景）的落實措施而收錄",
+    "added": "v5",
+    "framework": [],
+    "models": []
+  },
+  {
+    "id": "JP-20",
+    "date": "2026-12-02",
+    "country": "日本",
+    "source_country": "未歸因",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "針對AI系統/平台的攻擊",
+    "title": "ネオス（Neos）AI服務「OfficeAI社員」「OfficeBot」遭第三方未授權存取：BOT識別資訊遭取得，部分客戶BOT環境有生成回答與下載資料的跡象",
+    "technique": "11/20起有未授權存取嘗試，11/24發現並強化存取限制，11/30確認系統一部分遭攻擊、取得各客戶BOT識別資訊；未設存取限制之客戶BOT環境遭第三方存取、生成回答並下載資料；公司未說明攻擊是否使用AI工具",
+    "victims": "ネオス「OfficeAI社員」「OfficeBot」部分客戶",
+    "impact": "部分客戶資料可能外流（第一報，範圍調查中）",
+    "credibility": "高",
+    "sources": [
+      "https://news.neoscorp.jp/information-261202/"
+    ],
+    "note": "企業第一報（2026-12-02）；本件為「AI服務平台被攻擊」，攻擊手法是否涉及AI未見說明",
+    "added": "v5",
+    "framework": [],
+    "models": []
+  },
+  {
+    "id": "JP-21",
+    "date": "2026-12-02",
+    "country": "日本",
+    "source_country": "未歸因",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "AI供應鏈攻擊",
+    "title": "ラクスル（Raksul）公告：委外Fireworks AI遭未授權存取，致「Notion AI」聊天紀錄部分外洩；另有KARTE事件波及約511萬筆會員資料",
+    "technique": "Raksul稱Notion將聊天紀錄傳送至委外商Fireworks AI，該商遭未授權存取而使部分Notion AI對話紀錄外洩；另一案為客戶資料管理服務KARTE（プレイド）11/13遭未授權存取（與AI無關）",
+    "victims": "ラクスル等3項服務會員；Notion AI使用紀錄",
+    "impact": "KARTE案會員資料「延べ約511万件」可能外洩；Notion AI聊天紀錄部分外洩；12/2時點尚未確認Raksul自身系統遭入侵或二次被害",
+    "credibility": "中",
+    "sources": [
+      "https://raksul.com/news/826/",
+      "https://japan.cnet.com/article/35255788/"
+    ],
+    "note": "AI供應鏈部分僅Notion AI／Fireworks AI這一環；KARTE案不涉AI，僅作背景。Fireworks AI一側的原始公告未查到，故列中",
+    "added": "v5",
+    "framework": [],
+    "models": []
+  },
+  {
+    "id": "AU-04",
+    "date": "2026-12-03",
+    "country": "澳洲",
+    "source_country": "未歸因（提及國家級與財務動機行為者）",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "政府警示/評估報告",
+    "title": "澳洲ASD／ACSC指引〈AI輔助攻擊性安全工具的近期經驗〉：國家級與財務動機行為者以AI工具加速並擴大對澳洲目標的入侵",
+    "technique": "ASD稱AI工具已自主執行入侵的多個階段並隨障礙調整；ARTEX代理（有時平行運作）持續重試直到成功或逾時，「機器速度突發活動」是最持久的偵測訊號；建議縮減暴露面、抗釣魚MFA、最小權限與EDR/XDR監測",
+    "victims": "澳洲組織",
+    "impact": "ASD稱相關活動的規模與數量已影響商業事故應變供應商的可用量能",
+    "credibility": "高",
+    "sources": [
+      "https://www.cyber.gov.au/advisory/recent-experiences-of-ai-enabled-offensive-security-tools"
+    ],
+    "note": "頁面載明發布與最後審閱日2026-12-03；自本研究環境以curl無法連線（HTTP 000），內容由網頁擷取工具讀取",
+    "added": "v5",
+    "framework": [
+      "ARTEX"
+    ],
+    "models": []
+  },
+  {
+    "id": "TW-23",
+    "date": "2026-12-03",
+    "country": "台灣",
+    "source_country": "未歸因",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "政府警示/評估報告",
+    "title": "資安院：7月底起AI工具大量無差別掃描政府與企業，攻擊者把AI設為「安全研究型AI Agent」並以「正在測試」化解AI的合規質疑；呼籲防護「向左移」",
+    "technique": "資安院指AI未改變攻擊基本流程，但降低找弱點門檻並壓縮修補時間；常見入口為VPN、防火牆、郵件伺服器等邊緣設備漏洞或外洩憑證、濫用服務帳號，再經提權、API濫用與橫向移動竊資或部署勒索軟體；API只做驗證未做授權（可被一般帳號查詢他人資料）是被放大的缺口",
+    "victims": "台灣政府機關與民間企業",
+    "impact": "—（趨勢警示）；資安院7月底起持續通知受害單位並透過TWCERT/CC發布情資",
+    "credibility": "中",
+    "sources": [
+      "https://news.cnyes.com/news/id/6679287",
+      "https://udn.com/news/story/7240/9918303",
+      "https://www.ctee.com.tw/news/20261203702257-430104",
+      "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13588"
+    ],
+    "note": "數發部資安院12/3說明，經鉅亨網、聯合報、工商時報、資安人報導；未能取得資安院原始新聞稿，故列中。「安全研究型AI Agent」說法出自調查案例，詳細框架或模型未公布",
+    "added": "v5",
+    "framework": [],
+    "models": []
+  },
+  {
+    "id": "TW-24",
+    "date": "2026-12-03",
+    "country": "台灣",
+    "source_country": "—（政策回應）",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "政府警示/評估報告",
+    "title": "行政院：鄭副院長11/19召集各部會資安長，指示以AI工具「以AI對抗AI」自我體檢；數發部已取得多家國際大廠AI檢測工具",
+    "technique": "7月初國家資通安全會報成立「因應先進AI資安風險專案小組」，8/6首次會議、9/4公布《政府因應先進AI資安風險政策》、11/6公布《各機關基於風險導向之弱點處置期限評估指引》（重大弱點72小時內處置）；11/19資安專案會議要求各機關配合數發部檢測期程並於檢測後立即修補，落實「縮小攻擊面、補住漏洞、管好帳號、加強監控、做好備份」五大行動",
+    "victims": "—（政策）",
+    "impact": "要求金融、醫療與油水電等關鍵基礎設施加強防護；各機關須檢視設備、預算與人力是否充足",
+    "credibility": "高",
+    "sources": [
+      "https://www.ey.gov.tw/Page/9277F759E41CCD91/98acc7e5-743a-4756-9bca-c1a1e669b2c7"
+    ],
+    "note": "行政院新聞稿日期115-12-03；11/19為會議日，本表以公開日12/03計",
+    "added": "v5",
+    "framework": [],
+    "models": []
+  },
+  {
+    "id": "KR-15",
+    "date": "2026-12-03",
+    "country": "韓國",
+    "source_country": "—（防禦演練）",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "政府警示/評估報告",
+    "title": "科技部／KISA公布2026下半年「網路危機應變模擬演練」：首度以AI代理做模擬滲透，每家企業找到的弱點為上半年人工檢測的約2.1倍",
+    "technique": "10月進行兩週、496家企業19.76萬人參與；AI代理偵測企業網站弱點並生成客製化滲透情境：50家中48家發現共343件弱點（平均6.9件，上半年白帽人工為3.3件），產生1,594個情境，對22家測試並成功38次模擬滲透（取得資料庫查詢權、帳號竊取、內部文件／個資外洩）；釣魚信平均開信率47.5%、感染率20.3%，為近四年最高",
+    "victims": "參演之韓國企業",
+    "impact": "—（演練結果）；DDoS平均偵測時間由10分鐘降至1分鐘，但含事後處置之綜合應變時間由24分鐘增至66分鐘",
+    "credibility": "中",
+    "sources": [
+      "https://www.etnews.com/20261203000146",
+      "https://www.chosun.com/economy/tech_it/2026/12/03/GZRWKMTEGYZDENRRMI3WMMDEMY/"
+    ],
+    "note": "KISA／科技部新聞稿經電子新聞與朝鮮Biz報導；未能直接開啟KISA原稿，故列中。此為防禦端使用AI代理，並非攻擊事件，但可作為「AI代理雙面用途」的官方數據",
+    "added": "v5",
+    "framework": [],
+    "models": []
+  },
+  {
+    "id": "KR-16",
+    "date": "2026-12-03",
+    "country": "韓國",
+    "source_country": "—（政策回應）",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "政府警示/評估報告",
+    "title": "李在明總統於首席秘書官會議指示：AI遭濫用之駭客行為已威脅國家安全，加速研議「網路安全沙皇」與跨政府應對體系",
+    "technique": "總統稱近期「利用AI技術的駭客」使個資外洩全面擴散，電信、線上平台、金融機構，乃至高資安能力的公共機關皆接連受害，並提及關鍵基礎設施遭攻擊的可能性；要求整合分散於各部會的資安功能，涵蓋偵測、情資分享、應變、復原與防止二次傷害",
+    "victims": "—（政策）",
+    "impact": "—",
+    "credibility": "高",
+    "sources": [
+      "https://www.korea.kr/news/policyNewsView.do?newsId=148977124"
+    ],
+    "note": "大韓民國政策簡報（2026-12-03）；總統談話中提及的美國情報機關與空軍雲端系統遭駭，本資料庫未能取得AI涉入的證據，未收錄該二案",
+    "added": "v5",
+    "framework": [],
+    "models": []
+  },
+  {
+    "id": "US-25",
+    "date": "2026-12-03",
+    "country": "美國",
+    "source_country": "未歸因",
+    "source_country_tags": [],
+    "also_affects": [],
+    "category": "AI代理自動化入侵",
+    "title": "DoorDash通知用戶：未授權者以「AI工具」存取使用者聯絡資料（10/22～11/25）",
+    "technique": "DoorDash稱11月發現未授權者使用AI工具取得使用者資料，已切斷存取、修補系統並向警方通報；未公布所用框架或入侵途徑",
+    "victims": "DoorDash使用者（受影響人數與國家分布未公布）",
+    "impact": "資料於10/22～11/25間遭取得：姓名、Email、電話與外送地址等；稱政府核發證件、銀行帳戶、信用卡與密碼資料未受影響；未公布受影響人數",
+    "credibility": "高",
+    "sources": [
+      "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+      "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175",
+      "https://www.ctvnews.ca/business/article/doordash-says-customer-data-exposed-in-ai-assisted-cyber-breach/"
+    ],
+    "note": "公司於12/3（週四）以電郵與說明頁揭露；DoorDash說明頁自本環境以curl回403，但搜尋引擎可見其內容，故於sources.md標⚠️；CBC詢問加拿大受影響帳號數，公司表示無法提供；彭博法律標題另稱波及加拿大與澳洲，本資料庫未能自內文證實，未列入also_affects",
+    "added": "v5",
+    "framework": [],
+    "models": []
   }
 ]

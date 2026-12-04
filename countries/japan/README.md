@@ -2,9 +2,9 @@
 
 [← 回到總覽](../../README.md)
 
-🆕＝2026-11-21第二版新增（9–11月深度擴充）；🧨＝2026-11-22第三版新增（ARTEX專題，見[artex.md](../../artex.md)）；🧠＝2026-11-24第四版新增（AI模型專題，見[models.md](../../models.md)）；🔄＝第二／三版補充細節；`ARTEX`等標籤＝涉及之AI攻擊框架（`ARTEX?`＝同波疑似、未證實）。
+🆕＝2026-11-21第二版新增（9–11月深度擴充）；🧨＝2026-11-22第三版新增（ARTEX專題，見[artex.md](../../artex.md)）；🧠＝2026-11-24第四版新增（AI模型專題，見[models.md](../../models.md)）；📈＝2026-12-04第五版新增（逐月趨勢；含補漏）；🔄＝第二／三版補充細節；`ARTEX`等標籤＝涉及之AI攻擊框架（`ARTEX?`＝同波疑似、未證實）。
 
-本國為主要受害方／發布國之事件：**17 件**；本國為歸因來源之跨國事件：**0 件**；本國受波及之跨國事件：**1 件**。資料期間 2026-01-01 至 2026-11-22，依日期排序。
+本國為主要受害方／發布國之事件：**21 件**；本國為歸因來源之跨國事件：**0 件**；本國受波及之跨國事件：**1 件**。資料期間 2026-01-01 至 2026-12-03，依日期排序。
 
 ## 事件列表
 
@@ -24,6 +24,7 @@
 | JP-17 | 2026-10-23 | 🧨 `CyberStrikeAI` 趨勢科技：不只ARTEX——日本遭攻擊的三套攻擊基盤中，一套以44個代理的CyberStrikeAI全程自動化攻擊至少19個組織（16個在日本） | AI代理自動化入侵 | 分析三套攻擊者伺服器：事例A為AI驅動（CyberStrikeAI，簡體中文控制台、44個角色代理，涵蓋偵察到外傳與報告）；事例B為人主導、以LLM輔助規劃與造工具；事例C僅以AI寫腳本。三者入口皆為公開的舊系統與殘留憑證 | 日本企業與團體（事例A：至少19個組織，其中16個在日本） | 深度入侵有限；IOC暫不公開以免影響偵查 | 中國（簡體中文控制台，未正式歸因） | 🟢高 | [trendmicro.com](https://www.trendmicro.com/ja_jp/jp-security/26/j/expertview-20261023-01.html)<br>[trendaisecurity.com](https://www.trendaisecurity.com/en/resources-insights/deep-research/not-only-artex-the-different-levels-ai-is-used-in-attacks-targeting-japan) |
 | JP-08 | 2026-10-28 | 🔄 `ARTEX?` 日本政府網安閣僚會議：AI疑被用於大規模掃描網站竊取個資；Macnica統計今年216起外洩為去年2.6倍 | AI代理自動化入侵 | 攻擊者以AI加速找出個別網站與APP弱點，以合法使用者身分越權存取他人資料 | 日本電商、會員網站、訂位平台、圖書館與大學系統等 | 216起確認或疑似外洩（10月單月101起，Macnica統計） | — | 🟢高 | [japantimes.co.jp](https://www.japantimes.co.jp/news/2026/10/28/japan/crime-legal/cyberattacks-ai-website-weaknesses/)<br>[cas.go.jp](https://www.cas.go.jp/jp/seisaku/cybersecurity_kakuryokaigi/dai1/shiryo1.pdf)<br>[scan.netsecurity.ne.jp](https://scan.netsecurity.ne.jp/article/2026/11/11/56746.html) |
 | JP-14 | 2026-11-06 | 🆕 `ARTEX?` 警察廳長官就「濫用高度技術的不正存取」導致大規模個資外洩發布指示，要求各縣警強化偵查與企業支援 | 政府警示/評估報告 | 針對企業連續遭不正存取外洩個資（官方稱「高度な技術を悪用」）；本資料未確認指示原文是否直接點名AI | 日本企業與民眾 | —（警政指示） | — | 🟢高 | [npa.go.jp](https://www.npa.go.jp/news/release/2026/20261106001.html) |
+| JP-18 | 2026-11-06 | 📈 日本政府召開網路安全關係閣僚會議，決定「網路安全緊急對策套案」：因應AI使攻擊「短時間、大規模」，推動以AI做脆弱性診斷 | 政府警示/評估報告 | 套案指出AI縮短了從發現脆弱性到發動攻擊的時間；措施包含要求地方政府實施AI脆弱性診斷、強化AISI並與英國AISI合作評估高性能AI模型的攻擊能力、強化NICT對「AIエージェントによる攻撃」的重現與分析 | —（政策文件） | —（政策文件；日本警察廳據此於12/1開設法人專用通報窗口，見JP-19） | —（政策回應） | 🟢高 | [kantei.go.jp](https://www.kantei.go.jp/jp/105/actions/202611/06kaigi_cyber.html)<br>[soumu.go.jp](https://www.soumu.go.jp/main_content/001102126.pdf) |
 | JP-15 | 2026-11-13 | 🆕 IPA《AIセキュリティ短信》11月號：彙整日本AI代理攻擊事件（Scutum、NICT、JPCERT、GMO）及PHP2Shell＋Fragnesia攻擊鏈 | 政府警示/評估報告 | 整理10月日本AI代理攻擊時間軸；介紹Dream Research所稱以PHP2Shell（CVE-2026-109618/109619）串接Fragnesia（CVE-2026-46300）取得PAN-OS root之攻擊 | 日本組織 | —（彙整） | — | 🟢高 | [ipa.go.jp](https://www.ipa.go.jp/digital/ai/security/rcu1hd0000007gji-att/2026-5_1113.pdf) |
 | JP-16 | 2026-11-16 | 🆕 京都府警逮捕42歲男子：以生成式AI架設假禮物卡收購網站，詐騙2人 | AI輔助攻擊/惡意程式 | 利用生成式AI製作假禮物卡收購網站，誘騙被害人寄送禮物卡序號 | 日本民眾（2人） | 詐得約4萬日圓 | — | 🟡中 | [news.web.nhk](https://news.web.nhk/newsweb/na/nd-20261116de76796) |
 | JP-09 | 2026-11-21 | 菲律賓移民局搗毀以AI深偽假冒日本警察的「包裹詐騙」機房，逮捕18名外籍人士 | 深偽詐騙/語音複製 | 以AI軟體與深偽技術假冒日本警察，以假包裹通知恐嚇被害人包裹內有違禁品 | 日本民眾 | 逮捕18人（多數為日籍，另有中、台、印籍） | 菲律賓（機房所在地；嫌犯含日、中、台、印籍） | 🟡中 | [gmanetwork.com](https://www.gmanetwork.com/news/topstories/metro/1010271/18-foreigners-arrested-in-alleged-ai-powered-parcel-scam-hub-in-pasay/story/) |
@@ -40,6 +41,10 @@
 - **JP-08**：佐川急便、Capcom、樂天旅遊等個案企業未公開確認使用AI，故不另列；國家網路統括室（NCO）10/26會議資料：2026年資料外洩明顯增加、10月Web系統相關案件激增，研判攻擊者「標的の調査や侵害にＡＩを使用している可能性は高い」；時間軸：10/6大臣指示、10/8跨部會會議、10/9 NCO注意喚起
 - **JP-14**：AI關聯依NCO、JPCERT同期資料推定
 - **JP-16**：NHK報導
+- **JP-18**：首相官邸會議紀錄與總務省公布之套案概要；屬政府政策，非攻擊事件
+- **JP-19**：新聞稿本身不談AI攻擊細節；僅因其為套案（見JP-18，該套案以AI加速攻擊為背景）的落實措施而收錄
+- **JP-20**：企業第一報（2026-12-02）；本件為「AI服務平台被攻擊」，攻擊手法是否涉及AI未見說明
+- **JP-21**：AI供應鏈部分僅Notion AI／Fireworks AI這一環；KARTE案不涉AI，僅作背景。Fireworks AI一側的原始公告未查到，故列中
 
 ## 交叉引用：涉及日本的跨國／他國事件
 
@@ -48,4 +53,7 @@
 | ID | 日期 | 主檔 | 事件 | 可信度 |
 |---|---|---|---|---|
 | TW-14 | 2026-11-11 | [台灣](../taiwan/README.md) | 資安署：國際AI網攻波及台灣十餘家企業與平台，逾百萬份個資受影響，近半數涉及AI／ARTEX | 🟢高 |
+| JP-19 | 2026-12-01 | 📈 日本警察廳開設「法人專用諮詢・通報窗口：網路被害110」，12/1起運作，承接11/6網路安全緊急對策套案 | 政府警示/評估報告 | 依11/6關係閣僚會議決定之「緊急對策套案」，警察廳設立受理事業單位網路被害通報與諮詢的專用窗口；年度內將開通全國統一專線 | —（政策／服務） | — | —（政策回應） | 🟢高 | [npa.go.jp](https://www.npa.go.jp/news/release/2026/20261201320.html) |
+| JP-20 | 2026-12-02 | 📈 ネオス（Neos）AI服務「OfficeAI社員」「OfficeBot」遭第三方未授權存取：BOT識別資訊遭取得，部分客戶BOT環境有生成回答與下載資料的跡象 | 針對AI系統/平台的攻擊 | 11/20起有未授權存取嘗試，11/24發現並強化存取限制，11/30確認系統一部分遭攻擊、取得各客戶BOT識別資訊；未設存取限制之客戶BOT環境遭第三方存取、生成回答並下載資料；公司未說明攻擊是否使用AI工具 | ネオス「OfficeAI社員」「OfficeBot」部分客戶 | 部分客戶資料可能外流（第一報，範圍調查中） | 未歸因 | 🟢高 | [news.neoscorp.jp](https://news.neoscorp.jp/information-261202/) |
+| JP-21 | 2026-12-02 | 📈 ラクスル（Raksul）公告：委外Fireworks AI遭未授權存取，致「Notion AI」聊天紀錄部分外洩；另有KARTE事件波及約511萬筆會員資料 | AI供應鏈攻擊 | Raksul稱Notion將聊天紀錄傳送至委外商Fireworks AI，該商遭未授權存取而使部分Notion AI對話紀錄外洩；另一案為客戶資料管理服務KARTE（プレイド）11/13遭未授權存取（與AI無關） | ラクスル等3項服務會員；Notion AI使用紀錄 | KARTE案會員資料「延べ約511万件」可能外洩；Notion AI聊天紀錄部分外洩；12/2時點尚未確認Raksul自身系統遭入侵或二次被害 | 未歸因 | 🟡中 | [raksul.com](https://raksul.com/news/826/)<br>[japan.cnet.com](https://japan.cnet.com/article/35255788/) |
 
