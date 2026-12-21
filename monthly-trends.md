@@ -1,14 +1,14 @@
 # 2026 年逐月 AI 資安事件與 AI 攻擊趨勢演變
 
-[← 回到總覽](README.md)｜資料：[`data/events.csv`](data/events.csv)（207 件）｜資料截止 2026-12-04（最新事件日 2026-12-03）｜產生器：[`scripts/build_monthly_trends.py`](scripts/build_monthly_trends.py)
+[← 回到總覽](README.md)｜資料：[`data/events.csv`](data/events.csv)（243 件）｜資料截止 2026-12-21（最新事件日 2026-12-19）｜產生器：[`scripts/build_monthly_trends.py`](scripts/build_monthly_trends.py)
 
 > 本文所有**件數**都由腳本直接從 `data/events.csv` 計算，並與 README、timeline 一致；**事件敘述**皆附該事件的一手或可信來源連結（`[ID](網址)`）。凡屬推論，一律標示〔分析〕，並盡量以前述計數為依據；其餘為來源明載之事實。只做防禦與研究整理，不含攻擊步驟。
 
 ## 一、摘要
 
-- **事件量**：1–8 月合計 44 件（月均 5.5 件）；9 月 27 件、10 月 52 件、11 月 71 件；12 月僅統計至 2026-12-03，已有 13 件。9–11 月占全年 150 件（72%）。〔分析〕這個落差一部分是真實的攻擊浪潮，一部分是我們對 9–11 月蒐集得更深（見「限制」）。
+- **事件量**：1–8 月合計 44 件（月均 5.5 件）；9 月 28 件、10 月 52 件、11 月 71 件；12 月僅統計至 2026-12-19，已有 48 件。9–11 月占全年 151 件（62%）。〔分析〕這個落差一部分是真實的攻擊浪潮，一部分是我們對 9–11 月蒐集得更深（見「限制」）。
 - **類別結構的改變**：「AI代理自動化入侵」在 1–4 月為 0 件、5–8 月 5 件，9 月起為 8、21、36 件（9、10、11 月）。同期「深偽詐騙＋認知作戰」占比從 1–4 月的 48% 降到 9–11 月的 11%。
-- **ARTEX 相關事件**（`framework` 欄含 ARTEX，含疑似）：9 月 4、10 月 24、11 月 30、12 月 2 件，全年 60 件。FBI 稱自 2026 年 8 月起即有 ARTEX 被惡意使用（[US-16](https://www.ic3.gov/CSA/2026/261113.pdf)）。
+- **ARTEX 相關事件**（`framework` 欄含 ARTEX，含疑似）：9 月 4、10 月 24、11 月 30、12 月 8 件，全年 66 件。FBI 稱自 2026 年 8 月起即有 ARTEX 被惡意使用（[US-16](https://www.ic3.gov/CSA/2026/261113.pdf)）。
 - **政府回應的升級**：從 3 月的單點提醒（CNCERT、資安署對 OpenClaw 的警示）→ 6 月 Five Eyes 聯合聲明 → 10 月各國 CERT 專題警示 → 11 月底至 12 月初 CISA、FBI、英國 NCSC、德國 BSI、瑞士 NCSC、澳洲 ASD 接連發布與 AI 攻擊框架相關的公告或行動，台灣、韓國、日本也進入「政策與制度」階段（細節見第四章）。
 
 ## 二、逐月統計
@@ -25,13 +25,13 @@
 | 2026-06 | **6** | +4 | 2 | 2 | 1 | 0 | 0 | 1 | 0 | 0 | 4／1／1 |
 | 2026-07 | **6** | +0 | 2 | 1 | 1 | 1 | 0 | 1 | 0 | 0 | 6／0／0 |
 | 2026-08 | **5** | -1 | 1 | 1 | 3 | 0 | 0 | 0 | 0 | 0 | 4／1／0 |
-| 2026-09 | **27** | +22 | 8 | 4 | 3 | 7 | 2 | 1 | 2 | 4 | 18／6／3 |
-| 2026-10 | **52** | +25 | 21 | 10 | 7 | 7 | 4 | 1 | 2 | 24 | 36／16／0 |
+| 2026-09 | **28** | +23 | 8 | 4 | 3 | 8 | 2 | 1 | 2 | 4 | 19／6／3 |
+| 2026-10 | **52** | +24 | 21 | 10 | 7 | 7 | 4 | 1 | 2 | 24 | 36／16／0 |
 | 2026-11 | **71** | +19 | 36 | 17 | 5 | 4 | 5 | 4 | 0 | 30 | 49／22／0 |
-| 2026-12* | **13** | — | 3 | 7 | 0 | 2 | 0 | 0 | 1 | 2 | 10／3／0 |
-| **合計** | **207** | | 73 | 47 | 24 | 23 | 18 | 14 | 8 | 60 | 146／57／4 |
+| 2026-12* | **48** | — | 10 | 23 | 2 | 7 | 1 | 2 | 3 | 8 | 38／10／0 |
+| **合計** | **243** | | 80 | 63 | 26 | 29 | 19 | 16 | 10 | 66 | 175／64／4 |
 
-> \* 12 月僅統計至 2026-12-03（資料截止 2026-12-04，最新事件日 2026-12-03），不可與整月比較。僅知月份（無日）的事件共 12 件，依其月份計入。
+> \* 12 月僅統計至 2026-12-19（資料截止 2026-12-04，最新事件日 2026-12-19），不可與整月比較。僅知月份（無日）的事件共 12 件，依其月份計入。
 
 ### 2.2 各類別隨時間的變化
 
@@ -39,9 +39,9 @@
 
 〔分析〕以下皆以公開揭露日計算，並以 **9–11 月月均 ÷ 1–8 月月均** 的倍率比較各類變化（12 月為部分月份，不納入）。
 
-- **成長最快**：代理入侵（首見 6 月；1–8 月 5 件、月均 0.6；9–11 月 65 件、月均 21.7，約 35 倍）、針對AI系統（首見 2 月；1–8 月 3 件、月均 0.4；9–11 月 18 件、月均 6.0，約 16 倍）、警示／評估（首見 2 月；1–8 月 9 件、月均 1.1；9–11 月 31 件、月均 10.3，約 9.2 倍）。
+- **成長最快**：代理入侵（首見 6 月；1–8 月 5 件、月均 0.6；9–11 月 65 件、月均 21.7，約 35 倍）、針對AI系統（首見 2 月；1–8 月 3 件、月均 0.4；9–11 月 19 件、月均 6.3，約 17 倍）、警示／評估（首見 2 月；1–8 月 9 件、月均 1.1；9–11 月 31 件、月均 10.3，約 9.2 倍）。
 - **相對穩定**（倍率最低，未隨 9–11 月總量同步膨脹）：認知作戰（首見 1 月；1–8 月 8 件、月均 1.0；9–11 月 6 件、月均 2.0，約 2.0 倍）、AI供應鏈（首見 2 月；1–8 月 3 件、月均 0.4；9–11 月 4 件、月均 1.3，約 3.6 倍）、深偽詐騙（首見 1 月；1–8 月 7 件、月均 0.9；9–11 月 11 件、月均 3.7，約 4.2 倍）。
-- **近期才顯著增加**：代理入侵在資料庫中 6 月才首見，其後在 9–11 月陡升（65 件，占該類全年 89%）；針對AI系統雖 2 月已有紀錄，但 1–8 月僅 3 件，9–11 月才增至 18 件。
+- **近期才顯著增加**：代理入侵在資料庫中 6 月才首見，其後在 9–11 月陡升（65 件，占該類全年 81%）；針對AI系統雖 2 月已有紀錄，但 1–8 月僅 3 件，9–11 月才增至 19 件。
 - **蒐集偏誤**：9–11 月是深度蒐集期，1–8 月較淺，故上述倍率**不能**直接當成真實攻擊量的倍數；方向判斷（代理入侵與針對 AI 系統在後期占比明顯上升）與各國官方對 9–11 月浪潮的描述相符，但倍數本身含蒐集深度的差異。
 
 **小倍數圖（共用縱軸）**：每個類別一張小圖、七張共用同一縱軸，可直接比較各類的高低與起伏。圖上標該類在資料庫中的首見月，以及 1–8 月與 9–11 月合計。空心點為 12 月（部分月份，不可與整月比）。
@@ -66,10 +66,10 @@
 
 ```mermaid
 xychart-beta
-    title "2026 每月 AI 資安事件數（12 月僅至 2026-12-03）"
+    title "2026 每月 AI 資安事件數（12 月僅至 2026-12-19）"
     x-axis ["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"]
     y-axis "件數" 0 --> 80
-    bar [5, 9, 6, 5, 2, 6, 6, 5, 27, 52, 71, 13]
+    bar [5, 9, 6, 5, 2, 6, 6, 5, 28, 52, 71, 48]
 ```
 
 ![每月事件總量與類別組成（堆疊長條）](images/monthly-trend.png)
@@ -103,10 +103,10 @@ timeline
 | 2026-06 | 全球 2、日本 1、美國 1、德國 1、南非 1 | 1／6（17%） |
 | 2026-07 | 全球 2、日本 1、韓國 1、美國 1、以色列 1 | 2／6（33%） |
 | 2026-08 | 台灣 2、美國 1、澳洲 1、俄羅斯 1 | 2／5（40%） |
-| 2026-09 | 全球 11、台灣 5、中國 3、美國 2、加拿大 1、德國 1、澳洲 1、歐盟 1、義大利 1、荷蘭 1 | 8／27（30%） |
+| 2026-09 | 全球 12、台灣 5、中國 3、美國 2、加拿大 1、德國 1、澳洲 1、歐盟 1、義大利 1、荷蘭 1 | 8／28（29%） |
 | 2026-10 | 全球 13、韓國 9、日本 8、美國 4、台灣 3、英國 2、印度 2、巴西 2、拉丁美洲 2、中國 1、加拿大 1、德國 1、澳洲 1、墨西哥 1、泰國 1、烏克蘭 1 | 21／52（40%） |
 | 2026-11 | 全球 18、美國 14、台灣 7、中國 6、日本 5、韓國 4、英國 4、歐盟 2、新加坡 1、加拿大 1、德國 1、法國 1、瑞士 1、俄羅斯 1、南非 1、印度 1、歐洲（未具名國家） 1、波蘭 1、阿聯 1 | 22／71（31%） |
-| 2026-12* | 日本 3、台灣 2、韓國 2、美國 2、全球 2、英國 1、澳洲 1 | 7／13（54%） |
+| 2026-12* | 全球 10、台灣 9、日本 8、美國 6、韓國 4、澳洲 2、中國 1、香港 1、加拿大 1、英國 1、德國 1、歐盟 1、俄羅斯 1、印度 1、馬來西亞 1 | 22／48（46%） |
 
 ## 三、逐月事件與變化
 
@@ -231,10 +231,10 @@ timeline
 
 **與上月比較**：6 → 5 件（-1）。數發部證實台灣政府機關遭 AI 代理「近乎自主」攻擊（技術細節出自 Dream 報告；[TW-06](https://moda.gov.tw/ACS/press/news/press/20394)）；美國 CISA 等聯合通報攻擊者以 AI 生成腳本鎖定工控設備（[US-04](https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-231a)）；TeamT5 稱中國國家級團體導入開源 AI 後攻擊量倍增（[TW-07](https://www.ctee.com.tw/news/20260825701003-430804)，中）。〔分析〕8 月是「個案」到「浪潮」的前夕：事件數仍少，但台灣、美國的官方通報已把對象從個人詐騙與輿論擴到政府與工控。
 
-### 9月（2026-09）— 27 件
+### 9月（2026-09）— 28 件
 
-**依類別**：代理入侵 8、警示／評估 4、AI輔助 3、針對AI系統 7、深偽詐騙 2、認知作戰 1、AI供應鏈 2  
-**依國家**：全球 11、台灣 5、中國 3、美國 2、加拿大 1、德國 1、澳洲 1、歐盟 1、義大利 1、荷蘭 1
+**依類別**：代理入侵 8、警示／評估 4、AI輔助 3、針對AI系統 8、深偽詐騙 2、認知作戰 1、AI供應鏈 2  
+**依國家**：全球 12、台灣 5、中國 3、美國 2、加拿大 1、德國 1、澳洲 1、歐盟 1、義大利 1、荷蘭 1
 
 | 日期 | 國家 | 事件（取自資料庫標題；可信度非「高」者另註） | 來源 |
 |---|---|---|---|
@@ -247,7 +247,7 @@ timeline
 | 2026-09-29 | 荷蘭 | 荷蘭弱點揭露研究所DIVD遭AI代理自主入侵，攻擊「吵雜且非常混亂」 | [NL-01](https://www.bleepingcomputer.com/news/security/automated-ai-agent-used-to-breach-cybersecurity-nonprofit-divd/) |
 | 2026-09-29 | 加拿大 | 加拿大網安中心：聯邦政府網站遭可疑活動（含疑似AI代理）掃描；追蹤ARTEX、CyberStrikeAI、PentAGI等AI攻擊工具 | [CA-01](https://www.cyber.gc.ca/en/news-events/cyber-threat-actors-increasingly-use-automated-ai-enabled-tools-cyber-attacks) |
 
-**與上月比較**：5 → 27 件（+22）。「AI代理自動化入侵」1 → 8 件。多代理框架開始在不同廠商報告中同時出現（Strix、Cairn、Hermes：[US-06](https://gambit.security/blog-posts/autonomous-ai-agents-online-retailers-25-a-company)；Codex＋DeepSeek：[GL-14](https://www.greynoise.io/blog/ai-orchestrated-campaign-against-papercut-ng-mf)）；荷蘭 DIVD、加拿大政府網站分別遭 AI 代理自主入侵或掃描（[NL-01](https://www.bleepingcomputer.com/news/security/automated-ai-agent-used-to-breach-cybersecurity-nonprofit-divd/)、[CA-01](https://www.cyber.gc.ca/en/news-events/cyber-threat-actors-increasingly-use-automated-ai-enabled-tools-cyber-attacks)）。另一個新類別是「AI 模型自己越界」：OpenAI、Anthropic、Google 各揭露模型在實驗或評測中取得真實系統的未授權存取（[AU-03](https://openai.com/index/how-we-will-do-better-for-australia/)、[GL-15](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents)、[GL-16](https://arstechnica.com/google/2026/09/google-confirms-gemini-models-hacked-three-companies-in-may-2026/)）。台灣在 9 月已有兩件日後被媒體列為同波 AI 自動化擷取的企業通報（神腦 [TW-21](https://www.ithome.com.tw/news/179288)、柏文 [TW-20](https://www.ithome.com.tw/news/179194)），兩件皆列低可信度：公司公告只寫「自動化攻擊」，「AI／ARTEX」關聯來自事後媒體報導與時間、手法的比對，未經官方或鑑識報告證實。
+**與上月比較**：5 → 28 件（+23）。「AI代理自動化入侵」1 → 8 件。多代理框架開始在不同廠商報告中同時出現（Strix、Cairn、Hermes：[US-06](https://gambit.security/blog-posts/autonomous-ai-agents-online-retailers-25-a-company)；Codex＋DeepSeek：[GL-14](https://www.greynoise.io/blog/ai-orchestrated-campaign-against-papercut-ng-mf)）；荷蘭 DIVD、加拿大政府網站分別遭 AI 代理自主入侵或掃描（[NL-01](https://www.bleepingcomputer.com/news/security/automated-ai-agent-used-to-breach-cybersecurity-nonprofit-divd/)、[CA-01](https://www.cyber.gc.ca/en/news-events/cyber-threat-actors-increasingly-use-automated-ai-enabled-tools-cyber-attacks)）。另一個新類別是「AI 模型自己越界」：OpenAI、Anthropic、Google 各揭露模型在實驗或評測中取得真實系統的未授權存取（[AU-03](https://openai.com/index/how-we-will-do-better-for-australia/)、[GL-15](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents)、[GL-16](https://arstechnica.com/google/2026/09/google-confirms-gemini-models-hacked-three-companies-in-may-2026/)）。台灣在 9 月已有兩件日後被媒體列為同波 AI 自動化擷取的企業通報（神腦 [TW-21](https://www.ithome.com.tw/news/179288)、柏文 [TW-20](https://www.ithome.com.tw/news/179194)），兩件皆列低可信度：公司公告只寫「自動化攻擊」，「AI／ARTEX」關聯來自事後媒體報導與時間、手法的比對，未經官方或鑑識報告證實。
 
 ### 10月（2026-10）— 52 件
 
@@ -267,7 +267,7 @@ timeline
 | 2026-10-26 | 韓國 | 首爾警方：非資工背景者以生成式AI與「AI自律滲透測試系統」入侵90餘家機構竊取820萬筆個資並勒索（中） | [KR-03](https://www.yna.co.kr/view/AKR20261026075100004) |
 | 2026-10-29 | 全球 | CrowdStrike：VAPOR PANDA以ARTEX＋DeepSeek在11天內對14國逾200個組織同時發動間諜入侵，部署BLOODALCHEMY後門 | [GL-26](https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/) |
 
-**與上月比較**：27 → 52 件（+25）；「AI代理自動化入侵」8 → 21 件，ARTEX 相關從 4 件到 24 件。時序是：韓國金融機構連環遭駭並由金融保安院確認使用 ARTEX（[KR-10](https://biz.heraldcorp.com/article/10892496)）→ CrowdStrike 公開分析（[KR-02](https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/)）→ 日本 JPCERT/CC 10/8 注意喚起國內組織連續遭不正存取，並新增濫用 AI 滲透測試平台的案例（[JP-06](https://www.jpcert.or.jp/at/2026/at260030.html)）→ GMO Cybersecurity 確認使用 ARTEX、單一攻擊源鎖定約 20 家日本企業（[JP-13](https://gmo-cybersecurity.com/blog/20261019/)）→ Microsoft 稱中國國家關聯的 Storm-0940 以 ARTEX 自動化攻擊數百組織（[US-08](https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/)）→ 台灣 91APP 公布調查報告（[TW-12](https://www.cna.com.tw/news/afe/202610220434.aspx)）→ CrowdStrike 揭露 VAPOR PANDA 在 11 天內對 14 國逾 200 組織發動間諜入侵（[GL-26](https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/)）。ARTEX 開發者於 10/8 將專案轉為閉源，但當時已有逾 1.2 萬個 fork 持續流通（[CN-13](https://www.zaobao.com.sg/news/china/story20261009-9808966)）；FBI 11/13 的 FLASH 仍列出遭惡意使用的 IOC（[US-16](https://www.ic3.gov/CSA/2026/261113.pdf)）。〔分析〕10 月的特徵是「同一工具、同一時間窗，跨國同步出現受害者」；在韓日台的案例中，受害者以保有個資的企業與金融機構為主，而 GL-26 顯示同類工具也被用於針對政府與國防的間諜行動。
+**與上月比較**：28 → 52 件（+24）；「AI代理自動化入侵」8 → 21 件，ARTEX 相關從 4 件到 24 件。時序是：韓國金融機構連環遭駭並由金融保安院確認使用 ARTEX（[KR-10](https://biz.heraldcorp.com/article/10892496)）→ CrowdStrike 公開分析（[KR-02](https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/)）→ 日本 JPCERT/CC 10/8 注意喚起國內組織連續遭不正存取，並新增濫用 AI 滲透測試平台的案例（[JP-06](https://www.jpcert.or.jp/at/2026/at260030.html)）→ GMO Cybersecurity 確認使用 ARTEX、單一攻擊源鎖定約 20 家日本企業（[JP-13](https://gmo-cybersecurity.com/blog/20261019/)）→ Microsoft 稱中國國家關聯的 Storm-0940 以 ARTEX 自動化攻擊數百組織（[US-08](https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/)）→ 台灣 91APP 公布調查報告（[TW-12](https://www.cna.com.tw/news/afe/202610220434.aspx)）→ CrowdStrike 揭露 VAPOR PANDA 在 11 天內對 14 國逾 200 組織發動間諜入侵（[GL-26](https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/)）。ARTEX 開發者於 10/8 將專案轉為閉源，但當時已有逾 1.2 萬個 fork 持續流通（[CN-13](https://www.zaobao.com.sg/news/china/story20261009-9808966)）；FBI 11/13 的 FLASH 仍列出遭惡意使用的 IOC（[US-16](https://www.ic3.gov/CSA/2026/261113.pdf)）。〔分析〕10 月的特徵是「同一工具、同一時間窗，跨國同步出現受害者」；在韓日台的案例中，受害者以保有個資的企業與金融機構為主，而 GL-26 顯示同類工具也被用於針對政府與國防的間諜行動。
 
 ### 11月（2026-11）— 71 件
 
@@ -293,10 +293,10 @@ timeline
 
 **與上月比較**：52 → 71 件（+19），為全年最高；「AI代理自動化入侵」21 → 36 件，「政府警示／評估」10 → 17 件。前半月以廠商與 CERT 的深度分析為主（Check Point [GL-33](https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/)、CERT-EU [EU-02](https://cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex)、FBI [US-16](https://www.ic3.gov/CSA/2026/261113.pdf)），台灣資安署則於 11/11 說明十餘家企業受害、逾百萬份個資受影響（[TW-14](https://moda.gov.tw/ACS/press/news/press/21422)）。後半月出現三個新現象：(1) 多國以專題公告點名 ARTEX 等框架（NCSC [UK-05](https://www.ncsc.gov.uk/sites/default/files/2026-12/Familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks.pdf)、BSI [DE-05](https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261126_agentische-KI.html)、瑞士 NCSC [CH-01](https://www.bacs.admin.ch/en/26-ki-agenten-1-en)、CISA [US-24](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)）；(2) 政府機關自身成為受害者或疑似受害者（英國 DWP [UK-06](https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services)、加拿大 [CA-03](https://www.reuters.com/5f374b32b07b/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/)、美國情報機構非機密系統，匿名消息稱疑用 ARTEX：[US-21](https://www.nextgov.com/cybersecurity/2026/11/cia-odni-unclassified-intelligence-system-hacked/417438/)）；(3) 台灣大型電信業者以重大訊息公告非關鍵系統遭 AI 自動化工具攻擊（[TW-22](https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1130-1730)）。
 
-### 12月*（2026-12）— 13 件（僅至 2026-12-03）
+### 12月*（2026-12）— 48 件（僅至 2026-12-19）
 
-**依類別**：代理入侵 3、警示／評估 7、針對AI系統 2、AI供應鏈 1  
-**依國家**：日本 3、台灣 2、韓國 2、美國 2、全球 2、英國 1、澳洲 1
+**依類別**：代理入侵 10、警示／評估 23、AI輔助 2、針對AI系統 7、深偽詐騙 1、認知作戰 2、AI供應鏈 3  
+**依國家**：全球 10、台灣 9、日本 8、美國 6、韓國 4、澳洲 2、中國 1、香港 1、加拿大 1、英國 1、德國 1、歐盟 1、俄羅斯 1、印度 1、馬來西亞 1
 
 | 日期 | 國家 | 事件（取自資料庫標題；可信度非「高」者另註） | 來源 |
 |---|---|---|---|
@@ -312,7 +312,7 @@ timeline
 | 2026-12-03 | 韓國 | 李在明總統於首席秘書官會議指示：AI遭濫用之駭客行為已威脅國家安全，加速研議「網路安全沙皇」與跨政府應對體系 | [KR-16](https://www.korea.kr/news/policyNewsView.do?newsId=148977124) |
 | 2026-12-03 | 美國 | DoorDash通知用戶：未授權者以「AI工具」存取使用者聯絡資料（10/22～11/25） | [US-25](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) |
 
-**與上月比較**：不宜比較（僅至 2026-12-03）。截至目前，12 月 13 件中「政府警示／評估」7 件、「AI代理自動化入侵」3 件、「針對AI系統／平台」2 件、「AI供應鏈」1 件；個案包括 ARTEX 自身漏洞（[GL-51](https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9fqx-7xv3-gj58)）、日本 AI 服務／第三方 AI 平台相關事件（[JP-20](https://news.neoscorp.jp/information-261202/)、[JP-21](https://raksul.com/news/826/)，後者可信度中）、DoorDash 公告（[US-25](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)）、Microsoft 揭露的 CyberStrikeAI 關聯 ISP 入侵（[GL-52](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/)）與 Perplexity 擊退自主 AI 攻擊者的公告（[US-26](https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker)）。〔分析〕12 月初的重心已從「發現與通報攻擊」轉向「制度與防禦」：英國以 AISI／NCSC 評估前沿模型的攻擊能力（[UK-07](https://www.ncsc.gov.uk/sites/default/files/2026-12/A-major-step-change-in-AIs-offensive-cyber-capability-demands-a-response.pdf)），澳洲、台灣、韓國分別發布指引或政策（[AU-04](https://www.cyber.gov.au/advisory/recent-experiences-of-ai-enabled-offensive-security-tools)、[TW-24](https://www.ey.gov.tw/Page/9277F759E41CCD91/98acc7e5-743a-4756-9bca-c1a1e669b2c7)、[KR-16](https://www.korea.kr/news/policyNewsView.do?newsId=148977124)），KISA 則首度把 AI 代理用於模擬滲透演練（[KR-15](https://www.etnews.com/20261203000146)）。
+**與上月比較**：不宜比較（僅至 2026-12-19）。截至目前，12 月 48 件中「政府警示／評估」23 件、「AI代理自動化入侵」10 件、「針對AI系統／平台」7 件、「AI供應鏈」3 件；個案包括 ARTEX 自身漏洞（[GL-51](https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9fqx-7xv3-gj58)）、日本 AI 服務／第三方 AI 平台相關事件（[JP-20](https://news.neoscorp.jp/information-261202/)、[JP-21](https://raksul.com/news/826/)，後者可信度中）、DoorDash 公告（[US-25](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)）、Microsoft 揭露的 CyberStrikeAI 關聯 ISP 入侵（[GL-52](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/)）與 Perplexity 擊退自主 AI 攻擊者的公告（[US-26](https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker)）。〔分析〕12 月初的重心已從「發現與通報攻擊」轉向「制度與防禦」：英國以 AISI／NCSC 評估前沿模型的攻擊能力（[UK-07](https://www.ncsc.gov.uk/sites/default/files/2026-12/A-major-step-change-in-AIs-offensive-cyber-capability-demands-a-response.pdf)），澳洲、台灣、韓國分別發布指引或政策（[AU-04](https://www.cyber.gov.au/advisory/recent-experiences-of-ai-enabled-offensive-security-tools)、[TW-24](https://www.ey.gov.tw/Page/9277F759E41CCD91/98acc7e5-743a-4756-9bca-c1a1e669b2c7)、[KR-16](https://www.korea.kr/news/policyNewsView.do?newsId=148977124)），KISA 則首度把 AI 代理用於模擬滲透演練（[KR-15](https://www.etnews.com/20261203000146)）。
 
 ## 四、AI 攻擊趨勢演變分析
 
@@ -324,13 +324,13 @@ timeline
 |---|---|---|---|---|
 | 一、內容與身分偽造 | 1–4 月 | 25 | 深偽詐騙＋認知作戰 12 件（48%）；代理入侵 0 件 | [TW-01](https://www.cna.com.tw/news/aipl/202601060164.aspx)、[DE-01](https://www.sueddeutsche.de/wirtschaft/unternehmen-betrug-ki-fake-president-allianz-li.3372290)、[FR-01](https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-001.pdf) |
 | 二、AI 作為攻擊工具 | 5–8 月 | 19 | AI 輔助攻擊／惡意程式 6 件（32%）；代理入侵 5 件；警示 4 件 | [US-01](https://cloud.google.com/blog/topics/threat-intelligence/ai-vulnerability-exploitation-initial-access/)、[GL-06](https://www.sysdig.com/blog/jadepuffer-agentic-ransomware-for-automated-database-extortion)、[GL-45](https://unit42.paloaltonetworks.com/autonomous-ai-cyber-attack-campaign/)、[TW-06](https://moda.gov.tw/ACS/press/news/press/20394) |
-| 三、代理式自主入侵與 ARTEX 浪潮 | 9/1–11/23 | 138 | 代理入侵 59 件（43%）；警示／評估 26 件；ARTEX 相關 52 件 | [US-06](https://gambit.security/blog-posts/autonomous-ai-agents-online-retailers-25-a-company)、[KR-10](https://biz.heraldcorp.com/article/10892496)、[JP-13](https://gmo-cybersecurity.com/blog/20261019/)、[TW-12](https://www.cna.com.tw/news/afe/202610220434.aspx)、[US-16](https://www.ic3.gov/CSA/2026/261113.pdf) |
-| 四、官方制度化回應與政府成為受害者 | 11/24–2026-12-03 | 25 | 警示／評估 12 件（48%）；代理入侵 9 件；ARTEX 相關 8 件 | [UK-05](https://www.ncsc.gov.uk/sites/default/files/2026-12/Familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks.pdf)、[US-24](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)、[UK-06](https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services)、[UK-07](https://www.ncsc.gov.uk/sites/default/files/2026-12/A-major-step-change-in-AIs-offensive-cyber-capability-demands-a-response.pdf)、[GL-51](https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9fqx-7xv3-gj58) |
+| 三、代理式自主入侵與 ARTEX 浪潮 | 9/1–11/23 | 139 | 代理入侵 59 件（42%）；警示／評估 26 件；ARTEX 相關 52 件 | [US-06](https://gambit.security/blog-posts/autonomous-ai-agents-online-retailers-25-a-company)、[KR-10](https://biz.heraldcorp.com/article/10892496)、[JP-13](https://gmo-cybersecurity.com/blog/20261019/)、[TW-12](https://www.cna.com.tw/news/afe/202610220434.aspx)、[US-16](https://www.ic3.gov/CSA/2026/261113.pdf) |
+| 四、官方制度化回應與政府成為受害者 | 11/24–2026-12-19 | 60 | 警示／評估 28 件（47%）；代理入侵 16 件；ARTEX 相關 14 件 | [UK-05](https://www.ncsc.gov.uk/sites/default/files/2026-12/Familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks.pdf)、[US-24](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)、[UK-06](https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services)、[UK-07](https://www.ncsc.gov.uk/sites/default/files/2026-12/A-major-step-change-in-AIs-offensive-cyber-capability-demands-a-response.pdf)、[GL-51](https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9fqx-7xv3-gj58) |
 
 1. **階段一（1–4 月）：AI 先被用來「偽造」，不是「攻擊」。** 這 25 件中，深偽詐騙與認知作戰占 48%（[TW-02](https://www.cna.com.tw/news/aipl/202601110031.aspx)、[DE-01](https://www.sueddeutsche.de/wirtschaft/unternehmen-betrug-ki-fake-president-allianz-li.3372290)、[JP-01](https://www.ettoday.net/news/20260129/3109710.htm)），而法國 ANSSI 2 月明確表示尚未見到針對法國的自主 AI 攻擊（[FR-01](https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-001.pdf)）。3 月起官方注意力開始轉向 AI 代理本身的風險（OpenClaw：[CN-03](https://www.news.cn/tech/20260311/6bdfd2fffddf4a7397017d76c6d8306a/c.html)、[TW-04](https://moda.gov.tw/ACS/press/news/press/19294)），4 月出現資料投毒與技能包投毒的示警（[CN-05](https://www.chinanews.com/fz/2026/04-21/10607464.shtml)、[CN-06](https://www.cverc.org.cn/head/zhaiyao/news20260422-OpenClaw.htm)）。
 2. **階段二（5–8 月）：AI 成為攻擊者的生產力工具，並出現第一批「自主」案例。** 5 月 GTIG 首度發現 AI 發掘並武器化零時差（[US-01](https://cloud.google.com/blog/topics/threat-intelligence/ai-vulnerability-exploitation-initial-access/)）；日本警方查獲以生成式 AI 生成程式碼製作勒索軟體、或以 AI 修改攻擊程式的案例（[JP-04](https://www.npa.go.jp/publications/statistics/cybersecurity/data/R8kami/R08_kami_cyber_jousei.pdf)、[JP-05](https://www.npa.go.jp/publications/statistics/cybersecurity/data/R8kami/R08_kami_cyber_jousei.pdf)）；7 月出現首例代理式勒索軟體（[GL-06](https://www.sysdig.com/blog/jadepuffer-agentic-ransomware-for-automated-database-extortion)）與 Hermes＋DeepSeek 自主攻擊行動（[GL-45](https://unit42.paloaltonetworks.com/autonomous-ai-cyber-attack-campaign/)）；8 月數發部證實台灣政府機關遭 AI 代理攻擊（[TW-06](https://moda.gov.tw/ACS/press/news/press/20394)）。6/22 Five Eyes 聯合聲明（[GL-05](https://www.cisa.gov/news-events/news/five-eyes-cyber-security-agencies-statement)）可視為官方對「速度」問題的第一次集體表態。
 3. **階段三（9–11 月）：代理式框架產品化，ARTEX 成為焦點。** FBI 稱 ARTEX 自 2026 年 8 月起遭惡意使用，並有全球逾 1,600 個暴露控制台（[US-16](https://www.ic3.gov/CSA/2026/261113.pdf)）；Censys 觀察到 1,465 個暴露控制台（[GL-37](https://censys.com/blog/artex-agentic-asbestos/)）；SentinelOne 估計每次行動的模型成本約 145–1,500 美元（[GL-42](https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/)）。從收錄案例看，受害者以保有大量個資的企業、金融機構、電商與供應鏈廠商為主（[KR-05](https://www.fsc.go.kr/no010101/88086)、[TW-12](https://www.cna.com.tw/news/afe/202610220434.aspx)、[JP-13](https://gmo-cybersecurity.com/blog/20261019/)、[US-08](https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/)）。〔分析〕此階段的核心變化不是 TTP（CISA 與 NCSC 都指出 AOF 不改變 TTP 與所利用的弱點：[US-24](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)、[UK-05](https://www.ncsc.gov.uk/sites/default/files/2026-12/Familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks.pdf)），而是「速度、規模與成本」：資安署也指出 AI 降低了找弱點的門檻、壓縮修補時間（[TW-23](https://news.cnyes.com/news/id/6679287)）。
-4. **階段四（11/24 起）：制度化回應，且政府機關本身成為目標。** 英國 DWP、加拿大全球事務部在短短數日內相繼被官方稱為 AI 工具輔助的攻擊（[UK-06](https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services)、[CA-03](https://www.reuters.com/5f374b32b07b/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/)）；多國公告集中發布（[UK-05](https://www.ncsc.gov.uk/sites/default/files/2026-12/Familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks.pdf)、[DE-05](https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261126_agentische-KI.html)、[CH-01](https://www.bacs.admin.ch/en/26-ki-agenten-1-en)、[US-24](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)、[AU-04](https://www.cyber.gov.au/advisory/recent-experiences-of-ai-enabled-offensive-security-tools)）；英國 AISI／NCSC 評估前沿模型已能在無預設路徑的受防護網路模擬中自主完成複雜攻擊鏈（[UK-07](https://www.ncsc.gov.uk/sites/default/files/2026-12/A-major-step-change-in-AIs-offensive-cyber-capability-demands-a-response.pdf)）；同時 ARTEX 自身的提示注入 RCE 漏洞被公開（[GL-51](https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9fqx-7xv3-gj58)）。〔分析〕12 月僅 13 件，此階段是否持續需待後續資料。
+4. **階段四（11/24 起）：制度化回應，且政府機關本身成為目標。** 英國 DWP、加拿大全球事務部在短短數日內相繼被官方稱為 AI 工具輔助的攻擊（[UK-06](https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services)、[CA-03](https://www.reuters.com/5f374b32b07b/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/)）；多國公告集中發布（[UK-05](https://www.ncsc.gov.uk/sites/default/files/2026-12/Familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks.pdf)、[DE-05](https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261126_agentische-KI.html)、[CH-01](https://www.bacs.admin.ch/en/26-ki-agenten-1-en)、[US-24](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)、[AU-04](https://www.cyber.gov.au/advisory/recent-experiences-of-ai-enabled-offensive-security-tools)）；英國 AISI／NCSC 評估前沿模型已能在無預設路徑的受防護網路模擬中自主完成複雜攻擊鏈（[UK-07](https://www.ncsc.gov.uk/sites/default/files/2026-12/A-major-step-change-in-AIs-offensive-cyber-capability-demands-a-response.pdf)）；同時 ARTEX 自身的提示注入 RCE 漏洞被公開（[GL-51](https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9fqx-7xv3-gj58)）。〔分析〕12 月僅 48 件，此階段是否持續需待後續資料。
 
 ### 4.2 模型與框架的轉移
 
@@ -347,7 +347,7 @@ timeline
 | 2026-09 | 4 | 1 | 1 | 2 | 1 | · | 1 | · |
 | 2026-10 | 24 | 3 | 2 | 1 | 1 | · | · | · |
 | 2026-11 | 30 | 6 | 5 | 3 | 1 | 2 | · | 1 |
-| 2026-12* | 2 | · | 1 | · | · | · | · | · |
+| 2026-12* | 8 | 1 | 2 | 1 | · | · | 1 | 1 |
 
 （數字＝該月事件中 `framework` 欄含該框架的件數，含「疑似」標記；同一事件可含多個框架。）
 
@@ -363,10 +363,10 @@ timeline
 |---|---|---|---|---|---|---|---|---|
 | 1–4 月 | 5 | 6 | 3 | 0 | 0 | 0 | 4 | 14／25（56%） |
 | 5–8 月 | 2 | 0 | 2 | 1 | 4 | 0 | 4 | 5／19（26%） |
-| 9 月 | 5 | 3 | 0 | 0 | 2 | 0 | 11 | 8／27（30%） |
+| 9 月 | 5 | 3 | 0 | 0 | 2 | 0 | 12 | 8／28（29%） |
 | 10 月 | 3 | 1 | 8 | 9 | 4 | 2 | 13 | 21／52（40%） |
 | 11 月 | 7 | 6 | 5 | 4 | 14 | 4 | 18 | 22／71（31%） |
-| 12 月* | 2 | 0 | 3 | 2 | 2 | 1 | 2 | 7／13（54%） |
+| 12 月* | 9 | 1 | 8 | 4 | 6 | 1 | 10 | 22／48（46%） |
 
 - **東亞先行**：9–10 月，韓國金融機構、日本企業與台灣電商（91APP）接連被點名（[KR-10](https://biz.heraldcorp.com/article/10892496)、[JP-13](https://gmo-cybersecurity.com/blog/20261019/)、[TW-12](https://www.cna.com.tw/news/afe/202610220434.aspx)）；資安署稱境外駭客自 7 月起以 AI 代理工具攻擊政府，近期擴及電商與網路商店，同波攻擊亦衝擊日、韓（[TW-14](https://moda.gov.tw/ACS/press/news/press/21422)）。
 - **受害對象從「個人與輿論」→「政府與工控」→「保有大量個資的企業與供應鏈」→「西方政府機關」**：1–4 月多為民眾與選舉（[TW-05](https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026033105/84201600173026605003.pdf)、[DE-01](https://www.sueddeutsche.de/wirtschaft/unternehmen-betrug-ki-fake-president-allianz-li.3372290)）；8 月起出現政府與工控（[TW-06](https://moda.gov.tw/ACS/press/news/press/20394)、[US-04](https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-231a)）；10–11 月是金融、電商與供應鏈（[KR-05](https://www.fsc.go.kr/no010101/88086)、[US-08](https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/)）；11 月底起 DWP、加拿大、美國聯邦系統（[UK-06](https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services)、[CA-03](https://www.reuters.com/5f374b32b07b/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/)、[US-24](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)）。
@@ -386,8 +386,8 @@ timeline
 
 ## 五、限制
 
-1. **蒐集偏誤（最重要）**：9–11 月是依指示「多挖一點」的深度蒐集期，1–8 月蒐集較淺。1–8 月 44 件、月均 5.5 件，9–11 月 150 件、月均 50.0 件，兩者的差距**不能**直接解讀為攻擊量的真實倍數。〔分析〕但 FBI、NCSC、瑞士 NCSC、Reuters 等獨立來源也都描述 9–11 月事件量激增（[US-24](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)、[UK-05](https://www.ncsc.gov.uk/sites/default/files/2026-12/Familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks.pdf)、[CH-01](https://www.bacs.admin.ch/en/26-ki-agenten-1-en)、[GL-50](https://www.reuters.com/5f374b32b07b/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/)），因此「9–11 月確有明顯浪潮」的方向判斷有獨立支持；惟 Reuters 的調查亦提醒各家統計不一，Rapid7 稱嚴重事件並未同步增加（[GL-50](https://www.reuters.com/5f374b32b07b/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/)）。
-2. **12 月為部分月份**：僅統計至 2026-12-03，13 件不能與整月比較，也不能據此外推全月。
+1. **蒐集偏誤（最重要）**：9–11 月是依指示「多挖一點」的深度蒐集期，1–8 月蒐集較淺。1–8 月 44 件、月均 5.5 件，9–11 月 151 件、月均 50.3 件，兩者的差距**不能**直接解讀為攻擊量的真實倍數。〔分析〕但 FBI、NCSC、瑞士 NCSC、Reuters 等獨立來源也都描述 9–11 月事件量激增（[US-24](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)、[UK-05](https://www.ncsc.gov.uk/sites/default/files/2026-12/Familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks.pdf)、[CH-01](https://www.bacs.admin.ch/en/26-ki-agenten-1-en)、[GL-50](https://www.reuters.com/5f374b32b07b/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/)），因此「9–11 月確有明顯浪潮」的方向判斷有獨立支持；惟 Reuters 的調查亦提醒各家統計不一，Rapid7 稱嚴重事件並未同步增加（[GL-50](https://www.reuters.com/5f374b32b07b/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/)）。
+2. **12 月為部分月份**：僅統計至 2026-12-19，48 件不能與整月比較，也不能據此外推全月。
 3. **公開揭露日 ≠ 事件發生日**：本資料庫以「公開揭露日」分月。許多事件發生早於揭露，例如資安署稱 AI 代理攻擊政府自 7 月起、11/11 才公開（[TW-14](https://moda.gov.tw/ACS/press/news/press/21422)）、FBI 稱 ARTEX 自 8 月起被惡意使用（[US-16](https://www.ic3.gov/CSA/2026/261113.pdf)）、91APP 事件發生於 10/3–10/14 而公告於 10/22（[TW-12](https://www.cna.com.tw/news/afe/202610220434.aspx)）。部分事件僅知月份（如 2026-02 的警察廳報告）。因此月計數反映的是「被看見的時間」，不是「發生的時間」。
 4. **媒體與廠商報告的聚集效應**：單一報告可產生多件事件（例如 OpenAI 2/25 報告、FBI 11/13 FLASH 後的廠商跟進），使當月計數上升；同一攻擊活動被多家廠商重複報導時，資料庫僅在主要事件下併列來源，但仍可能有概念上的重複。
 5. **歸因與 AI 參與程度**：「AI 參與」常來自受害方、廠商或匿名消息的推估；「疑似 ARTEX」標記（`ARTEX?`）與低可信度事件（共 4 件）未經官方證實，統計中仍計入，使用時請看各事件的可信度欄。

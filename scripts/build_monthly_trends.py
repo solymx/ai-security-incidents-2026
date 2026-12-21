@@ -59,7 +59,7 @@ except Exception as e:
 o=[]; w=o.append
 w('# 2026 年逐月 AI 資安事件與 AI 攻擊趨勢演變')
 w('')
-w('[← 回到總覽](README.md)｜資料：[`data/events.csv`](data/events.csv)（%d 件）｜資料截止 %s（最新事件日 %s）｜產生器：[`scripts/build_monthly_trends.py`](scripts/build_monthly_trends.py)'%(N,'2026-12-04',maxd))
+w('[← 回到總覽](README.md)｜資料：[`data/events.csv`](data/events.csv)（%d 件）｜資料截止 %s（最新事件日 %s）｜產生器：[`scripts/build_monthly_trends.py`](scripts/build_monthly_trends.py)'%(N,'2026-12-21',maxd))
 w('')
 w('> 本文所有**件數**都由腳本直接從 `data/events.csv` 計算，並與 README、timeline 一致；**事件敘述**皆附該事件的一手或可信來源連結（`[ID](網址)`）。凡屬推論，一律標示〔分析〕，並盡量以前述計數為依據；其餘為來源明載之事實。只做防禦與研究整理，不含攻擊步驟。')
 w('')

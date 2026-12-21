@@ -233,7 +233,7 @@
 - 高雄市警（TW-17）：38 歲男子「透過 AI 學習」程式撰寫與網路架設，建置自動化攻擊系統竊取 23 萬餘筆個資，於暗網販售台、港、泰個資。
 
 **境外 AI 代理攻擊政府與企業（廠商研究，中可信度）**
-- Vulone（GL-23）：攻擊伺服器 202.61.139[.]15（新加坡 CTG Server）。台灣目標（9/25 批次）：立法院法律系統 CGI 命令注入（以 uid daemon 執行）、法務部所屬機關檔案管理員未授權上傳 webshell、調查局經舊版 CentOS 廠商應用程式、Every8D 經 SMTP RCPT TO 之 Shellshock、華航廠商 JSP shell（其後失去存取）。Every8D 營運商互動資通發文否認遭入侵；未找到台灣政府機關回應。
+- Vulone（GL-23）：攻擊伺服器 202[.]61[.]139[.]15（新加坡 CTG Server）。台灣目標（9/25 批次）：立法院法律系統 CGI 命令注入（以 uid daemon 執行）、法務部所屬機關檔案管理員未授權上傳 webshell、調查局經舊版 CentOS 廠商應用程式、Every8D 經 SMTP RCPT TO 之 Shellshock、華航廠商 JSP shell（其後失去存取）。Every8D 營運商互動資通發文否認遭入侵；未找到台灣政府機關回應。
 - GreyNoise PaperCut（GL-14）：俄語攻擊者以 Codex＋DeepSeek 驅動數百個代理；台灣 12 個組織受害，其中 11 個遭挖掘憑證、10 個遭取得 OS 或網域機密（iThome 引述）。
 
 **選舉與認知作戰**
@@ -363,13 +363,13 @@
 | FBI FLASH-20261113-001（US-16） | IP（24 個） | 38[.]244[.]50[.]120、144[.]172[.]64[.]60、144[.]172[.]64[.]99、144[.]172[.]64[.]128、187[.]15[.]88[.]186、187[.]15[.]90[.]217、187[.]15[.]89[.]186、101[.]53[.]80[.]20、205[.]214[.]59[.]31、124[.]155[.]252[.]63、154[.]201[.]79[.]246、23[.]248[.]249[.]90、23[.]158[.]220[.]98、103[.]248[.]148[.]84、203[.]160[.]133[.]172、209[.]209[.]85[.]38、199[.]19[.]95[.]66、199[.]19[.]95[.]67、199[.]19[.]95[.]68、91[.]92[.]240[.]238、85[.]11[.]168[.]45、178[.]16[.]54[.]129、31[.]77[.]229[.]35、85[.]11[.]167[.]52 | ARTEX 相關基礎設施；完整清單見 [261113.csv](https://www.ic3.gov/CSA/2026/261113.csv) |
 | FBI FLASH-20261113-001 | 網域 | xcai[.]pro | ARTEX 相關 |
 | FBI FLASH-20261113-001 | 對外 API | api.anthropic.com、api.deepseek.com、open.bigmodel.cn、api.x.ai | 合法 LLM API；僅在異常主機出現時具參考價值 |
-| CrowdStrike VAPOR PANDA（GL-26） | 網域／IP | nginxmysql[.]com（45.153.126[.]223）、sqlserver-sqlite[.]com（89.46.234[.]50）、www[.]ddduuuppp[.]com（192.121.47[.]20） | BLOODALCHEMY C2 |
+| CrowdStrike VAPOR PANDA（GL-26） | 網域／IP | nginxmysql[.]com（45[.]153[.]126[.]223）、sqlserver-sqlite[.]com（89[.]46[.]234[.]50）、www[.]ddduuuppp[.]com（192[.]121[.]47[.]20） | BLOODALCHEMY C2 |
 | CrowdStrike VAPOR PANDA | SHA256 | 49fe70419fd19b81ca8d730a6ef7c1ec71b681d60b390761070d42686c7d2068／3fb5a9fb3e2cb1d6208966bd4e55d10282d19c7250d827efa560463d60a12ee4／364251838edfcf5ef1107fa692da3c5bd9a540482449f645992830134bf807ab | 偽裝 svchost.exe 的 GameHook、graphics-hook-filter64.dll、graphics-hook_config.bin |
 | CrowdStrike VAPOR PANDA | 主機跡象 | 含 artx／artex 字串的命令列參數、artx 前綴雲端角色、art18- 管理命令註解、C:\ProgramData\artx5v\ | ARTEX 獵捕建議 |
-| Unit 42 CL-STA-1238（US-14） | IP | 154.44.31[.]4（香港）、82.29.129[.]54 | Cairn 攻擊基礎設施；另有 AUTHORIZATION.md、「AIScan Runner Skills」等檔案跡象 |
-| Vulone（GL-23） | IP | 202.61.139[.]15 | Cairn 調度伺服器（新加坡 CTG Server） |
-| GreyNoise（GL-14） | IP | 45.142.193[.]132 | PaperCut 攻擊來源；CVE-2026-81578、CVE-2026-82078 |
-| Kaspersky（GL-32） | IP／HTTP 標頭 | 185.186.245[.]144、104.234.26[.]163；X-Implant-Token | CyberStrikeAI C2 |
+| Unit 42 CL-STA-1238（US-14） | IP | 154[.]44[.]31[.]4（香港）、82[.]29[.]129[.]54 | Cairn 攻擊基礎設施；另有 AUTHORIZATION.md、「AIScan Runner Skills」等檔案跡象 |
+| Vulone（GL-23） | IP | 202[.]61[.]139[.]15 | Cairn 調度伺服器（新加坡 CTG Server） |
+| GreyNoise（GL-14） | IP | 45[.]142[.]193[.]132 | PaperCut 攻擊來源；CVE-2026-81578、CVE-2026-82078 |
+| Kaspersky（GL-32） | IP／HTTP 標頭 | 185[.]186[.]245[.]144、104[.]234[.]26[.]163；X-Implant-Token | CyberStrikeAI C2 |
 | Malbear Labs（EUX-01） | 漏洞 | CVE-2026-20320（Cisco BroadWorks XSP XXE） | Operation Snowball 初始入侵 |
 
 ## 十一、仍待補強的缺口

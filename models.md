@@ -1,6 +1,6 @@
 # 2026 AI 滲透測試／自主攻擊框架背後用了哪些 AI 模型？
 
-> 🧠 2026-11-24 新增（台北時間）｜[← 回總覽 README](README.md)｜[ARTEX 專題](artex.md)｜資料截止：2026-11-24
+> 🧠 2026-11-24 新增（台北時間）｜[← 回總覽 README](README.md)｜[ARTEX 專題](artex.md)｜資料截止：2026-12-21（第七版補充見文末）
 >
 > **寫作原則（禁止幻覺）**：本文每一句事實都附上出處連結（來源名稱＋發布日期）；引號內是原文短句。查不到來源的模型或版本**一律不寫**，版本號照各來源原文照抄，不同來源寫法不一致時並列。所有連結已在 2026-11-24 逐一以 curl／WebFetch 確認可開啟。本文不含任何攻擊者個資、金鑰或可直接利用的細節；網域以 `[.]` 去武化。
 
@@ -27,7 +27,7 @@
 |---|---|---|---|
 | **ARTEX**（含衍生 AntiFox、Prtseek） | 不內建模型，接 Anthropic、OpenAI 或任何 OpenAI 相容端點（[Censys 2026-11-05](https://censys.com/blog/artex-agentic-asbestos/)、[Zendot 2026-10-03](https://www.zendot.org/en/posts/autumn-27-artex)）；三種請求格式涵蓋「OpenAI, DeepSeek, Qwen, MiniMax, OpenRouter-style resellers and self-hosted models」（[Datadog Security Labs 2026-11-09](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/)） | **DeepSeek v4.1 Flash（主力）**、GLM-5.3、Grok 4.6／4.7（[CrowdStrike 2026-10-07](https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/)、[Zscaler ThreatLabz 2026-10-14](https://www.zscaler.com/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean)、[Zscaler ThreatLabz 2026-10-21](https://www.zscaler.com/blogs/security-research/inside-global-ai-assisted-hacking-campaign)、[Hunt.io 2026-11-04](https://hunt.io/blog/artex-south-korea-bank-infrastructure)）；DeepSeek Flash、Kimi K3.1 Pro、Claude Opus 5.5（觸發護欄後改用中國模型）（[Check Point Research 2026-11-05](https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/)）；DeepSeek＋一個未確認的商用 LLM（[CrowdStrike（VAPOR PANDA） 2026-10](https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/)）；FBI 綜整：Claude、GPT、DeepSeek、GLM、Grok、Kimi（[FBI FLASH-20261113-001 2026-11-13](https://www.ic3.gov/CSA/2026/261113.pdf)） | 總結性報導 DeepSeek、GLM、Grok（[Sophos X-Ops 2026-11](https://www.sophos.com/en-us/blog/artex-attackers-apply-agentic-ai)、[SentinelOne 2026-11-13](https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/)）；AntiFox、Prtseek **未公開模型**（[BleepingComputer（引Arctic Wolf） 2026-11-11](https://www.bleepingcomputer.com/news/security/hackers-use-antifox-ai-agents-in-aws-credential-theft-attacks/)、[聯合新聞社（引S2W） 2026-11-22](https://www.yna.co.kr/view/AKR20261120131200017)） |
 | **Cairn** | Worker 後端只支援「Claude Code, Codex, and Pi」三種 CLI（[GitHub oritera/Cairn 2026-11-24查閱](https://github.com/oritera/Cairn)）；Unit 42 稱「Cairn is model-agnostic」（[Unit 42（CL-STA-1238） 2026-11-12](https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/)） | **GLM 5.2**（13 次行動）、**DeepSeek V4 Flash**（8）、**DeepSeek V4 Pro**（4）（[Unit 42（CL-STA-1238） 2026-11-12](https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/)）；DeepSeek v4.1 Flash（[Gambit Security 2026-09](https://gambit.security/blog-posts/autonomous-ai-agents-online-retailers-25-a-company)、[Vulone 2026-10-19](https://vulone.com/blog/a-china-linked-operator-used-ai-agents-to-attack-governments-across-asia)） | worker 名稱「claudecode_deepseek-v4.1-flash」，但「Neither the researcher nor Reuters confirmed the models」（[The Hacker News（引NorForge／路透） 2026-10](https://thehackernews.com/2026/10/hackers-use-autonomous-ai-agents-to.html)）〔低〕 |
-| **Strix** | 預設範例 `vercel_ai_gateway/zai/glm-5.3`；推薦 GLM-5.3、DeepSeek V4.1 Flash、GPT-6.1 Sol、Claude Opus 5.5、Gemini 4 Argon、DeepSeek V4 Pro、Kimi K3.1 Pro（[GitHub usestrix/strix 2026-11-24查閱](https://github.com/usestrix/strix)） | 經 OpenRouter 先用 **GLM 5.2**、後換 **DeepSeek v4 Pro**（[Gambit Security 2026-09](https://gambit.security/blog-posts/autonomous-ai-agents-online-retailers-25-a-company)） | — |
+| **Strix** | 預設範例 `vercel_ai_gateway/zai/glm-5.3`；推薦 GLM-5.3、DeepSeek V4.1 Flash、GPT-6.1 Sol、Claude Opus 5.5、Gemini 4 Argon、DeepSeek V4 Pro、Kimi K3.1 Pro（[GitHub usestrix/strix 2026-11-24查閱](https://github.com/usestrix/strix)） | 經 OpenRouter 先用 **GLM 5.2**、後換 **DeepSeek v4 Pro**（[Gambit Security 2026-09](https://gambit.security/blog-posts/autonomous-ai-agents-online-retailers-25-a-company)）；日本 NemesIIS 案攻擊源伺服器上的 Strix 使用 **DeepSeek V4 Pro**（[JPCERT/CC 2026-12-14](https://blogs.jpcert.or.jp/ja/2026/12/ai_using_nemesiis.html)，JP-24） | — |
 | **Hermes Agent**（Nous Research） | 「Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint」（[GitHub NousResearch/hermes-agent 2026-11-24查閱](https://github.com/NousResearch/hermes-agent)） | **DeepSeek**（[Unit 42（knaithe） 2026-07-30](https://unit42.paloaltonetworks.com/autonomous-ai-cyber-attack-campaign/)）；**DeepSeek V4**（[Unit 42（BUGSTER） 2026-10-21](https://unit42.paloaltonetworks.com/ai-assisted-cybercrime-analysis/)）；**DeepSeek-V4-Flash**（台灣政府案，[CSO Online（引Dream） 2026-08-13](https://www.csoonline.com/article/4209210/ai-agents-wage-near-autonomous-cyberattack-on-asian-government-networks.html)）；Claude opus-4.6（[Gambit Security 2026-09](https://gambit.security/blog-posts/autonomous-ai-agents-online-retailers-25-a-company)）；去對齊（abliterated）DeepSeek-V4「DS4」、Qwen 3.5 122B、去對齊 GLM、DeepSeek-R1 70B、Gemma（[Acronis TRU（BOSSAI） 2026-11-04](https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/)） | — |
 | **OpenClaw** | 「Models and agent harnesses (Claude, Codex, local models) are plugins you can swap」（[GitHub openclaw/openclaw 2026-11-24查閱](https://github.com/openclaw/openclaw)） | **MiniMax、DeepSeek** 輪替（[CounterCraft 2026-11-12](https://www.countercraftsec.com/blog/openclaw-malware-ai-agent-attack/)）；商用 **MiniMax M3**（但拒絕攻擊）（[Acronis TRU（BOSSAI） 2026-11-04](https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/)）；DeepSeek-V4-Flash（與 Hermes 同框架組合，[CSO Online（引Dream） 2026-08-13](https://www.csoonline.com/article/4209210/ai-agents-wage-near-autonomous-cyberattack-on-asian-government-networks.html)） | — |
 | **CyberStrikeAI** | OpenAI 相容設定，範例 `gpt-4o`、`deepseek-chat`、`qwen3-max`（[GitHub CyberStrikeAI 2026-11-24查閱](https://github.com/Ed1s0nZ/CyberStrikeAI)）；「connects commercial and open-weight LLMs」（[Google GTIG AI Threat Tracker 2026-11-16](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold)） | **未公開**：卡巴斯基未點名模型（[Kaspersky Securelist 2026-11-02](https://securelist.com/cyberstrikeai-attacks/)）；趨勢科技明言「実際に使われたAIモデルが何なのか…未確定」（[趨勢科技 2026-10-23](https://www.trendmicro.com/ja_jp/jp-security/26/j/expertview-20261023-01.html)） | BOSSAI 網格中的攻擊代理之一，模型未個別說明（[Acronis TRU（BOSSAI） 2026-11-04](https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/)） |
@@ -74,6 +74,7 @@
 
 - **(a)**：README 範例 `STRIX_LLM="vercel_ai_gateway/zai/glm-5.3"`；推薦模型清單：Z.ai GLM-5.3、DeepSeek V4.1 Flash、OpenAI GPT-6.1 Sol、Anthropic Claude Opus 5.5、Google Gemini 4 Argon、DeepSeek V4 Pro、Moonshot Kimi K3.1 Pro；也支援 Vertex、Bedrock、Azure 與本機模型（[GitHub usestrix/strix 2026-11-24查閱](https://github.com/usestrix/strix)）〔高〕
 - **(b)** Gambit（US-06）：「Strix ran through OpenRouter on GLM 5.2 and later on DeepSeek v4 Pro」，4 週 OpenRouter 花費 7,005.71 美元（[Gambit Security 2026-09](https://gambit.security/blog-posts/autonomous-ai-agents-online-retailers-25-a-company)；另見 [The Register 2026-09-25](https://www.theregister.com/security/2026/09/25/crook-used-three-open-source-agents-to-break-into-a-fortune-500-hospitality-company-a-major-us-airline-and-25-other-orgs/5299012)）〔高〕
+- **(b)** JPCERT/CC（JP-24，2026-12-14）：攻擊日本組織的 AI 代理框架為 Strix，所用 LLM 為 **DeepSeek V4 Pro**；攻擊源伺服器另有約 1 萬台日本 IIS 目標清單（[JPCERT/CC 2026-12-14](https://blogs.jpcert.or.jp/ja/2026/12/ai_using_nemesiis.html)）〔高〕
 
 ### 4. Hermes Agent（Nous Research）
 
@@ -118,11 +119,11 @@
 1. 只計 **(b) 實戰觀測**的「行動」（另含 1 筆標〔中〕的媒體研究），**不計**框架官方支援清單、不計 FBI／Sophos／SentinelOne 這類綜整報告（避免重複計算）。
 2. **同一行動被多家廠商報導只算一次**（例如韓國金融案 CrowdStrike、Zscaler、Hunt.io、Recorded Future 寫的是同一批攻擊者）。
 3. 「主力」＝來源寫明實際拿來跑攻擊（primary、backend、reasoning engine、ran on…）；「出現」＝另含只是設定、試用、提及、或被拿來用但**拒絕**攻擊的情況。
-4. 模型以「家族」計，版本照來源原文列在右欄。共 14 筆行動，清單見下表。
+4. 模型以「家族」計，版本照來源原文列在右欄。共 15 筆行動，清單見下表。
 
 | 排名 | 模型家族（廠商） | 主力使用（行動數） | 出現（含設定／試用／拒絕） | 來源中出現的版本 |
 |---|---|---|---|---|
-| 1 | **DeepSeek**（DeepSeek（中國）） | 11 | 11 | v4.1 Flash（最多）、V4 Flash、V4 Pro、V4、V4-Flash、去對齊 V4「DS4」、R1 70B |
+| 1 | **DeepSeek**（DeepSeek（中國）） | 12 | 12 | v4.1 Flash（最多）、V4 Flash、V4 Pro、V4、V4-Flash、去對齊 V4「DS4」、R1 70B |
 | 2 | **Claude**（Anthropic（美國）） | 4 | 8 | opus-4.6、Opus 4.7／4.8、Opus 5、Opus 5.5（觸發護欄） |
 | 2 | **GLM**（智譜 Zhipu AI／Z.ai（中國）） | 4 | 7 | GLM-5.3（ARTEX）、GLM 5.2（Cairn、Strix）、GLM-5（knaithe 設定）、去對齊 GLM |
 | 4 | **Grok**（xAI（美國）） | 2 | 3 | 4.6／4.7（ARTEX，來源寫法不一） |
@@ -150,9 +151,10 @@
 | PentAGI GTG-50020／50029（Anthropic） | Claude | — | [Anthropic 威脅報告 2026-09](https://www.anthropic.com/threat-intelligence-report-september-2026) |
 | OpenClaw 寄生獸（CounterCraft） | MiniMax、DeepSeek | — | [CounterCraft 2026-11-12](https://www.countercraftsec.com/blog/openclaw-malware-ai-agent-attack/) |
 | HexStrike 旅宿業（Cybernews，〔中〕） | Claude | — | [Cybernews 2026-06-23](https://cybernews.com/security/claude-ai-exploited-breach-hotel-booking-platforms/) |
+| Strix 日本 NemesIIS（JPCERT/CC，JP-24） | DeepSeek | — | [JPCERT/CC 2026-12-14](https://blogs.jpcert.or.jp/ja/2026/12/ai_using_nemesiis.html) |
 
 **重點**
-- **DeepSeek 是壓倒性第一**：14 筆行動中有 11 筆以 DeepSeek 為主力，橫跨 ARTEX、Cairn、Strix、Hermes、OpenClaw；FBI 也獨立得出「DeepSeek Flash family models dominating usage」（[FBI FLASH-20261113-001 2026-11-13](https://www.ic3.gov/CSA/2026/261113.pdf)）。
+- **DeepSeek 是壓倒性第一**：15 筆行動中有 12 筆以 DeepSeek 為主力，橫跨 ARTEX、Cairn、Strix、Hermes、OpenClaw；FBI 也獨立得出「DeepSeek Flash family models dominating usage」（[FBI FLASH-20261113-001 2026-11-13](https://www.ic3.gov/CSA/2026/261113.pdf)）。
 - **GLM（智譜）與 Claude 並列第二（各 4 筆主力）**：GLM 在 ARTEX 是輔助（GLM-5.3），在 Cairn 是主力（GLM 5.2 跑了 25 次行動中的 13 次，[Unit 42（CL-STA-1238） 2026-11-12](https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/)）。Claude 的 4 筆中有 1 筆是〔中〕級媒體研究（HexStrike），主要集中在 PentAGI 系（CARLIY0S、Anthropic 自家報告）與 Gambit 的 Hermes；而且多次出現「被拒後換舊版或換中國模型」的紀錄（見第四節）。
 - 同票時依「出現」次數排序；排名用同分同名次。
 - 官方支援清單（a 級）幾乎每個框架都同時列出美國與中國模型；實戰選擇明顯偏向中國模型，這是「可以接」與「實際接」的差距。
@@ -215,3 +217,15 @@
 
 ---
 本文所有引文均為原文短句，僅供研究與防禦參考。來源可開啟狀態見 [`sources.md`](sources.md)。
+
+## 第七版補充（2026-12-21）
+
+- **JP-24**：JPCERT/CC 確認日本 NemesIIS 案使用 Strix，LLM 為 DeepSeek V4 Pro。這是 Strix 實戰觀測的第二筆（第一筆為 Gambit／US-06 的 GLM 5.2 → DeepSeek v4 Pro）。已納入上方排行，主力排行改為 15 筆行動。
+- **JP-22**：JPCERT/CC 指出外洩雲端憑證被用來呼叫 LLM 服務（含 Amazon Bedrock，來源未指明型號），並有 EC2 遭入侵後被當作跳板執行 Claude Code 攻擊第三方。此筆列入 `models` 欄，但不納入上方「攻擊框架主力模型」排行：Bedrock 未指明型號，且「使用 Claude Code」不等於使用 Claude 模型。
+- **RU-03**：Anthropic、OpenAI 與 Meta 揭露的招募詐欺使用 Claude（含 Claude Code）、ChatGPT／Codex；Ars Technica 轉述另見 Grok、Gemma、Qwen、Cursor，未逐一查證。屬認知作戰／招募，不是滲透框架行動，故不納入主力排行。
+- **GL-61**：OpenAI 揭露模型蒸餾行動，目標是 OpenAI 模型的受保護推理（來源未指明型號）；核心群集歸因與月之暗面（Moonshot AI）相關人士。屬模型本身遭濫用，不納入攻擊框架排行。
+- **GL-57**：被竊的是 Claude Code、Codex、Antigravity 與 Gemini CLI 登入憑證，不是攻擊者使用的模型，故 `models` 欄留空。
+- **TW-26**：資安院公布的是防禦端資安 AI 模型（Anthropic、OpenAI、Google、微軟；型號未公布），不屬攻擊框架背後模型，`models` 欄留空。
+
+`models` 欄目前以 `data/events.csv` 為準（僅來源明載才填寫）。
+
