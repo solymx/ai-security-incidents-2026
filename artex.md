@@ -162,7 +162,7 @@
 - **2026-11-19**｜歐盟｜[EU-03](countries/eu/README.md)｜歐盟執委會證實遭「AI工具」網攻：10/22偵測、10/26確認，人事系統Sysper與醫療報銷等應用下線多日
 - **2026-11-22**｜韓國｜[KR-14](countries/south-korea/README.md)｜🧨 S2W：攻擊者「KimJEN」入侵國內約20所大學研究行政／會計系統，外洩檔案留有ARTEX及其衍生工具Prtseek痕跡
 
-補充關鍵時點（出自上列報告）：2026-07-26 首次提交 → 8 月起惡意使用（FBI；Zscaler 所見提示紀錄始於 8/4 UTC）→ 8/18 跳板 38.244.50[.]120 已暴露（Censys）→ 9/3 百度賽事奪冠 → 9/21 DIVD 遭入侵 → 9/27–10/1 韓國銀行攻擊高峰（金融保安院）→ 10/3 91APP 遭入侵 → 10/7 CrowdStrike 揭露 → 10/8 轉閉源 → 10/15–16 ConnectWise 下游 162 個租戶遭未授權登入（Huntress） → 10/22 歐盟執委會偵測入侵 → 11/1–2 Barracuda 44 小時入侵 → 11/12 起韓國大學遭攻擊（KimJEN 自稱）→ 11/13 FBI FLASH、AWS、SentinelOne 報告 → 11/19 歐盟執委會證實。
+補充關鍵時點（出自上列報告）：2026-07-26 首次提交 → 8 月起惡意使用（FBI；Zscaler 所見提示紀錄始於 8/4 UTC）→ 8/18 跳板 38[.]244[.]50[.]120 已暴露（Censys）→ 9/3 百度賽事奪冠 → 9/21 DIVD 遭入侵 → 9/27–10/1 韓國銀行攻擊高峰（金融保安院）→ 10/3 91APP 遭入侵 → 10/7 CrowdStrike 揭露 → 10/8 轉閉源 → 10/15–16 ConnectWise 下游 162 個租戶遭未授權登入（Huntress） → 10/22 歐盟執委會偵測入侵 → 11/1–2 Barracuda 44 小時入侵 → 11/12 起韓國大學遭攻擊（KimJEN 自稱）→ 11/13 FBI FLASH、AWS、SentinelOne 報告 → 11/19 歐盟執委會證實。
 
 ## 五、受害國家與產業統計（由第三節「具體攻擊／入侵／分析」34 件計算）
 
@@ -239,19 +239,19 @@
 
 | 來源 | 類型 | 指標 | ID |
 |---|---|---|---|
-| Microsoft（Storm-3358） | WISP C2 | `199.19.95[.]66`、`199.19.95[.]67`、`199.19.95[.]68` | GL-38 |
-| Microsoft（Storm-3358） | ARTEX 伺服器 | `91.92.240[.]238`、`85.11.168[.]45`、`178.16.54[.]129`、`31.77.229[.]35` | GL-38 |
-| Microsoft（Storm-3358） | C2 | `85.11.167[.]52` | GL-38 |
-| Microsoft／Wiz（Storm-0940） | IP | `144.172.64[.]60`、`144.172.64[.]99`、`144.172.64[.]128`；Wiz 另列 `104.194.150[.]21`、`167.88.172[.]97` | US-08、US-17 |
-| Zscaler／Hunt.io（韓國金融攻擊） | 跳板／工作伺服器 | `38.244.50[.]120`（跳板）、`23.248.226[.]250`–`254`（工作伺服器，香港）、`154.201.79[.]246:443`（代理池 API）、`205.214.59[.]31:443`、`161.8.161[.]140:11005`（上游 SOCKS） | GL-35、KR-13 |
-| JPCERT/CC 事例E（10/23 更新） | 攻擊來源 IP | `31.59.92[.]155`、`31.56.206[.]187`、`38.244.50[.]120`、`46.8.227[.]73`、`64.44.24[.]195`、`94.183.184[.]98`、`94.183.184[.]254`、`95.182.99[.]112`、`176.65.144[.]71` | JP-06 |
-| Datadog／SentinelOne | ARTEX 活動 IP | `169.128.55[.]214`、`154.64.252[.]77`、`154.36.136[.]197`、`154.36.136[.]23`、`102.216.154[.]102`、`82.158.88[.]233`、`88.229.22[.]232`、`103.54.154[.]40`、`103.54.154[.]32`、`45.145.228[.]25` | GL-39、GL-42 |
-| SentinelOne | 開放目錄 | `118.107.47[.]11`、`212.129.221[.]26`、`149.88.85[.]20`、`23.248.226[.]250`、`156.251.11[.]39`、`130.94.31[.]86`、`202.95.14[.]60` | GL-42 |
+| Microsoft（Storm-3358） | WISP C2 | `199[.]19[.]95[.]66`、`199[.]19[.]95[.]67`、`199[.]19[.]95[.]68` | GL-38 |
+| Microsoft（Storm-3358） | ARTEX 伺服器 | `91[.]92[.]240[.]238`、`85[.]11[.]168[.]45`、`178[.]16[.]54[.]129`、`31[.]77[.]229[.]35` | GL-38 |
+| Microsoft（Storm-3358） | C2 | `85[.]11[.]167[.]52` | GL-38 |
+| Microsoft／Wiz（Storm-0940） | IP | `144[.]172[.]64[.]60`、`144[.]172[.]64[.]99`、`144[.]172[.]64[.]128`；Wiz 另列 `104[.]194[.]150[.]21`、`167[.]88[.]172[.]97` | US-08、US-17 |
+| Zscaler／Hunt.io（韓國金融攻擊） | 跳板／工作伺服器 | `38[.]244[.]50[.]120`（跳板）、`23[.]248[.]226[.]250`–`254`（工作伺服器，香港）、`154[.]201[.]79[.]246:443`（代理池 API）、`205[.]214[.]59[.]31:443`、`161[.]8[.]161[.]140:11005`（上游 SOCKS） | GL-35、KR-13 |
+| JPCERT/CC 事例E（10/23 更新） | 攻擊來源 IP | `31[.]59[.]92[.]155`、`31[.]56[.]206[.]187`、`38[.]244[.]50[.]120`、`46[.]8[.]227[.]73`、`64[.]44[.]24[.]195`、`94[.]183[.]184[.]98`、`94[.]183[.]184[.]254`、`95[.]182[.]99[.]112`、`176[.]65[.]144[.]71` | JP-06 |
+| Datadog／SentinelOne | ARTEX 活動 IP | `169[.]128[.]55[.]214`、`154[.]64[.]252[.]77`、`154[.]36[.]136[.]197`、`154[.]36[.]136[.]23`、`102[.]216[.]154[.]102`、`82[.]158[.]88[.]233`、`88[.]229[.]22[.]232`、`103[.]54[.]154[.]40`、`103[.]54[.]154[.]32`、`45[.]145[.]228[.]25` | GL-39、GL-42 |
+| SentinelOne | 開放目錄 | `118[.]107[.]47[.]11`、`212[.]129[.]221[.]26`、`149[.]88[.]85[.]20`、`23[.]248[.]226[.]250`、`156[.]251[.]11[.]39`、`130[.]94[.]31[.]86`、`202[.]95[.]14[.]60` | GL-42 |
 | SentinelOne | 網域 | `fofoapi[.]com`、`u6ud2s.dnslog[.]cn` | GL-42 |
-| WorkOS | IP | `154.64.252[.]77`、`183.1.65[.]106`、`95.169.20[.]166`、`203.190.1[.]60`；IPv6 `240e:3b2:1959:e4b0:b282:e2ff:fe48:d1ca`、`240e:3b2:195a:8b20:b282:e2ff:fe48:d1ca` | US-19 |
+| WorkOS | IP | `154[.]64[.]252[.]77`、`183[.]1[.]65[.]106`、`95[.]169[.]20[.]166`、`203[.]190[.]1[.]60`；IPv6 `240e:3b2:1959:e4b0:b282:e2ff:fe48:d1ca`、`240e:3b2:195a:8b20:b282:e2ff:fe48:d1ca` | US-19 |
 | WorkOS | JA4 | `t13d3013h1_1d37bd780c83_8537cf56674e`、`t13d3013h2_1d37bd780c83_8537cf56674e`、`t13d3014h1_1d37bd780c83_5ae85263eb3b` | US-19 |
-| Amazon（MadPot，行動1） | IP | `104.28.225[.]223`、`31.22.91[.]156`、`150.136.38[.]110`、`128.242.115[.]131`、`216.176.239[.]231` | GL-41 |
-| Amazon（MadPot，行動2） | IP | `212.107.28[.]51`、`103.142.140[.]158`、`104.28.251[.]98`、`104.28.251[.]99`、`104.28.219[.]97`、`125.103.213[.]41` | GL-41 |
+| Amazon（MadPot，行動1） | IP | `104[.]28[.]225[.]223`、`31[.]22[.]91[.]156`、`150[.]136[.]38[.]110`、`128[.]242[.]115[.]131`、`216[.]176[.]239[.]231` | GL-41 |
+| Amazon（MadPot，行動2） | IP | `212[.]107[.]28[.]51`、`103[.]142[.]140[.]158`、`104[.]28[.]251[.]98`、`104[.]28[.]251[.]99`、`104[.]28[.]219[.]97`、`125[.]103[.]213[.]41` | GL-41 |
 | CrowdStrike（VAPOR PANDA） | C2 網域 | `nginxmysql[.]com`、`sqlserver-sqlite[.]com`、`www[.]ddduuuppp[.]com` | GL-26 |
 
 ### User-Agent、映像檔與主機標記
@@ -307,7 +307,7 @@
 4. **日本規模不一**：GMO 稱單一來源約 20 家、日經稱 6 台伺服器鎖定約 80 家（付費牆未能全文核對）；個別企業（佐川、Capcom 等）未確認 AI 關聯。
 5. **韓國數字口徑**：金融委 37 家 40 起、約 47.3 萬筆為所有駭侵通報，非全為 ARTEX；FBI 稱韓國金融約 6.7 萬人個資外洩，與金融保安院「不到 2.6 萬人」（10/3 時點）不同。
 6. **歐盟執委會**：發言人僅證實「AI 工具」，ARTEX 之說出自 Politico 等媒體與 CERT-EU 背景說明。
-7. **研究用代理失控**：WorkOS 事件的 IP（154.64.252[.]77）同時出現在 Datadog／SentinelOne 的 ARTEX IOC 清單，該 IP 是否代表同一研究者或共用代理基礎設施，尚待釐清。
+7. **研究用代理失控**：WorkOS 事件的 IP（154[.]64[.]252[.]77）同時出現在 Datadog／SentinelOne 的 ARTEX IOC 清單，該 IP 是否代表同一研究者或共用代理基礎設施，尚待釐清。
 8. **衍生版本追蹤**：ARTEX PRO、ARTEX v2、Prtseek、ScopeWeaver 等分支的功能差異與維護者尚無完整公開分析。
 9. **未搜得**：香港 HKCERT、新加坡 CSA、澳洲 ASD 針對 ARTEX 的專門通報；TeamT5 僅見於媒體引述、NICT 僅見於二手報導，未找到原始報告。
 10. **時效**：韓國大學案（KR-14）為 11/22 最新報導，僅單一廠商分析，後續官方調查結果待追蹤。
@@ -322,7 +322,7 @@
 | ID | 日期 | 國家 | 事件 | 框架標記 | 可信度 | 來源 |
 |---|---|---|---|---|---|---|
 | UK-05 | 2026-11-24 | 英國 | 英國NCSC部落格〈熟悉的弱點、更快的利用〉：自9月起AI輔助攻擊明顯上升，ARTEX「幾乎成為此類活動的代名詞」 | `ARTEX` | 🟢高 | [ncsc.gov.uk](https://www.ncsc.gov.uk/sites/default/files/2026-12/Familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks.pdf) |
-| US-21 | 2026-11-24 | 美國 | CIA與ODNI（NGA亦傳受波及）用於分析公開資訊的非機密系統遭入侵，知情人士稱疑用ARTEX協助；國防部網路防禦司令部（DCDC）亦傳遭低衝擊入侵 | `ARTEX?` | 🟡中 | [nextgov.com](https://www.nextgov.com/cybersecurity/2026/11/cia-odni-unclassified-intelligence-system-hacked/417438/)<br>[fortune.com](https://fortune.com/2026/11/28/cyberattacks-air-force-cloud-one-cia-director-national-intelligence-dni-nga-black-october-hackers/) |
+| US-21 | 2026-11-24 | 美國 | CIA與ODNI（NGA亦傳受波及）用於分析公開資訊的非機密系統遭入侵，知情人士稱疑用ARTEX協助；國防部網路防禦司令部（DCDC）亦傳遭低衝擊入侵。🔄 12/4 後續：NCIC 與農業部網路亦疑遭波及，仍屬疑似 | `ARTEX?` | 🟡中 | [nextgov.com](https://www.nextgov.com/cybersecurity/2026/11/cia-odni-unclassified-intelligence-system-hacked/417438/)<br>[fortune.com](https://fortune.com/2026/11/28/cyberattacks-air-force-cloud-one-cia-director-national-intelligence-dni-nga-black-october-hackers/) |
 | DE-05 | 2026-11-26 | 德國 | 德國BSI新聞稿〈攻擊型代理式AI加劇威脅情勢〉：ARTEX、Cairn、PentAGI可用開放權重模型將攻擊大幅自動化 | `ARTEX;Cairn;PentAGI` | 🟢高 | [bsi.bund.de](https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261126_agentische-KI.html) |
 | US-22 | 2026-11-27 | 美國 | College Board（SAT／AP主辦單位）遭未授權存取：帳號建立與CSS Profile助學金申請系統受影響，機構稱「有ARTEX特徵」 | `ARTEX?` | 🟢高 | [newsroom.collegeboard.org](https://newsroom.collegeboard.org/securityupdate)<br>[npr.org](https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts) |
 | US-23 | 2026-11-30 | 美國 | FBI啟動為期90天的「Countershift」全國網路防禦與韌性行動，因應ARTEX類AI滲透框架使攻擊提速 | `ARTEX;CyberStrikeAI;Cairn` | 🟢高 | [aha.org](https://www.aha.org/system/files/media/file/2026/12/fbi-countershift-national-cyber-defence%20and%20resillience-campaign-12-2-2026.pdf)<br>[infosecurity-magazine.com](https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/)<br>[cyberscoop.com](https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/) |
@@ -331,3 +331,24 @@
 | AU-04 | 2026-12-03 | 澳洲 | 澳洲ASD／ACSC指引〈AI輔助攻擊性安全工具的近期經驗〉：國家級與財務動機行為者以AI工具加速並擴大對澳洲目標的入侵 | `ARTEX` | 🟢高 | [cyber.gov.au](https://www.cyber.gov.au/advisory/recent-experiences-of-ai-enabled-offensive-security-tools) |
 
 > 以上共 8 件。另請注意 GL-51：ARTEX 自身存在遭目標網站提示注入而 RCE 的漏洞（0.7.1 修補），對防禦方的意義是「攻擊者的操作環境也可能被反向取得資料」，但各團隊皆為實驗室測試，並未證實任何實戰反制案例。
+
+## 第七版補充（2026-12-21）：12/4～12/21 的 ARTEX 相關新事件
+
+本專題主體（上方各表）仍保留先前版本的事件列；以下補列第七版新增、與 ARTEX 或同波代理式攻擊相關者。以目前 `data/events.csv` 重算：`framework` 含確認 `ARTEX` 者 **55 件**，含疑似 `ARTEX?` 者 **11 件**。`ARTEX?`＝疑似、未經官方或鑑識證實。
+
+| ID | 日期 | 國家 | 事件 | 框架標記 | 可信度 | 來源 |
+|---|---|---|---|---|---|---|
+| US-27 | 2026-12-05 | 美國 | FBI發布PSA〈網路行為者以「超級智慧」自動化攻擊美國政府與民間〉：自10月起ARTEX等AI攻擊框架鎖定政府與執法等關基部門，附更新IoC與TTP | `ARTEX` | 🟢高 | [ic3.gov](https://www.ic3.gov/PSA/2026/PSA261205)<br>[bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/)<br>[thehackernews.com](https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html) |
+| MY-01 | 2026-12-10 | 馬來西亞 | 馬來西亞MyCERT公告MA-1517.122026：代理式AI攻擊框架（ARTEX、CyberStrikeAI、Cairn、PentAGI、HexStrike）正利用對外服務弱點，提出偵測與圍堵指引 | `ARTEX、CyberStrikeAI、Cairn、PentAGI、HexStrike` | 🟢高 | [mycert.org.my](https://mycert.org.my/portal/advisory?id=MA-1517.122026) |
+| US-28 | 2026-12-11 | 美國 | Infrawatch：說中文的行為者疑用ARTEX在不到13小時內於81台美國政府伺服器植入Webshell（NemesIIS漏洞），含七個聯邦機關、三個聯邦法院、十個州機關與45個市政機關；SOCRadar／路透稱逾90個組織、NASA與能源部名列其中 | `ARTEX` | 🟢高 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis)<br>[securityweek.com](https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/)<br>[theregister.com](https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528) |
+| TW-27 | 2026-12-13 | 台灣 | 數發部長林宜敬：微軟12/8公布ASP.NET／IIS重大漏洞（NemesIIS，CVE-2026-142748）後48小時內，台灣至少60個政府網站遭ARTEX等代理式AI工具攻擊 | `ARTEX` | 🟢高 | [ai.ltn.com.tw](https://ai.ltn.com.tw/article/breakingnews/5671744)<br>[moda.gov.tw](https://moda.gov.tw/ACS/press/news/press/21778) |
+| TW-28 | 2026-12-14 | 台灣 | CyCraft：NemesIIS攻擊碼公開約1小時內即被整合進ARTEX AI代理，21小時內影響台灣37家客戶、122台主機 | `ARTEX` | 🟡中 | [mainichi.jp](https://mainichi.jp/articles/20261214/pr2/00m/020/164000c) |
+| DE-06 | 2026-12-14 | 德國 | 微軟：疑用ARTEX衍生版AOF入侵DEUTZ SerDia診斷軟體更新管道，1小時43分鐘內推送7版憑證竊取腳本，波及數百家企業逾千台裝置 | `ARTEX?` | 🟡中 | [microsoft.com](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/)<br>[bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/)<br>[ithome.com.tw](https://www.ithome.com.tw/news/181346) |
+| US-29 | 2026-12-16 | 美國 | 美國司法部證實舊版緊急警報系統遭入侵：駭客利用NemesIIS漏洞，Gambit稱為AI驅動的攻擊浪潮之一，聯邦執法人員電話與簡訊資料遭竊 | `（framework 未標 ARTEX；AI／ARTEX 關聯未證實）` | 🟡中 | [cnbc.com](https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html)<br>[cybersecuritydive.com](https://www.cybersecuritydive.com/news/justice-department-cyberattack-emergency-alert-system-nemesiis/886163/) |
+
+- **US-21（既有，🔄）**：2026-12-04 紐約時報報導、亞洲經濟 12/5 轉述，FBI NCIC 與美國農業部網路亦疑遭波及，駭客疑似濫用 ARTEX；仍維持 `ARTEX?`，具體受害規模未確認。
+- **JP-24（非 ARTEX）**：JPCERT/CC 12/14 報告同波 NemesIIS 攻擊日本組織，攻擊源伺服器上的框架是 **Strix**（LLM 為 DeepSeek V4 Pro），不是 ARTEX。同波另見 TW-27、TW-28、US-28。
+- **US-29**：司法部證實舊版緊急警報系統遭 NemesIIS 入侵；Gambit 稱為 AI 驅動浪潮之一，但 DOJ 未證實使用 ARTEX，故 `framework` 留空、可信度中。
+- **DE-06**：微軟稱可能為 ARTEX 衍生版，同時強調命名與反覆修訂不足以證明代理框架主導，故標 `ARTEX?`。
+- **MY-01**：MyCERT 公告將 ARTEX、CyberStrikeAI、Cairn、PentAGI、HexStrike 並列為正被濫用於對外服務弱點的代理式框架。
+

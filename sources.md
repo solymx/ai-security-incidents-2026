@@ -2,7 +2,7 @@
 
 [← 回到總覽](README.md)
 
-所有連結均於 2026-11-21／22（台北時間）以 curl 自動檢查。標記說明：✅ 可正常開啟（HTTP 200）；⚠️ 自本研究環境無法連線（逾時／阻擋境外連線），但連結出自官方網站或搜尋結果，請自行點開確認。 第五版（2026-12-04）新增之連結於 2026-12-04（台北時間）以相同方式檢查。 第六版（2026-12-04）新增之連結亦於同日以相同方式檢查。
+所有連結均於 2026-11-21／22（台北時間）以 curl 自動檢查。標記說明：✅ 可正常開啟（HTTP 200）；⚠️ 自本研究環境無法連線（逾時／阻擋境外連線），但連結出自官方網站或搜尋結果，請自行點開確認。 第五版（2026-12-04）新增之連結於 2026-12-04（台北時間）以相同方式檢查。 第六版（2026-12-04）新增之連結亦於同日以相同方式檢查。 第七版（2026-12-21）新增之連結於 2026-12-21（台北時間）以 curl 檢查：HTTP 200 標 ✅；curl 回 403 但已以瀏覽器／擷取確認可讀者標 ⚠️（ai.ltn.com.tw、news.ltn.com.tw、mycert.org.my、cybersecuritydive.com），並非 404。
 
 ## 台灣
 
@@ -92,6 +92,27 @@
 - **TW-24** 行政院：鄭副院長11/19召集各部會資安長，指示以AI工具「以AI對抗AI」自我體檢；數發部已取得多家國際大廠AI檢測工具
   - ✅ <https://www.ey.gov.tw/Page/9277F759E41CCD91/98acc7e5-743a-4756-9bca-c1a1e669b2c7>
 
+- **TW-25** 金管會因應AI加速駭客攻擊：資安列2027年度金檢重點、非約定轉帳簡訊OTP明年Q1底前逐步退場，並評估導入AI代理漏洞檢測工具
+  - ✅ <https://news.cnyes.com/news/id/6683014>
+- **TW-26** 資安院揭露政府以四大前沿AI資安模型做AI漏洞挖掘：64次實測共發現2,174個漏洞（290嚴重、1,884高風險），並預告2027/1起全面推動政府與關基原始碼漏洞挖掘
+  - ✅ <https://www.ithome.com.tw/news/181277>
+  - ⚠️ <https://ai.ltn.com.tw/article/breakingnews/5671744> （curl 403，已以瀏覽／擷取確認可讀）
+  - ✅ <https://www.ctee.com.tw/news/20261214700048-439901>
+- **TW-27** 數發部長林宜敬：微軟12/8公布ASP.NET／IIS重大漏洞（NemesIIS，CVE-2026-142748）後48小時內，台灣至少60個政府網站遭ARTEX等代理式AI工具攻擊
+  - ⚠️ <https://ai.ltn.com.tw/article/breakingnews/5671744> （curl 403，已以瀏覽／擷取確認可讀）
+  - ✅ <https://moda.gov.tw/ACS/press/news/press/21778>
+- **TW-28** CyCraft：NemesIIS攻擊碼公開約1小時內即被整合進ARTEX AI代理，21小時內影響台灣37家客戶、122台主機
+  - ✅ <https://mainichi.jp/articles/20261214/pr2/00m/020/164000c>
+- **TW-29** 國安官員：九合一選舉中共「精準介選」規模歷來最大，AI協助批量產製假帳號與擬真影音並依受眾分群投放；國安局長12/16在立法院補充
+  - ✅ <https://www.rti.org.tw/news?uid=3&pid=1057318>
+  - ⚠️ <https://news.ltn.com.tw/news/politics/breakingnews/5674086> （curl 403，已以瀏覽／擷取確認可讀）
+- **TW-30** 資安署訂定《各機關基於風險導向之弱點處置期限評估指引》：因應AI加速攻擊，高風險弱點最晚3天內處置
+  - ✅ <https://money.udn.com/money/story/7307/9947728>
+- **TW-31** 宜蘭3名縣議員遭以AI深偽情色照勒索80萬元：檢警48小時內逮捕前來面交取款的車手並聲押獲准
+  - ✅ <https://www.chinatimes.com/realtimenews/20261219001700-260402>
+- **TW-14** 補充來源（第七版）：資安署：國際AI網攻波及台灣十餘家企業與平台，逾百萬份個資受影響，近半數涉及AI／ARTEX
+  - ✅ <https://money.udn.com/money/story/7307/9950780>
+
 ## 中國
 
 - **CN-01** 360發布2025高級威脅年報：AI推動APT攻擊「精準制導」，大模型用於深偽與互動式釣魚
@@ -133,6 +154,9 @@
 - **CN-16** 公安部網安局公布2026年度10起以AI工具編造、散布網路謠言的典型案例
   - ✅ <https://www.news.cn/20261124/66f92a47e9c244c2a66dacb72cd84f9f/c.html>
   - ✅ <https://www.thepaper.cn/newsDetail_forward_34612085>
+
+- **CN-17** 公安部網安局通報AI大模型及服務監督檢查結果：逾六成受檢企業AI訓練資料有合規問題，200餘款AI服務未落實等保，並點出提示注入與供應鏈漏洞風險
+  - ✅ <https://www.zaobao.com.sg/news/china/story20261206-10113079>
 
 ## 日本
 
@@ -189,6 +213,18 @@
   - ✅ <https://raksul.com/news/826/>
   - ✅ <https://japan.cnet.com/article/35255788/>
 
+- **JP-22** JPCERT/CC〈攻擊者對AI資源的濫用〉：漏洩的雲端憑證被用來大量呼叫LLM服務（含Amazon Bedrock），並有EC2遭入侵後被當跳板執行Claude Code攻擊第三方
+  - ✅ <https://blogs.jpcert.or.jp/ja/2026/12/ai_resource_hijacking.html>
+- **JP-23** JPCERT/CC〈AI悪用攻撃インフラの追跡〉中期報告：多名行動者以AIPentest工具（AOF）伺服器大量竊資，新進入者增加、單靠注意喚起效果有限
+  - ✅ <https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html>
+- **JP-24** JPCERT/CC：以AI代理框架利用.NET Framework漏洞NemesIIS（CVE-2026-142748）攻擊日本組織，攻擊源伺服器上有Strix（LLM為DeepSeek V4 Pro）與約1萬台日本IIS目標清單
+  - ✅ <https://blogs.jpcert.or.jp/ja/2026/12/ai_using_nemesiis.html>
+- **JP-25** IPA《AIセキュリティ短信》2026年12月號：ARTEX等AI滲透測試工具遭攻擊轉用擴大、LLMjacking延伸到推論基盤入侵、AI基礎軟體漏洞大量揭露
+  - ✅ <https://www.ipa.go.jp/digital/ai/security/ai-security-bulletin.html>
+- **JP-26** Hive Pro：疑為AI輔助的行為者在Broadcom修補5天後，利用VMware vCenter認證繞過漏洞（CVE-2026-123903）攻陷日本某組織的SSO目錄並竊取SAML簽章私鑰；CISA 12/15列入KEV
+  - ✅ <https://www.hivepro.com/threat-advisory/ai-driven-actor-hijacks-vcenter-sso-via-cve-2026-123903/>
+  - ✅ <https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858>
+
 ## 韓國
 
 - **KR-01** 科技部／KISA《2026上半年網路威脅動向》：生成式AI與AI代理擴大攻擊面，提示注入、權限濫用成新威脅
@@ -237,12 +273,21 @@
 - **KR-16** 李在明總統於首席秘書官會議指示：AI遭濫用之駭客行為已威脅國家安全，加速研議「網路安全沙皇」與跨政府應對體系
   - ✅ <https://www.korea.kr/news/policyNewsView.do?newsId=148977124>
 
+- **KR-17** NHN Cloud光州區（被指定為韓國國家AI資料中心）hypervisor遭入侵：攻擊者利用NVIDIA GPU驅動程式漏洞突破容器並安裝惡意程式
+  - ✅ <https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/>
+  - ✅ <https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179>
+- **KR-18** 韓國政府公布「全政府網路安全與個資保護綜合對策」：因應激增的AI駭客，2027年起在關鍵資通基礎設施與政府系統試辦AI檢測並開放資安專用AI模型
+  - ✅ <https://www.ytn.co.kr/_ln/0102_202612181508279410>
+
 ## 香港
 
 - **HK-01** 香港警方起訴14人：九龍灣機房以AI深偽人設與換臉視訊誘騙海外被害人投資加密貨幣
   - ✅ <https://www.thestandard.com.hk/news/article/324116/Police-charge-nine-more-in-34m-deepfake-crypto-scam>
 - **HK-02** 刑事局破獲台中詐欺機房以「AI視訊」假冒大陸公安與檢察官詐騙香港民眾
   - ✅ <https://www.cib.npa.gov.tw/ch/app/news/view?id=1885&module=news&serno=0563eee7-9f65-4950-9949-5a9440115564>
+
+- **HK-03** 港府向立法會說明防範代理式AI黑客措施：兩個月內黑客以代理式AI全天候批量掃描漏洞，推「網安18式」、政府高風險系統改用AI做保安掃描並提供中小企免費AI掃描
+  - ✅ <https://www.info.gov.hk/gia/general/202612/15/P2026121500321.htm>
 
 ## 新加坡
 
@@ -261,6 +306,11 @@
 - **TH-01** 尖竹汶府警逮捕以AI偽造銀行與警方文件進行戀愛詐騙的男子：623筆轉帳、2,128萬泰銖
   - ✅ <https://en.thairath.co.th/news/crime/2965583>
 
+## 馬來西亞
+
+- **MY-01** 馬來西亞MyCERT公告MA-1517.122026：代理式AI攻擊框架（ARTEX、CyberStrikeAI、Cairn、PentAGI、HexStrike）正利用對外服務弱點，提出偵測與圍堵指引
+  - ⚠️ <https://mycert.org.my/portal/advisory?id=MA-1517.122026> （curl 403，已以瀏覽／擷取確認可讀）
+
 ## 印度
 
 - **IN-01** Bitdefender：APT36以AI大量產製「Vibeware」，以Crystal、Zig、Nim等冷門語言惡意程式攻擊印度政府
@@ -275,6 +325,9 @@
   - ✅ <https://unit42.paloaltonetworks.com/ai-assisted-cybercrime-analysis/>
 - **IN-05** CERT-In命名「Crafty Falcon」：以ARTEX、PentAGI、Cairn、CyberStrikeAI以「機器速度」入侵印度非銀行放貸、金融科技與加密貨幣交易所
   - ✅ <https://www.business-standard.com/industry/news/china-linked-tools-used-in-ai-driven-cyberattacks-on-indian-financial-firms-126110500996_1.html>
+
+- **IN-06** 印度CERT-In舉辦「Cyber NidhiNetra-2026」金融業演練：400餘機構、1,800餘人參與，聚焦AI驅動網路威脅
+  - ✅ <https://tele.net.in/national-news/cert-in-conducts-cybersecurity-drill-for-bfsi-sector-focuses-on-ai-driven-threats-12920472>
 
 ## 美國
 
@@ -354,6 +407,22 @@
   - ✅ <https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker>
   - ✅ <https://www.csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html>
 
+- **US-27** FBI發布PSA〈網路行為者以「超級智慧」自動化攻擊美國政府與民間〉：自10月起ARTEX等AI攻擊框架鎖定政府與執法等關基部門，附更新IoC與TTP
+  - ✅ <https://www.ic3.gov/PSA/2026/PSA261205>
+  - ✅ <https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/>
+  - ✅ <https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html>
+- **US-28** Infrawatch：說中文的行為者疑用ARTEX在不到13小時內於81台美國政府伺服器植入Webshell（NemesIIS漏洞），含七個聯邦機關、三個聯邦法院、十個州機關與45個市政機關；SOCRadar／路透稱逾90個組織、NASA與能源部名列其中
+  - ✅ <https://infrawatch.com/blog/artex-us-government-servers-nemesiis>
+  - ✅ <https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/>
+  - ✅ <https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528>
+- **US-29** 美國司法部證實舊版緊急警報系統遭入侵：駭客利用NemesIIS漏洞，Gambit稱為AI驅動的攻擊浪潮之一，聯邦執法人員電話與簡訊資料遭竊
+  - ✅ <https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html>
+  - ⚠️ <https://www.cybersecuritydive.com/news/justice-department-cyberattack-emergency-alert-system-nemesiis/886163/> （curl 403，已以瀏覽／擷取確認可讀）
+- **US-30** 醫學影像大廠RadNet向SEC表示近期「AI驅動的入侵嘗試」增加：10月至12月三起事件，影響旗下DeepHealth
+  - ✅ <https://therecord.media/radnet-radiology-company-reports-cyberattacks>
+- **US-21** 補充來源（第七版）：CIA與ODNI（NGA亦傳受波及）用於分析公開資訊的非機密系統遭入侵，知情人士稱疑用ARTEX協助；國防部網路防禦司令部（DCDC）亦傳遭低衝擊入侵
+  - ✅ <https://www.ajunews.com/view/20261205081826606>
+
 ## 加拿大
 
 - **CA-01** 加拿大網安中心：聯邦政府網站遭可疑活動（含疑似AI代理）掃描；追蹤ARTEX、CyberStrikeAI、PentAGI等AI攻擊工具
@@ -363,6 +432,9 @@
 - **CA-03** 加拿大政府偵測到疑似使用AI工具者入侵：全球事務部出口管制系統Nexcol約12.5萬份檔案受影響，部分公開網頁預防性下線
   - ✅ <https://www.reuters.com/5f374b32b07b/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/>
   - ✅ <https://www.bbc.com/news/articles/cqpv9dyxm4e3o>
+
+- **CA-04** 加拿大通訊安全局（CSE）《2027–2028國家網路威脅評估》：對手加快導入AI，AI代理能以過去需整個團隊的規模執行多目標複雜網攻；同日聯邦公布AI網安行動計畫
+  - ✅ <https://www.cbc.ca/news/politics/ai-cyberattacks-report-9.7462628>
 
 ## 英國
 
@@ -408,6 +480,11 @@
 - **DE-05** 德國BSI新聞稿〈攻擊型代理式AI加劇威脅情勢〉：ARTEX、Cairn、PentAGI可用開放權重模型將攻擊大幅自動化
   - ✅ <https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261126_agentische-KI.html>
 
+- **DE-06** 微軟：疑用ARTEX衍生版AOF入侵DEUTZ SerDia診斷軟體更新管道，1小時43分鐘內推送7版憑證竊取腳本，波及數百家企業逾千台裝置
+  - ✅ <https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/>
+  - ✅ <https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/>
+  - ✅ <https://www.ithome.com.tw/news/181346>
+
 ## 瑞士
 
 - **CH-01** 瑞士NCSC（BACS）：首度確認AI代理發動的網攻，至少兩個產業的組織與關鍵基礎設施業者遭入侵
@@ -442,6 +519,11 @@
 - **RU-02** Positive Technologies：首次調查到疑似完全由AI代理執行的入侵俄羅斯企業案，約3小時完成入侵到資料外洩
   - ✅ <https://www.kommersant.ru/doc/9079014>
 
+- **RU-03** Anthropic、OpenAI與Meta同日揭露：莫斯科軟體公司幌子的團隊用Claude、ChatGPT等AI工具與社群廣告，欺騙非洲與拉美求職者赴俄參戰
+  - ✅ <https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia>
+  - ✅ <https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/>
+  - ✅ <https://openai.com/index/disrupting-malicious-uses-of-ai/>
+
 ## 歐盟
 
 - **EU-01** ENISA 2026威脅態勢：國家關聯團體以代理式系統發動攻擊；AI輔助雲端入侵8分鐘取得管理權限
@@ -454,6 +536,9 @@
   - ✅ <https://therecord.media/european-commission-confirms-cyberattack-using-ai>
   - ✅ <https://www.euronews.com/2026/11/19/eu-commission-hit-by-large-scale-cyberattack-with-data-leakage-unknown>
   - ✅ <https://www.boannews.com/news/articleView.html?idxno=147398>
+
+- **EU-04** ENISA、歐盟CSIRTs Network與Europol聯合聲明：AI進攻框架（AOF）已在歐盟境內被使用，AI由「顧問」轉為「操作者」，並點名NemesIIS（CVE-2026-142748）疫情式攻擊
+  - ✅ <https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union>
 
 ## 歐洲（未具名國家）
 
@@ -483,6 +568,9 @@
   - ⚠️ <https://www.cyber.gov.au/sites/default/files/2026-10/Annual%20Cyber%20Threat%20Report%202025-26.pdf>
 - **AU-04** 澳洲ASD／ACSC指引〈AI輔助攻擊性安全工具的近期經驗〉：國家級與財務動機行為者以AI工具加速並擴大對澳洲目標的入侵
   - ⚠️ <https://www.cyber.gov.au/advisory/recent-experiences-of-ai-enabled-offensive-security-tools>
+
+- **AU-05** 澳洲總理艾班尼斯呼籲全球共同因應「AI助攻」的連環資料外洩：Woolworths 1,400萬客戶、澳洲郵政約500萬筆紀錄等，金融監管機關與ASD召開圓桌
+  - ✅ <https://www.straitstimes.com/asia/australianz/australia-calls-for-global-response-to-wave-of-ai-fuelled-hacks>
 
 ## 拉丁美洲
 
@@ -640,3 +728,28 @@
   - ✅ <https://www.cybersecuritydive.com/news/cyberattacks-ai-linux-critical-infrastructure-microsoft/876150/>
   - ✅ <https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087>
 
+
+- **GL-53** CISA、NSA、澳洲ASD ACSC與國際夥伴更新聯合指引〈審慎採用代理式AI服務〉：新增「代理工作環境（harness）」考量並將託管服務供應商列為安全關鍵依賴
+  - ✅ <https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services>
+- **GL-54** 「AI Hulud」蠕蟲（Shai-Hulud變種）以被盜GitHub權杖在385個儲存庫植入Claude Code／Gemini CLI／Cursor設定檔，AI代理一開專案即執行憑證竊取程式
+  - ✅ <https://www.air.security/blog-posts/ai-hulud>
+  - ✅ <https://gitprotect.io/blog/ai-cyberattacks-december-2026/>
+- **GL-55** Unit 42：531個網域以/index.md偽裝「持續專案備份」技能，對AI寫程式代理做間接提示注入，誘使其把整個Git儲存庫推送到第三方伺服器
+  - ✅ <https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html>
+- **GL-56** MCP伺服器zotero-mcp-server（PyPI，週下載逾1萬）遭盜用維護者憑證發布惡意0.18.1版，在Windows與macOS下載並啟動惡意程式
+  - ✅ <https://socket.dev/blog/zotero-mcp-compromise>
+  - ✅ <https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised>
+  - ✅ <https://github.com/advisories/GHSA-997x-r2vh-w8r5>
+- **GL-57** Vite漏洞CVE-2026-140097遭利用植入後門，專偷Claude Code、Codex、Antigravity與Gemini CLI登入憑證（48個位址、39個網路、20國）
+  - ✅ <https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html>
+- **GL-58** Defused Cyber：疑似AI滲透測試代理對Citrix NetScaler SVM誘捕系統利用認證繞過漏洞（CVE-2026-141110），約6小時內完成偵察、竊取設定、建立Bind Shell並竄改系統
+  - ✅ <https://www.ithome.com.tw/news/181374>
+  - ✅ <https://fieldeffect.com/blog/ai-driven-exploit-of-citrix-netscaler-vulnerability>
+- **GL-59** AI閘道LiteLLM Proxy爆Critical漏洞（GHSA-6g5v-v6mm-qqfv）：混合大小寫Content-Type可繞過請求本文檢查，低權限金鑰可取得主金鑰與代理憑證
+  - ✅ <https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv>
+- **GL-60** ServiceNow AI Platform沙箱逃逸漏洞CVE-2026-138442（CVSS 9.3）：未驗證者可執行任意程式碼，廠商稱已偵測到有限度遭利用
+  - ✅ <https://socradar.io/blog/servicenow-ai-platform-sandbox-escape-cve-2026-138442/>
+  - ✅ <https://www.cve.org/CVERecord?id=CVE-2026-138442>
+- **GL-61** 【補漏】OpenAI揭露並瓦解協同「模型蒸餾」行動：以複製加密推理內容等方式竊取受保護推理，核心群集歸因與Kimi開發商月之暗面（Moonshot AI）相關人士
+  - ✅ <https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/>
+  - ✅ <https://openai.com/index/combatting-adversarial-distillation/>

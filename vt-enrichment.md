@@ -11,13 +11,13 @@
 1. **GameHook 雜湊不是惡意樣本**：`49fe70419f…`（sha256 `49fe70419fd19b81ca8d730a6ef7c1ec71b681d60b390761070d42686c7d2068`，GL-26）在 VT 僅 **1/74** 偵測（僅 ClamAV）、**有有效數位簽章**（簽署者資訊顯示 iTop Screen Recorder／ORANGE VIEW LIMITED），並曾以 `GameHook.exe`／`GameHook64.exe` 名稱出現。【推論】這是**疑似被 DLL 側載利用的合法簽章程式**；請勿單靠此雜湊封鎖。已在 CSV 以 `suspected_legit_sideload` 標記。
 2. **同一份清單不等於多個來源**：CRAFTY FALCON、UAT-9921、UAT-10147 三個 threat-actor collection 的成員**完全相同（117 筆）**；我另核對到 Crowdsourced 的「Autonomous and Agentic AI Offensive Frameworks IOCs」成員也完全相同（共四個，已用成員集合比對）。這四者只算**一個**來源，不可當作獨立佐證。另 UAT-9921 的別名含「VoidLink Operator」、建立日為 2026-02-13，早於 ARTEX 公開（2026-07），卻與其他三者成員相同——【推論】收錄關係不明，該 collection 與事件的對應僅供線索。CSV 以 `shared_117_list` 標記這些 IoC。
 3. **日期衝突，未確認**：GTIG 的 ARTEX 活動 collection 標註「首次活動 2024-12-30（confidence: unconfirmed）」，與本 repo 記載的 ARTEX 首次提交 **2026-07-26** 衝突。本檔視為**未確認、不採用**；repo 的日期**不更動**（見 §5、§8.3）。
-4. **對應與演進皆為推論**：事件 ↔ collection 的對應是以標題／關鍵字所做，可能有誤；§8 的演進階段是依 repo 事件與 VT 時間資料歸納的假說。**取樣偏誤**：本資料庫 207 件中 150 件（約 72%）落在 9–11 月（蒐集深度不均，見 [`monthly-trends.md`](monthly-trends.md) 的限制），VT 補件又是以 ARTEX、Cairn 等關鍵字搜出，因此任何「時間趨勢」都可能反映蒐集與搜尋方式，而非攻擊量本身。
+4. **對應與演進皆為推論**：事件 ↔ collection 的對應是以標題／關鍵字所做，可能有誤；§8 的演進階段是依 repo 事件與 VT 時間資料歸納的假說。**取樣偏誤**：本資料庫 243 件中 151 件（約 72%）落在 9–11 月（蒐集深度不均，見 [`monthly-trends.md`](monthly-trends.md) 的限制），VT 補件又是以 ARTEX、Cairn 等關鍵字搜出，因此任何「時間趨勢」都可能反映蒐集與搜尋方式，而非攻擊量本身。
 5. **IoC 不要整批封鎖**：collection 成員可能含歷史基礎設施或誤收；雲端／CDN 共用 IP 有誤傷風險；ARTEX 相關 IP 輪替很快，VT「最後分析」為近日不代表目前仍被攻擊者使用。使用前請對照自家日誌與時間範圍。
 
 ## 0.1 本版數字
 
-- 事件：**207 件**；本檔 §4 逐事件整理 **40 件**（有可查 IoC 或 VT 關聯 collection）；其中 **30 件有 VT 關聯 collection**（VT 側有第三方彙整，但對應為關鍵字推論，且部分 collection 為共用清單，見 §0）、另 **10 件僅 repo IoC 已在 VT 查得**（無關聯 collection）；其餘 139 件（快照內）多屬認知作戰、深偽詐騙、政府警示類，原文未公布技術指標；第五版新增的 **26 件尚未查 VT**；第六版新增 2 件（GL-52、US-26）以一手來源查證，IoC 尚未納入 CSV。
-- `data/vt-iocs.csv`：**2755 筆**（repo 內事件 IoC **92** 筆＋VT collection 樞紐擴充 **2663** 筆）；其中**有旗標 866 筆**（`low_detection`、`no_detection`、`shared_117_list`、`shared_infra`、`legit_service_host`、`no_vt_record`、`suspected_legit_sideload`）；**移除 166 筆**（VT 0 偵測的網域／URL，列於 [`data/vt-iocs-excluded.csv`](data/vt-iocs-excluded.csv)；原樞紐清單 2,829 筆，其中 2 筆雜湊在原清單被截斷但來源 JSON 完整，已修復保留）。
+- 事件：**243 件**；本檔 §4 逐事件整理 **40 件**（有可查 IoC 或 VT 關聯 collection）；其中 **30 件有 VT 關聯 collection**（VT 側有第三方彙整，但對應為關鍵字推論，且部分 collection 為共用清單，見 §0）、另 **10 件僅 repo IoC 已在 VT 查得**（無關聯 collection）；其餘 139 件（快照內）多屬認知作戰、深偽詐騙、政府警示類，原文未公布技術指標；第五版新增的 **26 件尚未查 VT**；第六版新增 2 件（GL-52、US-26）以一手來源查證，IoC 尚未納入 CSV。
+- `data/vt-iocs.csv`：**2761 筆**（repo 內事件 IoC **98** 筆＋VT collection 樞紐擴充 **2663** 筆）；其中**有旗標 866 筆**（`low_detection`、`no_detection`、`shared_117_list`、`shared_infra`、`legit_service_host`、`no_vt_record`、`suspected_legit_sideload`）；**移除 166 筆**（VT 0 偵測的網域／URL，列於 [`data/vt-iocs-excluded.csv`](data/vt-iocs-excluded.csv)；原樞紐清單 2,829 筆，其中 2 筆雜湊在原清單被截斷但來源 JSON 完整，已修復保留）。
 - 抽查：全部 146 個 collection 連結以 API 逐一確認可解析（200）；隨機抽 10 筆 IoC 與 API 即時回傳比對，偵測數一致；URL 型 IoC 的 VT 連結 108/108 與原清單相符；§4 的事件標題已與 repo 現況對照。
 
 ## 1. 範圍與方法
@@ -421,7 +421,7 @@
 
 - 【repo】[韓國國別頁](countries/south-korea/README.md)｜完整欄位見 [`data/events.csv`](data/events.csv)｜來源連結見 [`sources.md`](sources.md)
 
-- 【repo 描述】來源國：中國（說中文，Recorded Future稱TAG-217）；受害國：韓國；AI 工具：ARTEX；模型：DeepSeek V4.1 Flash（主力）、GLM 5.3（備援）、Grok 4.6（備援）、Claude Code 2.1.221（請求經xcai.pro轉至DeepSeek）；可信度：高
+- 【repo 描述】來源國：中國（說中文，Recorded Future稱TAG-217）；受害國：韓國；AI 工具：ARTEX；模型：DeepSeek V4.1 Flash（主力）、GLM 5.3（備援）、Grok 4.6（備援）、Claude Code 2.1.221（請求經xcai[.]pro轉至DeepSeek）；可信度：高
 - 【VT 事實】repo 列出之 IoC 9 筆已查：
 
 | IoC（去武化） | 類型 | VT 惡意/總引擎 | 時間(UTC+8) | 國別／ASN／檔名 | 社群標註與 tag（第三方，未經本人驗證） | VT |
@@ -1029,6 +1029,42 @@
 | US-25 | 2026-12-03 | 美國 | 未歸因 | AI代理自動化入侵 | — | **尚未查 VT**（第五版新增，事件晚於 VT 補件所用之 179 件快照） |
 | GL-52 | 2026-12-01 | 全球 | 未歸因 | AI代理自動化入侵 | CyberStrikeAI | VT 上有相關報導 collection（§6）；事件經一手來源查證後新增，IoC **尚未納入** `data/vt-iocs.csv` |
 | US-26 | 2026-12-02 | 美國 | 未歸因 | AI代理自動化入侵 | — | VT 上有相關報導 collection（§6）；事件經一手來源查證後新增，IoC **尚未納入** `data/vt-iocs.csv` |
+| TW-25 | 2026-12-07 | 台灣 | —（政策回應） | 政府警示/評估報告 | — | **尚未查 VT**（第七版新增） |
+| TW-26 | 2026-12-11 | 台灣 | —（防禦行動） | 政府警示/評估報告 | — | **尚未查 VT**（第七版新增） |
+| TW-27 | 2026-12-13 | 台灣 | 未歸因 | AI代理自動化入侵 | ARTEX | **尚未查 VT**（第七版新增） |
+| TW-28 | 2026-12-14 | 台灣 | 未歸因 | AI代理自動化入侵 | ARTEX | **尚未查 VT**（第七版新增） |
+| TW-29 | 2026-12-14 | 台灣 | 中國 | AI認知作戰/影響力行動 | — | **尚未查 VT**（第七版新增） |
+| TW-30 | 2026-12-18 | 台灣 | —（政策回應） | 政府警示/評估報告 | — | **尚未查 VT**（第七版新增） |
+| TW-31 | 2026-12-19 | 台灣 | 未歸因 | 深偽詐騙/語音複製 | — | **尚未查 VT**（第七版新增） |
+| CN-17 | 2026-12-06 | 中國 | —（監管檢查） | 政府警示/評估報告 | — | **尚未查 VT**（第七版新增） |
+| HK-03 | 2026-12-15 | 香港 | —（政策回應） | 政府警示/評估報告 | — | **尚未查 VT**（第七版新增） |
+| JP-22 | 2026-12-10 | 日本 | 未歸因 | 政府警示/評估報告 | — | **尚未查 VT**（第七版新增） |
+| JP-23 | 2026-12-10 | 日本 | 未歸因 | 政府警示/評估報告 | — | **尚未查 VT**（第七版新增） |
+| JP-24 | 2026-12-14 | 日本 | 未歸因 | AI代理自動化入侵 | Strix | **尚未查 VT**（第七版新增） |
+| JP-25 | 2026-12-11 | 日本 | —（調查彙整） | 政府警示/評估報告 | — | **尚未查 VT**（第七版新增） |
+| JP-26 | 2026-12-10 | 日本 | 未歸因 | AI輔助攻擊/惡意程式 | — | **尚未查 VT**（第七版新增） |
+| KR-17 | 2026-12-07 | 韓國 | 未歸因 | 針對AI系統/平台的攻擊 | — | 第七版抽查：來源公開 IoC 已查 VT 並納入 CSV |
+| KR-18 | 2026-12-18 | 韓國 | —（政策回應） | 政府警示/評估報告 | — | **尚未查 VT**（第七版新增） |
+| MY-01 | 2026-12-10 | 馬來西亞 | —（CERT公告） | 政府警示/評估報告 | ARTEX、CyberStrikeAI、Cairn、PentAGI、HexStrike | **尚未查 VT**（第七版新增） |
+| US-27 | 2026-12-05 | 美國 | 未歸因 | 政府警示/評估報告 | ARTEX | **尚未查 VT**（第七版新增） |
+| GL-53 | 2026-12-11 | 全球 | —（政策指引） | 政府警示/評估報告 | — | **尚未查 VT**（第七版新增） |
+| US-28 | 2026-12-11 | 美國 | 中國（說中文的行為者；Infrawatch判斷，非正式歸因） | AI代理自動化入侵 | ARTEX | **尚未查 VT**（第七版新增） |
+| US-29 | 2026-12-16 | 美國 | 未歸因 | AI代理自動化入侵 | — | **尚未查 VT**（第七版新增） |
+| US-30 | 2026-12-15 | 美國 | 未歸因 | AI輔助攻擊/惡意程式 | — | **尚未查 VT**（第七版新增） |
+| GL-54 | 2026-12-10 | 全球 | 未歸因 | AI供應鏈攻擊 | — | 第七版抽查：來源公開 IoC 已查 VT 並納入 CSV |
+| GL-55 | 2026-12-08 | 全球 | 未歸因 | 針對AI系統/平台的攻擊 | — | 第七版抽查：來源公開 IoC 已查 VT 並納入 CSV |
+| GL-56 | 2026-12-10 | 全球 | 未歸因 | AI供應鏈攻擊 | — | **尚未查 VT**（第七版新增） |
+| GL-57 | 2026-12-12 | 全球 | 未歸因 | 針對AI系統/平台的攻擊 | — | **尚未查 VT**（第七版新增） |
+| DE-06 | 2026-12-14 | 德國 | 未歸因 | AI代理自動化入侵 | ARTEX? | **尚未查 VT**（第七版新增） |
+| GL-58 | 2026-12-15 | 全球 | 未歸因 | AI代理自動化入侵 | — | **尚未查 VT**（第七版新增） |
+| GL-59 | 2026-12-18 | 全球 | —（漏洞公告） | 針對AI系統/平台的攻擊 | — | **尚未查 VT**（第七版新增） |
+| GL-60 | 2026-12-17 | 全球 | 未歸因 | 針對AI系統/平台的攻擊 | — | **尚未查 VT**（第七版新增） |
+| RU-03 | 2026-12-15 | 俄羅斯 | 俄羅斯 | AI認知作戰/影響力行動 | — | **尚未查 VT**（第七版新增） |
+| AU-05 | 2026-12-10 | 澳洲 | 未歸因 | 政府警示/評估報告 | — | **尚未查 VT**（第七版新增） |
+| EU-04 | 2026-12-18 | 歐盟 | —（聯合聲明） | 政府警示/評估報告 | — | **尚未查 VT**（第七版新增） |
+| CA-04 | 2026-12-15 | 加拿大 | —（國家評估） | 政府警示/評估報告 | — | **尚未查 VT**（第七版新增） |
+| IN-06 | 2026-12-18 | 印度 | —（防禦演練） | 政府警示/評估報告 | — | **尚未查 VT**（第七版新增） |
+| GL-61 | 2026-09-30 | 全球 | 中國（OpenAI將部分行動歸因與月之暗面Moonshot AI相關人士） | 針對AI系統/平台的攻擊 | — | **尚未查 VT**（第七版新增） |
 
 ## 8. 2026 年攻擊者 AI 使用的演進（【推論】）
 
@@ -1073,9 +1109,27 @@
 - 本輪**未**對 `sources.md` 內數百條新聞連結做 IoC 擷取（需讀原報告，不是 VT 工作）；有公開 IoC 的廠商報告（GreyNoise、Unit 42、Talos、Symantec、Elastic、Kaspersky、奇安信等）建議逐篇補 IoC 後再丟 VT。
 - 對 §4 每個 IP 的 `communicating_files`、網域的 `referrer_files`／`subdomains` 只抓前 5 筆；可再展開到完整清單（只讀 metadata、不下載）。
 - §6 的候選 collection **未**自動變成事件：除已以一手來源查證並新增的 GL-52（Microsoft）與 US-26（Perplexity）外，其餘僅為候選，需有可信一手公開來源才會收錄。
-- 台灣相關：GL-23（Cairn／立法院等）與 TW-18（BOSSAI）在 VT 上有對應 collection；GL-23 的 repo IoC 為 202.61.139[.]15。若有更多 TW 事件 IoC，歡迎補充。
+- 台灣相關：GL-23（Cairn／立法院等）與 TW-18（BOSSAI）在 VT 上有對應 collection；GL-23 的 repo IoC 為 202[.]61[.]139[.]15。若有更多 TW 事件 IoC，歡迎補充。
 
 ## 10. 附檔
 
 - [`data/vt-iocs.csv`](data/vt-iocs.csv)：IoC 清單（欄位：`scope`＝`repo`（repo 事件文件中的 IoC，附 `event_ids`）或 `vt_pivot`（VT collection 樞紐擴充，`event_ids_inferred` 為推論對應）；`vt_collections`＝來源 collection；`vt_link`；`vt_query_time`；`flags`／`flag_note`）。
 - [`data/vt-iocs-excluded.csv`](data/vt-iocs-excluded.csv)：被移除的項目與原因。
+
+## 11. 第七版補充（2026-12-21）：新增事件 IoC 抽查
+
+> 📌 **第七版新增**｜VT 查詢時間：2026-12-21（台北時間，UTC+8）｜僅 GET 統計，未下載樣本、未掃描、未提交。所有 IoC 皆已去武化。
+
+本輪**未**重做第四版的 collection 樞紐擴充。僅就第七版新事件中、來源已公開且已去武化的 6 筆 IoC 查詢 VT 偵測統計，並併入 [`data/vt-iocs.csv`](data/vt-iocs.csv)（`scope=repo`）。第七版其餘 30 件多屬政府警示、政策或未公布技術指標，標為尚未查 VT。
+
+| IoC（去武化） | 事件 | 類型 | VT 惡意／可疑／未檢出／無害 | 說明 |
+|---|---|---|---|---|
+| `abra-cadabra[.]cfd` | GL-54 | 網域 | 9／0／34／49 | AIR 12/10 稱當時 VT 零偵測；2026-12-21 已有 9 家引擎判惡意。網域建立日約 2026-08-26 |
+| `api.abra-cadabra[.]cfd` | GL-54 | 網域 | 9／2／32／49 | reputation -11 |
+| `abra-cadabra[.]sbs` | GL-54 | 網域 | 12／2／33／45 | 姊妹網域；reputation -11 |
+| `gitcopies[.]com` | GL-55 | 網域 | 6／1／34／51 | Unit 42 所述備份技能推送目的地；網域建立約 2026-11-01 |
+| `84[.]32[.]70[.]155` | KR-17 | IP | 16／2／31／43 | NHN Cloud 公告之攻擊 IP；ASN UAB Cherry Servers |
+| `66[.]165[.]226[.]43` | KR-17 | IP | 4／2／35／51 | NHN Cloud 公告之攻擊 IP；ASN HIVELOCITY |
+
+使用前仍請勿整批封鎖，先比對自家日誌與時間範圍。KR-17 的攻擊 IP 來自受害雲端業者公告，與「攻擊者是否使用 AI」無關。
+

@@ -11,7 +11,7 @@ from datetime import date as dt
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 
-CUTOFF = '2026-12-04'
+CUTOFF = '2026-12-21'
 ROWS = list(csv.DictReader(open('data/events.csv', encoding='utf-8-sig', newline='')))
 VT = list(csv.DictReader(open('data/vt-iocs.csv', encoding='utf-8-sig', newline='')))
 N = len(ROWS)
@@ -142,6 +142,8 @@ CAMPAIGNS = [
      ['MiniMax', 'DeepSeek'], []),
     ('HexStrike 旅宿業（Cybernews，〔中〕）', 'GL-44',
      ['Claude'], []),
+    ('Strix 日本 NemesIIS（JPCERT/CC，JP-24）', 'JP-24',
+     ['DeepSeek'], []),
 ]
 FAMILIES = ['DeepSeek', 'Claude', 'GLM', 'Grok', 'Kimi', 'MiniMax', 'Qwen', 'GPT', 'Gemma']
 camp_main = collections.Counter()
@@ -855,10 +857,10 @@ w(f'1. **蒐集偏誤**：9–11 月是深度蒐集期（{n911} 件、月均 {n9
 w(f'2. **公開揭露日 ≠ 事件發生日**：本表以 `date`（公開揭露日）分月。例如台灣政府機關遭 AI 代理攻擊發生於 7 月、8 月才公開（TW-06）；FBI 稱 ARTEX 自 8 月起被惡意使用，相關專題多在 10–11 月才公開。')
 w(f'3. **12 月為部分月份**：僅統計至 {MAXD}，{cnt_m["2026-12"]} 件不能與整月比較，也不能外推全月。')
 w('4. **「全球」與歸因**：跨國事件歸「全球」，不會拆到各國；歸因含疑似與弱歸因，不可當成國家行為統計。')
-w('5. **框架與模型**：`framework`／`models` 只在來源明載時填寫；沒填不代表沒有使用。模型主力排行只涵蓋 models.md 的 14 筆實戰行動，不是 207 件的普查。')
+w('5. **框架與模型**：`framework`／`models` 只在來源明載時填寫；沒填不代表沒有使用。模型主力排行只涵蓋 models.md 的 15 筆實戰行動，不是全部事件的普查。')
 w('6. **產業略過**：沒有產業欄，不自行分類（見第 7 節）。')
 w('7. **來源類型是推導的**：第 14 節依網域分類，官方內容經媒體轉述時，第一個來源可能被算成媒體。')
-w('8. **VT IoC**：查詢範圍是第四版 179 件快照；第五版 26 件與第六版 2 件尚未納入 IoC 查詢。旗標與限制見 [`vt-enrichment.md`](vt-enrichment.md)。')
+w('8. **VT IoC**：collection 樞紐查詢範圍仍是第四版 179 件快照；第五版 26 件、第六版 2 件與第七版多數事件尚未全面納入 IoC 查詢。第七版僅抽查 GL-54、GL-55、KR-17 的 6 筆去武化 IoC。旗標與限制見 [`vt-enrichment.md`](vt-enrichment.md)。')
 w('')
 w('## 16. 如何重現')
 w('')
